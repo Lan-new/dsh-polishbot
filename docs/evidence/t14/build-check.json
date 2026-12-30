@@ -1,0 +1,33 @@
+{
+  "capturedAt": "2026-12-29T11:10:28.723Z",
+  "runtimeCheckout": "D:/dsh-0.4.0-rc.1",
+  "command": "DSH_CHECKOUT=D:/dsh-0.4.0-rc.1 node scripts/build-client.mjs",
+  "builtBytes": 1398332,
+  "builtSha256": "48e16ff0b0a71dad48a3a179b2182ab19b78128bacdcb4d6d0aa3b0b25207a0c",
+  "committedHead": "33e5bac6bd12b5c217ae69fca38a3d7a81a139f9",
+  "committedClientSha256": "48e16ff0b0a71dad48a3a179b2182ab19b78128bacdcb4d6d0aa3b0b25207a0c",
+  "identicalToCommitted": true,
+  "markers": {
+    "rememberChatScroll": true,
+    "seenChat": true,
+    "keepChatPosition": true,
+    "PlanOverlapColumn": true,
+    "planOverlapItemsOf": true,
+    "cw-overlap-check": true,
+    "cw-plan-shell": true,
+    "dialog-pref-v1": true,
+    "cw-dialog-scroll": true,
+    "offPeakWindowDisplay": true,
+    "offPeakCustom": true
+  },
+  "sourceMarkers": {
+    "t14SourceFiles": [
+      "client/main.jsx",
+      "client/styles.js",
+      "client.js",
+      "tests/conversation-upgrade.test.js",
+      "scripts/verify-conversation-plan-upgrade-preview.mjs"
+    ],
+    "t13EvidenceVerifyOutput": "docs/evidence/t13/after/verify-output.txt (22/22 PASS)"
+  }
+}

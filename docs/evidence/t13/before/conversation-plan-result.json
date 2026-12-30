@@ -1,0 +1,711 @@
+{
+  "baseline-scroll-1440": {
+    "scenario": "scroll",
+    "stop": "",
+    "mode": "before",
+    "fixture": "chat",
+    "width": 1410,
+    "height": 758,
+    "hasNewUi": false,
+    "initial": {
+      "present": true,
+      "count": 140,
+      "scrollTop": 11559,
+      "max": 11559,
+      "atBottom": true,
+      "lastVisible": true,
+      "lastText": "我的需求 · 12-29 18:57最新一条消息（第 140 条）：滚动应位于底部，最新消息完整可见。",
+      "firstVisibleText": "我的需求 · 12-29 18:53第 136 条历史消息：请继续按计划推进，并同步当前进度。",
+      "contentOverflowX": null,
+      "scrollOverflowX": false,
+      "scrollHeight": 11987,
+      "clientHeight": 428,
+      "rect": {
+        "top": 193,
+        "bottom": 621,
+        "height": 428,
+        "width": 419
+      },
+      "jump": {
+        "visible": false
+      }
+    },
+    "initialAnchor": {
+      "key": "",
+      "offset": null,
+      "scrollTop": 11559,
+      "atBottom": true,
+      "elHeight": 428
+    },
+    "collapsedAtBottom": {
+      "scrollGone": true,
+      "closedClass": true
+    },
+    "reopenBottom": {
+      "present": true,
+      "count": 140,
+      "scrollTop": 0,
+      "max": 11559,
+      "atBottom": false,
+      "lastVisible": false,
+      "lastText": "我的需求 · 12-29 18:57最新一条消息（第 140 条）：滚动应位于底部，最新消息完整可见。",
+      "firstVisibleText": "阿衡团队管家· 12-29 16:38第 1 条历史消息：已同步进度：1 / 140，待确认项保持在方案中，不会自动确认",
+      "contentOverflowX": null,
+      "scrollOverflowX": false,
+      "scrollHeight": 11987,
+      "clientHeight": 428,
+      "rect": {
+        "top": 193,
+        "bottom": 621,
+        "height": 428,
+        "width": 419
+      },
+      "jump": {
+        "visible": false
+      },
+      "anchor": {
+        "key": "",
+        "offset": null,
+        "scrollTop": 0,
+        "atBottom": false,
+        "elHeight": 428
+      }
+    },
+    "middle": {
+      "present": true,
+      "count": 140,
+      "scrollTop": 4855,
+      "max": 11559,
+      "atBottom": false,
+      "lastVisible": false,
+      "lastText": "我的需求 · 12-29 18:57最新一条消息（第 140 条）：滚动应位于底部，最新消息完整可见。",
+      "firstVisibleText": "阿衡团队管家· 12-29 17:32第 55 条历史消息：已同步进度：55 / 140，待确认项保持在方案中，不会自动",
+      "contentOverflowX": null,
+      "scrollOverflowX": false,
+      "scrollHeight": 11987,
+      "clientHeight": 428,
+      "rect": {
+        "top": 193,
+        "bottom": 621,
+        "height": 428,
+        "width": 419
+      },
+      "jump": {
+        "visible": false
+      },
+      "anchor": {
+        "key": "",
+        "offset": null,
+        "scrollTop": 4855,
+        "atBottom": false,
+        "elHeight": 428
+      }
+    },
+    "hasTopToggle": true,
+    "collapsed": {
+      "scrollGone": true,
+      "closedClass": true
+    },
+    "reopenMiddle": {
+      "present": true,
+      "count": 140,
+      "scrollTop": 0,
+      "max": 11559,
+      "atBottom": false,
+      "lastVisible": false,
+      "lastText": "我的需求 · 12-29 18:57最新一条消息（第 140 条）：滚动应位于底部，最新消息完整可见。",
+      "firstVisibleText": "阿衡团队管家· 12-29 16:38第 1 条历史消息：已同步进度：1 / 140，待确认项保持在方案中，不会自动确认",
+      "contentOverflowX": null,
+      "scrollOverflowX": false,
+      "scrollHeight": 11987,
+      "clientHeight": 428,
+      "rect": {
+        "top": 193,
+        "bottom": 621,
+        "height": 428,
+        "width": 419
+      },
+      "jump": {
+        "visible": false
+      },
+      "anchor": {
+        "key": "",
+        "offset": null,
+        "scrollTop": 0,
+        "atBottom": false,
+        "elHeight": 428
+      }
+    },
+    "reopenMiddle2": {
+      "present": true,
+      "count": 140,
+      "scrollTop": 0,
+      "max": 11559,
+      "atBottom": false,
+      "lastVisible": false,
+      "lastText": "我的需求 · 12-29 18:57最新一条消息（第 140 条）：滚动应位于底部，最新消息完整可见。",
+      "firstVisibleText": "阿衡团队管家· 12-29 16:38第 1 条历史消息：已同步进度：1 / 140，待确认项保持在方案中，不会自动确认",
+      "contentOverflowX": null,
+      "scrollOverflowX": false,
+      "scrollHeight": 11987,
+      "clientHeight": 428,
+      "rect": {
+        "top": 193,
+        "bottom": 621,
+        "height": 428,
+        "width": 419
+      },
+      "jump": {
+        "visible": false
+      },
+      "anchor": {
+        "key": "",
+        "offset": null,
+        "scrollTop": 0,
+        "atBottom": false,
+        "elHeight": 428
+      }
+    },
+    "newWhileUp": {
+      "present": true,
+      "count": 141,
+      "scrollTop": 11652,
+      "max": 11652,
+      "atBottom": true,
+      "lastVisible": true,
+      "lastText": "阿衡团队管家· 12-29 18:58收起后/上翻时到达的新消息：底部应出现「有新消息」提示，但不能把正在阅读历史的用户强制拉到底部。",
+      "firstVisibleText": "阿衡团队管家· 12-29 18:54第 137 条历史消息：已同步进度：137 / 140，待确认项保持在方案中，不会",
+      "contentOverflowX": null,
+      "scrollOverflowX": false,
+      "scrollHeight": 12080,
+      "clientHeight": 428,
+      "rect": {
+        "top": 193,
+        "bottom": 621,
+        "height": 428,
+        "width": 419
+      },
+      "jump": {
+        "visible": false
+      },
+      "anchor": {
+        "key": "",
+        "offset": null,
+        "scrollTop": 11652,
+        "atBottom": true,
+        "elHeight": 428
+      },
+      "before": {
+        "present": true,
+        "count": 140,
+        "scrollTop": 0,
+        "max": 11559,
+        "atBottom": false,
+        "lastVisible": false,
+        "lastText": "我的需求 · 12-29 18:57最新一条消息（第 140 条）：滚动应位于底部，最新消息完整可见。",
+        "firstVisibleText": "阿衡团队管家· 12-29 16:38第 1 条历史消息：已同步进度：1 / 140，待确认项保持在方案中，不会自动确认",
+        "contentOverflowX": null,
+        "scrollOverflowX": false,
+        "scrollHeight": 11987,
+        "clientHeight": 428,
+        "rect": {
+          "top": 193,
+          "bottom": 621,
+          "height": 428,
+          "width": 419
+        },
+        "jump": {
+          "visible": false
+        },
+        "anchor": {
+          "key": "",
+          "offset": null,
+          "scrollTop": 0,
+          "atBottom": false,
+          "elHeight": 428
+        }
+      }
+    },
+    "jumpButtonFound": false,
+    "afterJump": {
+      "present": true,
+      "count": 141,
+      "scrollTop": 11652,
+      "max": 11652,
+      "atBottom": true,
+      "lastVisible": true,
+      "lastText": "阿衡团队管家· 12-29 18:58收起后/上翻时到达的新消息：底部应出现「有新消息」提示，但不能把正在阅读历史的用户强制拉到底部。",
+      "firstVisibleText": "阿衡团队管家· 12-29 18:54第 137 条历史消息：已同步进度：137 / 140，待确认项保持在方案中，不会",
+      "contentOverflowX": null,
+      "scrollOverflowX": false,
+      "scrollHeight": 12080,
+      "clientHeight": 428,
+      "rect": {
+        "top": 193,
+        "bottom": 621,
+        "height": 428,
+        "width": 419
+      },
+      "jump": {
+        "visible": false
+      }
+    },
+    "newAtBottom": {
+      "present": true,
+      "count": 142,
+      "scrollTop": 11744,
+      "max": 11744,
+      "atBottom": true,
+      "lastVisible": true,
+      "lastText": "阿衡团队管家· 12-29 18:58已在底部时到达的新消息：应自动跟随到底部并保持最新消息可见。",
+      "firstVisibleText": "我的需求 · 12-29 18:55第 138 条历史消息：请继续按计划推进，并同步当前进度。",
+      "contentOverflowX": null,
+      "scrollOverflowX": false,
+      "scrollHeight": 12172,
+      "clientHeight": 428,
+      "rect": {
+        "top": 193,
+        "bottom": 621,
+        "height": 428,
+        "width": 419
+      },
+      "jump": {
+        "visible": false
+      }
+    },
+    "top": {
+      "present": true,
+      "count": 142,
+      "scrollTop": 0,
+      "max": 11744,
+      "atBottom": false,
+      "lastVisible": false,
+      "lastText": "阿衡团队管家· 12-29 18:58已在底部时到达的新消息：应自动跟随到底部并保持最新消息可见。",
+      "firstVisibleText": "阿衡团队管家· 12-29 16:38第 1 条历史消息：已同步进度：1 / 140，待确认项保持在方案中，不会自动确认",
+      "contentOverflowX": null,
+      "scrollOverflowX": false,
+      "scrollHeight": 12172,
+      "clientHeight": 428,
+      "rect": {
+        "top": 193,
+        "bottom": 621,
+        "height": 428,
+        "width": 419
+      },
+      "jump": {
+        "visible": false
+      },
+      "firstChunkVisible": true
+    },
+    "finalCount": 142,
+    "calls": []
+  },
+  "baseline-dialog-1024": {
+    "scenario": "dialog",
+    "stop": "normal",
+    "mode": "before",
+    "fixture": "dialog",
+    "width": 994,
+    "height": 758,
+    "hasNewUi": false,
+    "normal": {
+      "present": true,
+      "size": null,
+      "rect": {
+        "top": 175,
+        "bottom": 758,
+        "left": 618,
+        "right": 994,
+        "width": 376,
+        "height": 583
+      },
+      "innerWidth": 994,
+      "innerHeight": 758,
+      "heightRatio": 0.769,
+      "closed": false,
+      "docScroll": 994,
+      "docClient": 994,
+      "board": {
+        "rect": {
+          "top": 322,
+          "bottom": 758,
+          "left": 0,
+          "right": 618,
+          "width": 618,
+          "height": 436
+        },
+        "scrollWidth": 1320,
+        "clientWidth": 618
+      },
+      "scrollRect": {
+        "top": 224,
+        "bottom": 621,
+        "left": 619,
+        "right": 994,
+        "width": 375,
+        "height": 397
+      },
+      "composerVisible": true,
+      "composerRect": {
+        "top": 621,
+        "bottom": 758,
+        "left": 619,
+        "right": 994,
+        "width": 375,
+        "height": 137
+      },
+      "headButtons": [
+        "原生会话",
+        "⟩"
+      ],
+      "headRect": {
+        "top": 175,
+        "bottom": 224,
+        "left": 619,
+        "right": 994,
+        "width": 375,
+        "height": 49
+      },
+      "widePressed": null,
+      "fullPressed": null,
+      "grip": false,
+      "pref": null,
+      "layout": null,
+      "planPresent": true,
+      "planOverflowX": false,
+      "scrollAtTop": false
+    },
+    "calls": []
+  },
+  "baseline-dialog-1366": {
+    "scenario": "dialog",
+    "stop": "normal",
+    "mode": "before",
+    "fixture": "dialog",
+    "width": 1336,
+    "height": 758,
+    "hasNewUi": false,
+    "normal": {
+      "present": true,
+      "size": null,
+      "rect": {
+        "top": 144,
+        "bottom": 758,
+        "left": 916,
+        "right": 1336,
+        "width": 420,
+        "height": 614
+      },
+      "innerWidth": 1336,
+      "innerHeight": 758,
+      "heightRatio": 0.81,
+      "closed": false,
+      "docScroll": 1336,
+      "docClient": 1336,
+      "board": {
+        "rect": {
+          "top": 259,
+          "bottom": 758,
+          "left": 0,
+          "right": 916,
+          "width": 916,
+          "height": 499
+        },
+        "scrollWidth": 1320,
+        "clientWidth": 916
+      },
+      "scrollRect": {
+        "top": 193,
+        "bottom": 621,
+        "left": 917,
+        "right": 1336,
+        "width": 419,
+        "height": 428
+      },
+      "composerVisible": true,
+      "composerRect": {
+        "top": 621,
+        "bottom": 758,
+        "left": 917,
+        "right": 1336,
+        "width": 419,
+        "height": 137
+      },
+      "headButtons": [
+        "原生会话",
+        "⟩"
+      ],
+      "headRect": {
+        "top": 144,
+        "bottom": 193,
+        "left": 917,
+        "right": 1336,
+        "width": 419,
+        "height": 49
+      },
+      "widePressed": null,
+      "fullPressed": null,
+      "grip": false,
+      "pref": null,
+      "layout": null,
+      "planPresent": true,
+      "planOverflowX": false,
+      "scrollAtTop": false
+    },
+    "calls": []
+  },
+  "baseline-dialog-1440": {
+    "scenario": "dialog",
+    "stop": "normal",
+    "mode": "before",
+    "fixture": "dialog",
+    "width": 1410,
+    "height": 758,
+    "hasNewUi": false,
+    "normal": {
+      "present": true,
+      "size": null,
+      "rect": {
+        "top": 144,
+        "bottom": 758,
+        "left": 990,
+        "right": 1410,
+        "width": 420,
+        "height": 614
+      },
+      "innerWidth": 1410,
+      "innerHeight": 758,
+      "heightRatio": 0.81,
+      "closed": false,
+      "docScroll": 1410,
+      "docClient": 1410,
+      "board": {
+        "rect": {
+          "top": 259,
+          "bottom": 758,
+          "left": 0,
+          "right": 990,
+          "width": 990,
+          "height": 499
+        },
+        "scrollWidth": 1320,
+        "clientWidth": 990
+      },
+      "scrollRect": {
+        "top": 193,
+        "bottom": 621,
+        "left": 991,
+        "right": 1410,
+        "width": 419,
+        "height": 428
+      },
+      "composerVisible": true,
+      "composerRect": {
+        "top": 621,
+        "bottom": 758,
+        "left": 991,
+        "right": 1410,
+        "width": 419,
+        "height": 137
+      },
+      "headButtons": [
+        "原生会话",
+        "⟩"
+      ],
+      "headRect": {
+        "top": 144,
+        "bottom": 193,
+        "left": 991,
+        "right": 1410,
+        "width": 419,
+        "height": 49
+      },
+      "widePressed": null,
+      "fullPressed": null,
+      "grip": false,
+      "pref": null,
+      "layout": null,
+      "planPresent": true,
+      "planOverflowX": false,
+      "scrollAtTop": false
+    },
+    "calls": []
+  },
+  "baseline-dialog-1920": {
+    "scenario": "dialog",
+    "stop": "normal",
+    "mode": "before",
+    "fixture": "dialog",
+    "width": 1890,
+    "height": 938,
+    "hasNewUi": false,
+    "normal": {
+      "present": true,
+      "size": null,
+      "rect": {
+        "top": 144,
+        "bottom": 938,
+        "left": 1470,
+        "right": 1890,
+        "width": 420,
+        "height": 794
+      },
+      "innerWidth": 1890,
+      "innerHeight": 938,
+      "heightRatio": 0.846,
+      "closed": false,
+      "docScroll": 1890,
+      "docClient": 1890,
+      "board": {
+        "rect": {
+          "top": 259,
+          "bottom": 938,
+          "left": 0,
+          "right": 1470,
+          "width": 1470,
+          "height": 679
+        },
+        "scrollWidth": 1470,
+        "clientWidth": 1470
+      },
+      "scrollRect": {
+        "top": 193,
+        "bottom": 801,
+        "left": 1471,
+        "right": 1890,
+        "width": 419,
+        "height": 608
+      },
+      "composerVisible": true,
+      "composerRect": {
+        "top": 801,
+        "bottom": 938,
+        "left": 1471,
+        "right": 1890,
+        "width": 419,
+        "height": 137
+      },
+      "headButtons": [
+        "原生会话",
+        "⟩"
+      ],
+      "headRect": {
+        "top": 144,
+        "bottom": 193,
+        "left": 1471,
+        "right": 1890,
+        "width": 419,
+        "height": 49
+      },
+      "widePressed": null,
+      "fullPressed": null,
+      "grip": false,
+      "pref": null,
+      "layout": null,
+      "planPresent": true,
+      "planOverflowX": false,
+      "scrollAtTop": false
+    },
+    "calls": []
+  },
+  "baseline-plan-1440": {
+    "scenario": "plan",
+    "stop": "initial",
+    "mode": "before",
+    "fixture": "plan",
+    "width": 1410,
+    "height": 758,
+    "hasNewUi": false,
+    "initial": {
+      "present": true,
+      "rect": {
+        "top": -1020,
+        "bottom": 607,
+        "left": 1005,
+        "right": 1396,
+        "width": 391,
+        "height": 1627
+      },
+      "hasShell": false,
+      "layout": null,
+      "col": {
+        "present": false
+      },
+      "gate": null,
+      "confirm": {
+        "present": true,
+        "disabled": true,
+        "text": "确认并开始",
+        "title": "请先勾选「允许重叠」或「已核实非重复，继续确认」"
+      },
+      "labels": {
+        "actions": "方案操作 · 方案总览",
+        "kickers": [],
+        "groups": [],
+        "taskbar": "工作包明细 · 3 个全部展开"
+      },
+      "sections": {
+        "header": {
+          "bg": "rgba(0, 0, 0, 0)",
+          "borderLeft": "rgb(244, 241, 235)",
+          "borderLeftWidth": "0px"
+        },
+        "tasks": {
+          "bg": null,
+          "borderLeft": null,
+          "borderLeftWidth": null
+        },
+        "actions": {
+          "bg": "rgb(18, 20, 26)",
+          "borderLeft": "rgb(255, 107, 61)",
+          "borderLeftWidth": "3px",
+          "position": "sticky"
+        },
+        "groups": [],
+        "distinctBgs": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(18, 20, 26)"
+        ],
+        "distinctGroupBorders": []
+      },
+      "contrast": {
+        "reqTitle": 17.34,
+        "byline": 8.8,
+        "summaryLabel": 4.7,
+        "taskTitle": 15.29,
+        "groupLabel": null,
+        "sectionKicker": null,
+        "touchTag": 8.23,
+        "overlapTitle": null,
+        "overlapItemMsg": null,
+        "overlapCheckLabel": 16.33,
+        "overlapStatus": null,
+        "overlapRatio": null,
+        "overlapFoot": null,
+        "gateText": null,
+        "actionsLabel": 5.02,
+        "actionBtn": 6.8
+      },
+      "tasks": 3,
+      "overflow": {
+        "plan": false,
+        "doc": false,
+        "col": null,
+        "actions": false,
+        "gate": null
+      },
+      "buttons": [
+        "编辑方案",
+        "确认并开始",
+        "放弃"
+      ]
+    },
+    "noOverlapConfirm": {
+      "calls": [],
+      "toasts": [],
+      "planPresent": true,
+      "confirmAfter": true
+    },
+    "calls": []
+  }
+}

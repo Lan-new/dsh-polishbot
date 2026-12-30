@@ -1,0 +1,34 @@
+{
+  "capturedAt": "2026-12-30T05:00:56.975Z",
+  "servedClient": {
+    "status": 200,
+    "combinedBundleBytes": 11352203,
+    "rev": "ef131566d5c5",
+    "markers": {
+      "githubConnection": true,
+      "githubPreview": true,
+      "githubCreateSubmission": true,
+      "githubRetrySubmission": true,
+      "githubCancelSubmission": true,
+      "githubSubmission": true,
+      "githubSubmissions": true,
+      "github-ui": true,
+      "data-github": true,
+      "data-settings-section": true,
+      "offPeakWindowDisplay": true,
+      "rememberChatScroll": true,
+      "compactTaskAutoLabel": true,
+      "chat-markdown": true
+    }
+  },
+  "runningHost": {
+    "note": "DSH Web process 22832/29876 started 2026-12-30 08:26, before T-15/T-16/T-17 integration into main (main advanced 4b2ec03 -> 7fc3f9d). The running DSH serves the new client bundle from disk, but its in-memory host is still the old module: RPC githubConnection is unknown until DSH is restarted. Restart is required for the GitHub host RPC to function.",
+    "stateOk": true,
+    "projectConfigGithub": null,
+    "projectGithubSubmissionsPresent": false,
+    "githubConnectionRpc": {
+      "ok": false,
+      "error": "未知操作：githubConnection"
+    }
+  }
+}

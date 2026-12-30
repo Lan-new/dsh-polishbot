@@ -1,0 +1,30 @@
+[2026-12-28T04:47:33.236Z] PASS real DSH plugin loaded with T-50 fields (HMR reload verified) — P-3 milestones=13
+[2026-12-28T04:47:34.098Z] P1 project=P-13 stewardSession=session-bcd48c79-8c7a-444a-aeaf-93d38ff36472 workspace=C:\Users\ADMIN~1\AppData\Local\Temp\dsh-t52-p1-EeTkSk
+[2026-12-28T04:47:35.455Z] PASS real box bound & authorized — boxSession=session-5936e46d-d1d7-4588-ae3f-0dc9ea04cb11
+[2026-12-28T04:47:35.559Z] milestone M-1 farStart=2026-12-28T13:47
+[2026-12-28T04:47:41.430Z] history task T-1 status=review
+[2026-12-28T04:47:42.344Z] PASS history task accepted with changedFiles host/shared.js (overlap source) — changedFiles=["host/shared.js"]
+[2026-12-28T04:47:42.411Z] requirement R-1 submitted; waiting for real steward pending plan...
+[2026-12-28T04:47:46.398Z] PASS real steward proposed pending 2-task plan before start — plan=PL-1
+[2026-12-28T04:47:47.274Z] PASS before startAt: gate-passed task under milestone is ready but not dispatched — status=ready holdReason=等待里程碑「R19-M-Auto」开始时间（2026-12-28T13:47）到达后再派发
+[2026-12-28T04:47:47.274Z] PASS before startAt: pending plan not auto-confirmed and no plan tasks created — planStatus=pending
+[2026-12-28T04:47:49.515Z] PASS milestone startAt scheduled to near future — startAt=2026-12-28T12:49
+[2026-12-28T04:47:49.515Z] waiting 71s for startAt 2026-12-28T12:49 (no user action after this point; patrol should auto-advance)...
+[2026-12-28T04:49:02.824Z] plan auto-confirmed: PL-1; tasks=T-3,T-4
+[2026-12-28T04:49:02.824Z] PASS auto plan confirm with overlap auto-allow + trail (no user action) — external=1
+[2026-12-28T04:49:02.824Z] PASS auto gate2 for plan task1 with overlap auto-allow — task=T-3 gate2=true
+[2026-12-28T04:49:11.152Z] PASS real DSH box tool approval occurred and decided allowed-once — asked=1 decided=[{"id":"1df3fd17-de13-4004-b8a9-d8814bf2e565","outcome":"allowed-once"}]
+[2026-12-28T04:49:11.152Z] PASS real approval auto-allowed by plugin autonomy (audit + no manual click) — audit=[{"toolName":"pwsh","callId":"call_00_fSIl5bOzyvp5Bq1vO6Op9856","milestoneId":"M-1"}]
+[2026-12-28T04:49:11.152Z] PASS real box pwsh escalation command actually wrote outside file — file=C:\Users\ADMIN~1\AppData\Local\Temp\r19-approval-1798433253238.txt
+[2026-12-28T04:49:11.152Z] PASS task1 auto-accepted (autonomy) and done — status=done autoAccepted=true
+[2026-12-28T04:49:16.434Z] PASS real box needs_input auto-answered and re-dispatched — autoAnswers=1 audit=1
+[2026-12-28T04:49:16.434Z] PASS task2 auto-accepted after needs_input auto reply — status=done autoAccepted=true
+[2026-12-28T04:49:19.393Z] PASS time-gated task auto-dispatched after startAt and auto-accepted — status=done autoAccepted=true
+[2026-12-28T04:49:19.393Z] PASS requirement done after all autonomous tasks
+[2026-12-28T04:49:19.394Z] PASS plan_confirmed/gate2/dispatch/accept/overlap audit actions all present — actions=["plan_confirmed","overlap_acknowledged","gate2_confirmed","task_dispatched","task_accepted","approval_allowed","box_question_auto_answered"]
+[2026-12-28T04:49:19.394Z] PASS all autonomy audit entries carry auto/at/milestone/basis — entries=14
+[2026-12-28T04:49:20.624Z] PASS clear startAt → disabled; earlier auto actions retained — status=disabled audit=16 (prior=14)
+[2026-12-28T04:49:25.659Z] PASS after clearing startAt, report done stays review (subsequent auto acceptance stopped) — status=review autoAccepted=false audit=16
+[2026-12-28T04:49:33.890Z] PASS after clear startAt out-of-scope task keeps manual gate2 (no auto advance) — status=ready gate2=false audit=16
+[2026-12-28T04:49:41.198Z] PASS P2 real verify failure: autonomous acceptance blocked (verify_failed), not done/faked — status=blocked blockReason=verify_failed
+[2026-12-28T04:49:41.199Z] PASS P2 real verify failure: alert + task_accept_failed audit present — alerts=1 audit=["task_dispatched","task_accept_failed"]

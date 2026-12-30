@@ -1,0 +1,36 @@
+{
+  "capturedAt": "2026-12-29T11:33:27.077Z",
+  "runtimeCheckout": "D:/dsh-0.4.0-rc.1",
+  "command": "DSH_CHECKOUT=D:/dsh-0.4.0-rc.1 node scripts/build-client.mjs",
+  "builtBytes": 1423316,
+  "builtSha256": "53531dda28810778427be75fc948c32908832152d0717de18a6d2d5db299248c",
+  "committedHead": "8ef128f1bba0896fd8ae0df72394f762efe2d12b",
+  "committedClientSha256": "53531dda28810778427be75fc948c32908832152d0717de18a6d2d5db299248c",
+  "identicalToCommitted": true,
+  "markers": {
+    "task-list-pref-v1": true,
+    "compactTaskAutoLabel": true,
+    "doneCollapsed": true,
+    "density": true,
+    "cw-row-more": true,
+    "cw-time-subhead": true,
+    "compactAutonomyLabel": true,
+    "autonomy-details-toggle": true,
+    "rememberChatScroll": true,
+    "PlanOverlapColumn": true,
+    "dialog-pref-v1": true,
+    "offPeakCustom": true,
+    "offPeakWindowDisplay": true
+  },
+  "sourceMarkers": {
+    "t12SourceFiles": [
+      "client/main.jsx",
+      "client/styles.js",
+      "client.js",
+      "tests/task-density.test.js",
+      "scripts/verify-task-density-preview.mjs"
+    ],
+    "t10Evidence": "docs/evidence/t10/ (compact autonomy overview; already in main since 5730a18)",
+    "t11Evidence": "docs/evidence/t11/after/ (task density preview)"
+  }
+}

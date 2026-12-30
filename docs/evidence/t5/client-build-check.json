@@ -1,0 +1,11 @@
+{
+  "builtAt": "2026-12-29T04:03:57.776Z",
+  "runtimeCheckout": "D:/dsh-0.4.0-rc.1",
+  "script": "scripts/build-client.mjs",
+  "bytes": 533338,
+  "charLength": 533297,
+  "hasOffPeakCode": true,
+  "hasOffPeakLabelFragments": true,
+  "hasOffPeakWindowDisplay": true,
+  "hasPeakPaused": true
+}

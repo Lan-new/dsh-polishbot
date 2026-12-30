@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AI collaboration workbench",
+    "description": "Organizes DSH work by project: one steward session, N bound collaboration-box sessions and a shared task board. Create a project, bind existing sessions as boxes with explicit responsibilities and per-box steward authorization, then submit requirements in the steward dialog: the steward proposes a task plan, you confirm it, tasks are dispatched by dependency and box availability, outputs enter review for your acceptance, and accepted branches are merged into the integration branch. Adds a sidebar entry named 协作工作台 and a dedicated steward agent preset; it never creates collaboration-box sessions for you and never lets the steward accept tasks or change authorization."
+  }
+}

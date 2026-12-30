@@ -1,0 +1,28 @@
+{
+  "capturedAt": "2026-12-29T11:10:28.787Z",
+  "servedClient": {
+    "status": 200,
+    "combinedBundleBytes": 11722355,
+    "rev": "8daaa4df0e22",
+    "markers": {
+      "rememberChatScroll": true,
+      "seenChat": true,
+      "keepChatPosition": true,
+      "PlanOverlapColumn": true,
+      "planOverlapItemsOf": true,
+      "cw-overlap-check": true,
+      "cw-plan-shell": true,
+      "dialog-pref-v1": true
+    }
+  },
+  "runningHost": {
+    "note": "DSH Web process 14484/14500 started 2026-12-29 12:37 (before R-13/T-14 commits); R-16 is a frontend-only change (no host/RPC change), so the running DSH already serves the new client bundle. A browser hard refresh loads it. The stale in-memory host still reports the old off-peak default (00:30-08:30); restarting DSH is only needed for the R-13 backend schedule change, not for R-16 UI.",
+    "offPeakWindow": {
+      "start": "00:30",
+      "end": "08:30",
+      "mode": null
+    },
+    "projectConfigOffPeak": null,
+    "profileLink": "link:D:/DSH work/DSH 多智能体协同工作台/dsh-collab-workbench"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "baseline-column-1440": {
+    "scenario": "column-view",
+    "fixture": "main",
+    "mode": "before",
+    "width": 1410,
+    "height": 758,
+    "column": {
+      "present": true,
+      "count": "3 项",
+      "headerText": "重叠校验3 项收起",
+      "headerHasAll": false,
+      "fullscreenBtn": null,
+      "items": [
+        {
+          "id": "internal:0",
+          "kind": "internal",
+          "checked": "false",
+          "inputChecked": false,
+          "msg": "#pt-1「修复管家对话滚动定位（底部跟随/历史阅读/重开恢复）」与 #pt-2「管家对话框扩容（放大/还原/全屏/拖拽记忆）」均影响 client/styles.js，存在任务影响范围重叠",
+          "msgLen": 95
+        },
+        {
+          "id": "external:0",
+          "kind": "external",
+          "checked": "false",
+          "inputChecked": false,
+          "msg": "可能重复，先看账本：#pt-1「修复管家对话滚动定位（底部跟随/历史阅读/重开恢复）」影响 client/main.jsx，与历史已合入任务 T-8「聊天滚动位置恢复与长历史优化」的改动文件 client/main.jsx 重叠",
+          "msgLen": 114
+        },
+        {
+          "id": "external:1",
+          "kind": "external",
+          "checked": "false",
+          "inputChecked": false,
+          "msg": "可能重复，先看账本：#pt-3「重叠提示独立列 + 逐项勾选/全选/门禁 + 色块分区」影响 host/engine.js，与协作框 BX-1「DSH多工程AI协作工作台」账本文件 host/engine.js 重叠",
+          "msgLen": 108
+        }
+      ],
+      "all": {
+        "checked": false,
+        "indeterminate": false,
+        "aria": "false",
+        "label": "一键全选"
+      },
+      "allCount": 1,
+      "barAfterItems": false,
+      "barAfterBox": false,
+      "barRect": null,
+      "lastItemRect": {
+        "top": 202,
+        "bottom": 346,
+        "left": 1178,
+        "right": 1372,
+        "width": 194,
+        "height": 144
+      },
+      "status": "待确认 3 项",
+      "ratio": "已选 0/3",
+      "alert": "",
+      "gate": {
+        "state": "blocked",
+        "text": "已选 0/3 · 尚有 3 项重叠提示未勾选，请先核对「重叠校验」列。定位重叠校验"
+      },
+      "confirm": {
+        "disabled": true,
+        "title": "请先在「重叠校验」列逐项勾选全部重叠提示"
+      },
+      "overflowX": false,
+      "colWidth": 214
+    },
+    "before": {
+      "fullscreenButtons": 0,
+      "readerPresent": false,
+      "allAtTop": true
+    },
+    "layout": {
+      "docOverflow": false,
+      "bodyOverflow": false,
+      "colOverflow": false,
+      "readerOverflow": null,
+      "readerBodyOverflow": null,
+      "dialogSize": "normal",
+      "dialogRect": {
+        "top": 144,
+        "bottom": 758,
+        "left": 850,
+        "right": 1410,
+        "width": 560,
+        "height": 614
+      },
+      "readerRect": null
+    },
+    "calls": [
+      {
+        "action": "state",
+        "payload": {
+          "action": "state"
+        }
+      }
+    ]
+  }
+}

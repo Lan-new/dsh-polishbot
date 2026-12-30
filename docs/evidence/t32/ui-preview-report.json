@@ -1,0 +1,2838 @@
+{
+  "generatedAt": "2026-12-26T04:38:02.733Z",
+  "note": "component-level preview (real PlanEditor + real CSS + React 18 + headless Edge), NOT the running DSH workbench",
+  "scenarios": {
+    "overview": {
+      "mode": "overview",
+      "width": 376,
+      "layout": {
+        "docScrollWidth": 1176,
+        "innerWidth": 1176,
+        "plans": [
+          {
+            "id": "cw-plan-PL-9",
+            "req": "需求 R-7",
+            "reqTitle": "任务板任务信息层级优化（待确认方案的任务卡更易扫读）",
+            "planHead": "拆解方案 PL-9 待确认 共 4 条任务",
+            "width": 376,
+            "height": 1253,
+            "scrollWidth": 374,
+            "clientWidth": 374,
+            "top": 14,
+            "bottom": 1267,
+            "overflow": [],
+            "overlaps": [],
+            "cards": [
+              {
+                "top": 272,
+                "bottom": 473,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-1",
+                "title": "实现计算器核心模块与单元测试",
+                "titleAttr": "实现计算器核心模块与单元测试",
+                "titleLines": 1,
+                "descText": "在任务 worktree 的 src/calculator.js 中以 CommonJS 导出 add 与 multiply 两个函数；在 test/calculator.test.js 中补充边界用例（0、负数、小数、超大数）并确保 node --test 全部通过。这里特意写一段很长的描述用于验证三级信息默认两行限行、可点击展开与收起的效果。",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 4 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P0",
+                    "title": "优先级 P0",
+                    "cls": "cw-plan-l2-tag cw-prio P0"
+                  },
+                  {
+                    "text": "协作框：工程实现协作框",
+                    "title": "协作框 BX-1 · 工程实现协作框",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "无依赖",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag muted"
+                  },
+                  {
+                    "text": "◆ v0.1",
+                    "title": "里程碑 v0.1",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2026-12-28",
+                    "title": "截止日 2026-12-28",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#代码",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#测试",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "src/calculator.js",
+                    "title": "影响范围 src/calculator.js",
+                    "cls": "cw-plan-l2-tag cw-touch"
+                  },
+                  {
+                    "text": "test/calculator.test.js",
+                    "title": "影响范围 test/calculator.test.js",
+                    "cls": "cw-plan-l2-tag cw-touch"
+                  }
+                ],
+                "touches": [
+                  "src/calculator.js",
+                  "test/calculator.test.js"
+                ],
+                "touchRows": 1
+              },
+              {
+                "top": 480,
+                "bottom": 699,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-2",
+                "title": "补充 README 使用说明与示例",
+                "titleAttr": "补充 README 使用说明与示例",
+                "titleLines": 1,
+                "descText": "在任务 worktree 的 README.md 中补充计算器模块的使用说明，包含 add 与 multiply 的引入方式、参数与返回值说明，并给出至少一个可运行的示例。",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 2 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P1",
+                    "title": "优先级 P1",
+                    "cls": "cw-plan-l2-tag cw-prio P1"
+                  },
+                  {
+                    "text": "协作框：文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "title": "协作框 BX-2 · 文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现计算器核心模块与单元测试",
+                    "title": "依赖 #pt-1 实现计算器核心模块与单元测试",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "◆ v0.1",
+                    "title": "里程碑 v0.1",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2026-12-30",
+                    "title": "截止日 2026-12-30",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#文档",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 706,
+                "bottom": 964,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-3",
+                "title": "界面联调与交互验证（含长标题以验证两行截断与边界清晰度）",
+                "titleAttr": "界面联调与交互验证（含长标题以验证两行截断与边界清晰度）",
+                "titleLines": 2,
+                "descText": "联调命令行入口并验证交互提示、错误处理与退出码。",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 3 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P2",
+                    "title": "优先级 P2",
+                    "cls": "cw-plan-l2-tag cw-prio P2"
+                  },
+                  {
+                    "text": "协作框：未授权协作框 · 未授权",
+                    "title": "协作框 BX-3 · 未授权协作框",
+                    "cls": "cw-plan-l2-tag warn"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现计算器核心模块与单元测试",
+                    "title": "依赖 #pt-1 实现计算器核心模块与单元测试",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 补充 README 使用说明与示例",
+                    "title": "依赖 #pt-2 补充 README 使用说明与示例",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "◆ v0.2",
+                    "title": "里程碑 v0.2",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2027-01-05",
+                    "title": "截止日 2027-01-05",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#前端",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 971,
+                "bottom": 1130,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-4",
+                "title": "发布前回归与验收材料整理",
+                "titleAttr": "发布前回归与验收材料整理",
+                "titleLines": 1,
+                "descText": "（无描述）",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 1 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P3",
+                    "title": "优先级 P3",
+                    "cls": "cw-plan-l2-tag cw-prio P3"
+                  },
+                  {
+                    "text": "协作框：工程实现协作框",
+                    "title": "协作框 BX-1 · 工程实现协作框",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 界面联调与交互验证（含长标题以验证两行截断与边界清晰度）",
+                    "title": "依赖 #pt-3 界面联调与交互验证（含长标题以验证两行截断与边界清晰度）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2027-01-08",
+                    "title": "截止日 2027-01-08",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              }
+            ],
+            "actionInside": true,
+            "actionOverflow": false,
+            "buttons": [
+              "编辑方案",
+              "确认并开始",
+              "放弃"
+            ],
+            "inputs": 0,
+            "alignmentBox": false
+          }
+        ],
+        "actionsOverlap": []
+      }
+    },
+    "overview-expanded": {
+      "mode": "overview",
+      "width": 376,
+      "layout": {
+        "docScrollWidth": 1176,
+        "innerWidth": 1176,
+        "plans": [
+          {
+            "id": "cw-plan-PL-9",
+            "req": "需求 R-7",
+            "reqTitle": "任务板任务信息层级优化（待确认方案的任务卡更易扫读）",
+            "planHead": "拆解方案 PL-9 待确认 共 4 条任务",
+            "width": 376,
+            "height": 1559,
+            "scrollWidth": 374,
+            "clientWidth": 374,
+            "top": 14,
+            "bottom": 1573,
+            "overflow": [],
+            "overlaps": [],
+            "cards": [
+              {
+                "top": 272,
+                "bottom": 623,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-1",
+                "title": "实现计算器核心模块与单元测试",
+                "titleAttr": "实现计算器核心模块与单元测试",
+                "titleLines": 1,
+                "descText": "在任务 worktree 的 src/calculator.js 中以 CommonJS 导出 add 与 multiply 两个函数；在 test/calculator.test.js 中补充边界用例（0、负数、小数、超大数）并确保 node --test 全部通过。这里特意写一段很长的描述用于验证三级信息默认两行限行、可点击展开与收起的效果。",
+                "descOpen": true,
+                "criteriaText": "▾验收标准 · 4 条收起",
+                "criteriaItems": 4,
+                "l2": [
+                  {
+                    "text": "P0",
+                    "title": "优先级 P0",
+                    "cls": "cw-plan-l2-tag cw-prio P0"
+                  },
+                  {
+                    "text": "协作框：工程实现协作框",
+                    "title": "协作框 BX-1 · 工程实现协作框",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "无依赖",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag muted"
+                  },
+                  {
+                    "text": "◆ v0.1",
+                    "title": "里程碑 v0.1",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2026-12-28",
+                    "title": "截止日 2026-12-28",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#代码",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#测试",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "src/calculator.js",
+                    "title": "影响范围 src/calculator.js",
+                    "cls": "cw-plan-l2-tag cw-touch"
+                  },
+                  {
+                    "text": "test/calculator.test.js",
+                    "title": "影响范围 test/calculator.test.js",
+                    "cls": "cw-plan-l2-tag cw-touch"
+                  }
+                ],
+                "touches": [
+                  "src/calculator.js",
+                  "test/calculator.test.js"
+                ],
+                "touchRows": 1
+              },
+              {
+                "top": 630,
+                "bottom": 924,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-2",
+                "title": "补充 README 使用说明与示例",
+                "titleAttr": "补充 README 使用说明与示例",
+                "titleLines": 1,
+                "descText": "在任务 worktree 的 README.md 中补充计算器模块的使用说明，包含 add 与 multiply 的引入方式、参数与返回值说明，并给出至少一个可运行的示例。",
+                "descOpen": true,
+                "criteriaText": "▾验收标准 · 2 条收起",
+                "criteriaItems": 2,
+                "l2": [
+                  {
+                    "text": "P1",
+                    "title": "优先级 P1",
+                    "cls": "cw-plan-l2-tag cw-prio P1"
+                  },
+                  {
+                    "text": "协作框：文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "title": "协作框 BX-2 · 文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现计算器核心模块与单元测试",
+                    "title": "依赖 #pt-1 实现计算器核心模块与单元测试",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "◆ v0.1",
+                    "title": "里程碑 v0.1",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2026-12-30",
+                    "title": "截止日 2026-12-30",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#文档",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 931,
+                "bottom": 1249,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-3",
+                "title": "界面联调与交互验证（含长标题以验证两行截断与边界清晰度）",
+                "titleAttr": "界面联调与交互验证（含长标题以验证两行截断与边界清晰度）",
+                "titleLines": 2,
+                "descText": "联调命令行入口并验证交互提示、错误处理与退出码。",
+                "descOpen": true,
+                "criteriaText": "▾验收标准 · 3 条收起",
+                "criteriaItems": 3,
+                "l2": [
+                  {
+                    "text": "P2",
+                    "title": "优先级 P2",
+                    "cls": "cw-plan-l2-tag cw-prio P2"
+                  },
+                  {
+                    "text": "协作框：未授权协作框 · 未授权",
+                    "title": "协作框 BX-3 · 未授权协作框",
+                    "cls": "cw-plan-l2-tag warn"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现计算器核心模块与单元测试",
+                    "title": "依赖 #pt-1 实现计算器核心模块与单元测试",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 补充 README 使用说明与示例",
+                    "title": "依赖 #pt-2 补充 README 使用说明与示例",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "◆ v0.2",
+                    "title": "里程碑 v0.2",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2027-01-05",
+                    "title": "截止日 2027-01-05",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#前端",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 1256,
+                "bottom": 1436,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-4",
+                "title": "发布前回归与验收材料整理",
+                "titleAttr": "发布前回归与验收材料整理",
+                "titleLines": 1,
+                "descText": "（无描述）",
+                "descOpen": false,
+                "criteriaText": "▾验收标准 · 1 条收起",
+                "criteriaItems": 1,
+                "l2": [
+                  {
+                    "text": "P3",
+                    "title": "优先级 P3",
+                    "cls": "cw-plan-l2-tag cw-prio P3"
+                  },
+                  {
+                    "text": "协作框：工程实现协作框",
+                    "title": "协作框 BX-1 · 工程实现协作框",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 界面联调与交互验证（含长标题以验证两行截断与边界清晰度）",
+                    "title": "依赖 #pt-3 界面联调与交互验证（含长标题以验证两行截断与边界清晰度）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2027-01-08",
+                    "title": "截止日 2027-01-08",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              }
+            ],
+            "actionInside": true,
+            "actionOverflow": false,
+            "buttons": [
+              "编辑方案",
+              "确认并开始",
+              "放弃"
+            ],
+            "inputs": 0,
+            "alignmentBox": false
+          }
+        ],
+        "actionsOverlap": []
+      }
+    },
+    "stress": {
+      "mode": "stress",
+      "width": 376,
+      "layout": {
+        "docScrollWidth": 1176,
+        "innerWidth": 1176,
+        "plans": [
+          {
+            "id": "cw-plan-PL-10",
+            "req": "需求 R-8",
+            "reqTitle": "超长需求标题：用于验证待确认方案头部在窄窗口与长标题下不遮挡、不串行的界面信息层级回归测试需求（第二版）",
+            "planHead": "拆解方案 PL-10 待确认 共 10 条任务",
+            "width": 376,
+            "height": 3182,
+            "scrollWidth": 374,
+            "clientWidth": 374,
+            "top": 14,
+            "bottom": 3196,
+            "overflow": [],
+            "overlaps": [],
+            "cards": [
+              {
+                "top": 321,
+                "bottom": 533,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-1",
+                "title": "实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                "titleAttr": "实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                "titleLines": 2,
+                "descText": "超长描述：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并补充可复现的验收说明文档。在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并补充可复现的验收说明文档。在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并补充可复现的验收说明文档。在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并补充可复现的验收说明文档。无空格链接 https://example.test/very/long/path/without/any/spaces/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 4 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P0",
+                    "title": "优先级 P0",
+                    "cls": "cw-plan-l2-tag cw-prio P0"
+                  },
+                  {
+                    "text": "协作框：工程实现协作框",
+                    "title": "协作框 BX-1 · 工程实现协作框",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "无依赖",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag muted"
+                  },
+                  {
+                    "text": "◆ v0.1-里程碑名称很长用于验证换行与省略",
+                    "title": "里程碑 v0.1-里程碑名称很长用于验证换行与省略",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2026-12-28",
+                    "title": "截止日 2026-12-28",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#核心",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#需要较长的标签名称校验",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#test",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 540,
+                "bottom": 717,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-2",
+                "title": "更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                "titleAttr": "更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                "titleLines": 2,
+                "descText": "（无描述）",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 2 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P1",
+                    "title": "优先级 P1",
+                    "cls": "cw-plan-l2-tag cw-prio P1"
+                  },
+                  {
+                    "text": "协作框：文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "title": "协作框 BX-2 · 文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 724,
+                "bottom": 959,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-3",
+                "title": "title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                "titleAttr": "title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                "titleLines": 2,
+                "descText": "超长无空格字符串：AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                "descOpen": false,
+                "criteriaText": "验收标准 · 0 条（缺少，无法确认）",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P2",
+                    "title": "优先级 P2",
+                    "cls": "cw-plan-l2-tag cw-prio P2"
+                  },
+                  {
+                    "text": "缺协作框：BX-404",
+                    "title": "协作框 BX-404",
+                    "cls": "cw-plan-l2-tag danger"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 966,
+                "bottom": 1205,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-4",
+                "title": "未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                "titleAttr": "未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                "titleLines": 2,
+                "descText": "（无描述）",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 1 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P3",
+                    "title": "优先级 P3",
+                    "cls": "cw-plan-l2-tag cw-prio P3"
+                  },
+                  {
+                    "text": "协作框：未授权协作框 · 未授权",
+                    "title": "协作框 BX-3 · 未授权协作框",
+                    "cls": "cw-plan-l2-tag warn"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "title": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 1212,
+                "bottom": 1461,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-5",
+                "title": "多依赖任务五（依赖 1-4）",
+                "titleAttr": "多依赖任务五（依赖 1-4）",
+                "titleLines": 1,
+                "descText": "依赖较多用于验证二级标签自动换行与不遮挡。",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 2 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P1",
+                    "title": "优先级 P1",
+                    "cls": "cw-plan-l2-tag cw-prio P1"
+                  },
+                  {
+                    "text": "协作框：工程实现协作框",
+                    "title": "协作框 BX-1 · 工程实现协作框",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "title": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "title": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "◆ v0.2",
+                    "title": "里程碑 v0.2",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2027-01-05",
+                    "title": "截止日 2027-01-05",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#集成",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 1468,
+                "bottom": 1723,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-6",
+                "title": "多依赖任务六（依赖 1-5）",
+                "titleAttr": "多依赖任务六（依赖 1-5）",
+                "titleLines": 1,
+                "descText": "（无描述）",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 2 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P2",
+                    "title": "优先级 P2",
+                    "cls": "cw-plan-l2-tag cw-prio P2"
+                  },
+                  {
+                    "text": "协作框：文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "title": "协作框 BX-2 · 文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "title": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "title": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "title": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 1730,
+                "bottom": 2044,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-7",
+                "title": "多依赖任务七（依赖 1-6）",
+                "titleAttr": "多依赖任务七（依赖 1-6）",
+                "titleLines": 1,
+                "descText": "第七个任务的长描述：用于验证长任务列表下任务卡之间边界清晰、可扫读且无重叠。用于验证长任务列表下任务卡之间边界清晰、可扫读且无重叠。用于验证长任务列表下任务卡之间边界清晰、可扫读且无重叠。",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 1 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P0",
+                    "title": "优先级 P0",
+                    "cls": "cw-plan-l2-tag cw-prio P0"
+                  },
+                  {
+                    "text": "协作框：工程实现协作框",
+                    "title": "协作框 BX-1 · 工程实现协作框",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "title": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "title": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "title": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "title": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "◆ v0.3",
+                    "title": "里程碑 v0.3",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2027-01-10",
+                    "title": "截止日 2027-01-10",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#回归",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 2051,
+                "bottom": 2353,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-8",
+                "title": "多依赖任务八（依赖 1-7）",
+                "titleAttr": "多依赖任务八（依赖 1-7）",
+                "titleLines": 1,
+                "descText": "（无描述）",
+                "descOpen": false,
+                "criteriaText": "验收标准 · 0 条（缺少，无法确认）",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P1",
+                    "title": "优先级 P1",
+                    "cls": "cw-plan-l2-tag cw-prio P1"
+                  },
+                  {
+                    "text": "协作框：文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "title": "协作框 BX-2 · 文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "title": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "title": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "title": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "title": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-7 多依赖任务七（依赖 1-6）",
+                    "title": "依赖 #pt-7 多依赖任务七（依赖 1-6）",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 2360,
+                "bottom": 2703,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-9",
+                "title": "多依赖任务九（依赖 1-8）",
+                "titleAttr": "多依赖任务九（依赖 1-8）",
+                "titleLines": 1,
+                "descText": "任务九描述。",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 2 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P2",
+                    "title": "优先级 P2",
+                    "cls": "cw-plan-l2-tag cw-prio P2"
+                  },
+                  {
+                    "text": "缺协作框：已解绑协作框",
+                    "title": "协作框 BX-4 · 已解绑协作框",
+                    "cls": "cw-plan-l2-tag danger"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "title": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "title": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "title": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "title": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-7 多依赖任务七（依赖 1-6）",
+                    "title": "依赖 #pt-7 多依赖任务七（依赖 1-6）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-8 多依赖任务八（依赖 1-7）",
+                    "title": "依赖 #pt-8 多依赖任务八（依赖 1-7）",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 2710,
+                "bottom": 3059,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-10",
+                "title": "多依赖任务十（依赖 1-9，空可选字段）",
+                "titleAttr": "多依赖任务十（依赖 1-9，空可选字段）",
+                "titleLines": 1,
+                "descText": "（无描述）",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 1 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P3",
+                    "title": "优先级 P3",
+                    "cls": "cw-plan-l2-tag cw-prio P3"
+                  },
+                  {
+                    "text": "协作框：文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "title": "协作框 BX-2 · 文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "title": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "title": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "title": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "title": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-7 多依赖任务七（依赖 1-6）",
+                    "title": "依赖 #pt-7 多依赖任务七（依赖 1-6）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-8 多依赖任务八（依赖 1-7）",
+                    "title": "依赖 #pt-8 多依赖任务八（依赖 1-7）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-9 多依赖任务九（依赖 1-8）",
+                    "title": "依赖 #pt-9 多依赖任务九（依赖 1-8）",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              }
+            ],
+            "actionInside": true,
+            "actionOverflow": false,
+            "buttons": [
+              "编辑方案",
+              "确认并开始",
+              "放弃"
+            ],
+            "inputs": 0,
+            "alignmentBox": false
+          }
+        ],
+        "actionsOverlap": []
+      }
+    },
+    "narrow": {
+      "mode": "narrow",
+      "width": 300,
+      "layout": {
+        "docScrollWidth": 1176,
+        "innerWidth": 1176,
+        "plans": [
+          {
+            "id": "cw-plan-PL-10",
+            "req": "需求 R-8",
+            "reqTitle": "超长需求标题：用于验证待确认方案头部在窄窗口与长标题下不遮挡、不串行的界面信息层级回归测试需求（第二版）",
+            "planHead": "拆解方案 PL-10 待确认 共 10 条任务",
+            "width": 300,
+            "height": 3310,
+            "scrollWidth": 298,
+            "clientWidth": 298,
+            "top": 14,
+            "bottom": 3324,
+            "overflow": [],
+            "overlaps": [],
+            "cards": [
+              {
+                "top": 391,
+                "bottom": 627,
+                "left": 23,
+                "right": 305,
+                "seq": "#pt-1",
+                "title": "实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                "titleAttr": "实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                "titleLines": 2,
+                "descText": "超长描述：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并补充可复现的验收说明文档。在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并补充可复现的验收说明文档。在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并补充可复现的验收说明文档。在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并补充可复现的验收说明文档。无空格链接 https://example.test/very/long/path/without/any/spaces/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 4 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P0",
+                    "title": "优先级 P0",
+                    "cls": "cw-plan-l2-tag cw-prio P0"
+                  },
+                  {
+                    "text": "协作框：工程实现协作框",
+                    "title": "协作框 BX-1 · 工程实现协作框",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "无依赖",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag muted"
+                  },
+                  {
+                    "text": "◆ v0.1-里程碑名称很长用于验证换行与省略",
+                    "title": "里程碑 v0.1-里程碑名称很长用于验证换行与省略",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2026-12-28",
+                    "title": "截止日 2026-12-28",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#核心",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#需要较长的标签名称校验",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#test",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 634,
+                "bottom": 811,
+                "left": 23,
+                "right": 305,
+                "seq": "#pt-2",
+                "title": "更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                "titleAttr": "更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                "titleLines": 2,
+                "descText": "（无描述）",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 2 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P1",
+                    "title": "优先级 P1",
+                    "cls": "cw-plan-l2-tag cw-prio P1"
+                  },
+                  {
+                    "text": "协作框：文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "title": "协作框 BX-2 · 文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 818,
+                "bottom": 1053,
+                "left": 23,
+                "right": 305,
+                "seq": "#pt-3",
+                "title": "title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                "titleAttr": "title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                "titleLines": 2,
+                "descText": "超长无空格字符串：AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                "descOpen": false,
+                "criteriaText": "验收标准 · 0 条（缺少，无法确认）",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P2",
+                    "title": "优先级 P2",
+                    "cls": "cw-plan-l2-tag cw-prio P2"
+                  },
+                  {
+                    "text": "缺协作框：BX-404",
+                    "title": "协作框 BX-404",
+                    "cls": "cw-plan-l2-tag danger"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 1060,
+                "bottom": 1300,
+                "left": 23,
+                "right": 305,
+                "seq": "#pt-4",
+                "title": "未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                "titleAttr": "未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                "titleLines": 2,
+                "descText": "（无描述）",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 1 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P3",
+                    "title": "优先级 P3",
+                    "cls": "cw-plan-l2-tag cw-prio P3"
+                  },
+                  {
+                    "text": "协作框：未授权协作框 · 未授权",
+                    "title": "协作框 BX-3 · 未授权协作框",
+                    "cls": "cw-plan-l2-tag warn"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "title": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 1307,
+                "bottom": 1556,
+                "left": 23,
+                "right": 305,
+                "seq": "#pt-5",
+                "title": "多依赖任务五（依赖 1-4）",
+                "titleAttr": "多依赖任务五（依赖 1-4）",
+                "titleLines": 1,
+                "descText": "依赖较多用于验证二级标签自动换行与不遮挡。",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 2 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P1",
+                    "title": "优先级 P1",
+                    "cls": "cw-plan-l2-tag cw-prio P1"
+                  },
+                  {
+                    "text": "协作框：工程实现协作框",
+                    "title": "协作框 BX-1 · 工程实现协作框",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "title": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "title": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "◆ v0.2",
+                    "title": "里程碑 v0.2",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2027-01-05",
+                    "title": "截止日 2027-01-05",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#集成",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 1563,
+                "bottom": 1817,
+                "left": 23,
+                "right": 305,
+                "seq": "#pt-6",
+                "title": "多依赖任务六（依赖 1-5）",
+                "titleAttr": "多依赖任务六（依赖 1-5）",
+                "titleLines": 1,
+                "descText": "（无描述）",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 2 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P2",
+                    "title": "优先级 P2",
+                    "cls": "cw-plan-l2-tag cw-prio P2"
+                  },
+                  {
+                    "text": "协作框：文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "title": "协作框 BX-2 · 文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "title": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "title": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "title": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 1824,
+                "bottom": 2138,
+                "left": 23,
+                "right": 305,
+                "seq": "#pt-7",
+                "title": "多依赖任务七（依赖 1-6）",
+                "titleAttr": "多依赖任务七（依赖 1-6）",
+                "titleLines": 1,
+                "descText": "第七个任务的长描述：用于验证长任务列表下任务卡之间边界清晰、可扫读且无重叠。用于验证长任务列表下任务卡之间边界清晰、可扫读且无重叠。用于验证长任务列表下任务卡之间边界清晰、可扫读且无重叠。",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 1 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P0",
+                    "title": "优先级 P0",
+                    "cls": "cw-plan-l2-tag cw-prio P0"
+                  },
+                  {
+                    "text": "协作框：工程实现协作框",
+                    "title": "协作框 BX-1 · 工程实现协作框",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "title": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "title": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "title": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "title": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "◆ v0.3",
+                    "title": "里程碑 v0.3",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2027-01-10",
+                    "title": "截止日 2027-01-10",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#回归",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 2145,
+                "bottom": 2447,
+                "left": 23,
+                "right": 305,
+                "seq": "#pt-8",
+                "title": "多依赖任务八（依赖 1-7）",
+                "titleAttr": "多依赖任务八（依赖 1-7）",
+                "titleLines": 1,
+                "descText": "（无描述）",
+                "descOpen": false,
+                "criteriaText": "验收标准 · 0 条（缺少，无法确认）",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P1",
+                    "title": "优先级 P1",
+                    "cls": "cw-plan-l2-tag cw-prio P1"
+                  },
+                  {
+                    "text": "协作框：文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "title": "协作框 BX-2 · 文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "title": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "title": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "title": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "title": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-7 多依赖任务七（依赖 1-6）",
+                    "title": "依赖 #pt-7 多依赖任务七（依赖 1-6）",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 2454,
+                "bottom": 2797,
+                "left": 23,
+                "right": 305,
+                "seq": "#pt-9",
+                "title": "多依赖任务九（依赖 1-8）",
+                "titleAttr": "多依赖任务九（依赖 1-8）",
+                "titleLines": 1,
+                "descText": "任务九描述。",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 2 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P2",
+                    "title": "优先级 P2",
+                    "cls": "cw-plan-l2-tag cw-prio P2"
+                  },
+                  {
+                    "text": "缺协作框：已解绑协作框",
+                    "title": "协作框 BX-4 · 已解绑协作框",
+                    "cls": "cw-plan-l2-tag danger"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "title": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "title": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "title": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "title": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-7 多依赖任务七（依赖 1-6）",
+                    "title": "依赖 #pt-7 多依赖任务七（依赖 1-6）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-8 多依赖任务八（依赖 1-7）",
+                    "title": "依赖 #pt-8 多依赖任务八（依赖 1-7）",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 2804,
+                "bottom": 3171,
+                "left": 23,
+                "right": 305,
+                "seq": "#pt-10",
+                "title": "多依赖任务十（依赖 1-9，空可选字段）",
+                "titleAttr": "多依赖任务十（依赖 1-9，空可选字段）",
+                "titleLines": 2,
+                "descText": "（无描述）",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 1 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P3",
+                    "title": "优先级 P3",
+                    "cls": "cw-plan-l2-tag cw-prio P3"
+                  },
+                  {
+                    "text": "协作框：文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "title": "协作框 BX-2 · 文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "title": "依赖 #pt-1 实现超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖，并补充可复现的验收说明文档",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "title": "依赖 #pt-2 更新 README 使用说明与可复现示例（无截止日、无里程碑、无标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "title": "依赖 #pt-3 title_without_spaces_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "title": "依赖 #pt-4 未授权协作框任务（空描述、无截止日/里程碑/标签）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "title": "依赖 #pt-5 多依赖任务五（依赖 1-4）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "title": "依赖 #pt-6 多依赖任务六（依赖 1-5）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-7 多依赖任务七（依赖 1-6）",
+                    "title": "依赖 #pt-7 多依赖任务七（依赖 1-6）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-8 多依赖任务八（依赖 1-7）",
+                    "title": "依赖 #pt-8 多依赖任务八（依赖 1-7）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-9 多依赖任务九（依赖 1-8）",
+                    "title": "依赖 #pt-9 多依赖任务九（依赖 1-8）",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              }
+            ],
+            "actionInside": true,
+            "actionOverflow": false,
+            "buttons": [
+              "编辑方案",
+              "确认并开始",
+              "放弃"
+            ],
+            "inputs": 0,
+            "alignmentBox": false
+          }
+        ],
+        "actionsOverlap": []
+      }
+    },
+    "multi": {
+      "mode": "multi",
+      "width": 376,
+      "layout": {
+        "docScrollWidth": 1176,
+        "innerWidth": 1176,
+        "plans": [
+          {
+            "id": "cw-plan-PL-8",
+            "req": "需求 R-8",
+            "reqTitle": "超长需求标题：用于验证待确认方案头部在窄窗口与长标题下不遮挡、不串行的界面信息层级回归测试需求（第二版）",
+            "planHead": "拆解方案 PL-8 待确认 共 2 条任务",
+            "width": 376,
+            "height": 691,
+            "scrollWidth": 374,
+            "clientWidth": 374,
+            "top": 14,
+            "bottom": 705,
+            "overflow": [],
+            "overlaps": [],
+            "cards": [
+              {
+                "top": 247,
+                "bottom": 401,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-1",
+                "title": "第二个需求的任务一：准备测试数据与可清理环境",
+                "titleAttr": "第二个需求的任务一：准备测试数据与可清理环境",
+                "titleLines": 1,
+                "descText": "确保回归验证使用临时工程/可清理数据，不影响正式任务。",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 2 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P1",
+                    "title": "优先级 P1",
+                    "cls": "cw-plan-l2-tag cw-prio P1"
+                  },
+                  {
+                    "text": "协作框：工程实现协作框",
+                    "title": "协作框 BX-1 · 工程实现协作框",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "无依赖",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag muted"
+                  },
+                  {
+                    "text": "◆ M-回归",
+                    "title": "里程碑 M-回归",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2026-12-29",
+                    "title": "截止日 2026-12-29",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#测试",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 408,
+                "bottom": 568,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-2",
+                "title": "第二个需求的任务二：整理验收步骤与截图",
+                "titleAttr": "第二个需求的任务二：整理验收步骤与截图",
+                "titleLines": 1,
+                "descText": "（无描述）",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 2 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P2",
+                    "title": "优先级 P2",
+                    "cls": "cw-plan-l2-tag cw-prio P2"
+                  },
+                  {
+                    "text": "协作框：文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "title": "协作框 BX-2 · 文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 第二个需求的任务一：准备测试数据与可清理环境",
+                    "title": "依赖 #pt-1 第二个需求的任务一：准备测试数据与可清理环境",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              }
+            ],
+            "actionInside": true,
+            "actionOverflow": false,
+            "buttons": [
+              "编辑方案",
+              "确认并开始",
+              "放弃"
+            ],
+            "inputs": 0,
+            "alignmentBox": false
+          },
+          {
+            "id": "cw-plan-PL-9",
+            "req": "需求 R-7",
+            "reqTitle": "任务板任务信息层级优化（待确认方案的任务卡更易扫读）",
+            "planHead": "拆解方案 PL-9 待确认 共 4 条任务",
+            "width": 376,
+            "height": 1253,
+            "scrollWidth": 374,
+            "clientWidth": 374,
+            "top": 705,
+            "bottom": 1958,
+            "overflow": [],
+            "overlaps": [],
+            "cards": [
+              {
+                "top": 962,
+                "bottom": 1163,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-1",
+                "title": "实现计算器核心模块与单元测试",
+                "titleAttr": "实现计算器核心模块与单元测试",
+                "titleLines": 1,
+                "descText": "在任务 worktree 的 src/calculator.js 中以 CommonJS 导出 add 与 multiply 两个函数；在 test/calculator.test.js 中补充边界用例（0、负数、小数、超大数）并确保 node --test 全部通过。这里特意写一段很长的描述用于验证三级信息默认两行限行、可点击展开与收起的效果。",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 4 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P0",
+                    "title": "优先级 P0",
+                    "cls": "cw-plan-l2-tag cw-prio P0"
+                  },
+                  {
+                    "text": "协作框：工程实现协作框",
+                    "title": "协作框 BX-1 · 工程实现协作框",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "无依赖",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag muted"
+                  },
+                  {
+                    "text": "◆ v0.1",
+                    "title": "里程碑 v0.1",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2026-12-28",
+                    "title": "截止日 2026-12-28",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#代码",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#测试",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "src/calculator.js",
+                    "title": "影响范围 src/calculator.js",
+                    "cls": "cw-plan-l2-tag cw-touch"
+                  },
+                  {
+                    "text": "test/calculator.test.js",
+                    "title": "影响范围 test/calculator.test.js",
+                    "cls": "cw-plan-l2-tag cw-touch"
+                  }
+                ],
+                "touches": [
+                  "src/calculator.js",
+                  "test/calculator.test.js"
+                ],
+                "touchRows": 1
+              },
+              {
+                "top": 1170,
+                "bottom": 1389,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-2",
+                "title": "补充 README 使用说明与示例",
+                "titleAttr": "补充 README 使用说明与示例",
+                "titleLines": 1,
+                "descText": "在任务 worktree 的 README.md 中补充计算器模块的使用说明，包含 add 与 multiply 的引入方式、参数与返回值说明，并给出至少一个可运行的示例。",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 2 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P1",
+                    "title": "优先级 P1",
+                    "cls": "cw-plan-l2-tag cw-prio P1"
+                  },
+                  {
+                    "text": "协作框：文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "title": "协作框 BX-2 · 文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现计算器核心模块与单元测试",
+                    "title": "依赖 #pt-1 实现计算器核心模块与单元测试",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "◆ v0.1",
+                    "title": "里程碑 v0.1",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2026-12-30",
+                    "title": "截止日 2026-12-30",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#文档",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 1396,
+                "bottom": 1654,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-3",
+                "title": "界面联调与交互验证（含长标题以验证两行截断与边界清晰度）",
+                "titleAttr": "界面联调与交互验证（含长标题以验证两行截断与边界清晰度）",
+                "titleLines": 2,
+                "descText": "联调命令行入口并验证交互提示、错误处理与退出码。",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 3 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P2",
+                    "title": "优先级 P2",
+                    "cls": "cw-plan-l2-tag cw-prio P2"
+                  },
+                  {
+                    "text": "协作框：未授权协作框 · 未授权",
+                    "title": "协作框 BX-3 · 未授权协作框",
+                    "cls": "cw-plan-l2-tag warn"
+                  },
+                  {
+                    "text": "依赖 #pt-1 实现计算器核心模块与单元测试",
+                    "title": "依赖 #pt-1 实现计算器核心模块与单元测试",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-2 补充 README 使用说明与示例",
+                    "title": "依赖 #pt-2 补充 README 使用说明与示例",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "◆ v0.2",
+                    "title": "里程碑 v0.2",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2027-01-05",
+                    "title": "截止日 2027-01-05",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "#前端",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              },
+              {
+                "top": 1661,
+                "bottom": 1821,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-4",
+                "title": "发布前回归与验收材料整理",
+                "titleAttr": "发布前回归与验收材料整理",
+                "titleLines": 1,
+                "descText": "（无描述）",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 1 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P3",
+                    "title": "优先级 P3",
+                    "cls": "cw-plan-l2-tag cw-prio P3"
+                  },
+                  {
+                    "text": "协作框：工程实现协作框",
+                    "title": "协作框 BX-1 · 工程实现协作框",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "依赖 #pt-3 界面联调与交互验证（含长标题以验证两行截断与边界清晰度）",
+                    "title": "依赖 #pt-3 界面联调与交互验证（含长标题以验证两行截断与边界清晰度）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "截止 2027-01-08",
+                    "title": "截止日 2027-01-08",
+                    "cls": "cw-plan-l2-tag"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              }
+            ],
+            "actionInside": true,
+            "actionOverflow": false,
+            "buttons": [
+              "编辑方案",
+              "确认并开始",
+              "放弃"
+            ],
+            "inputs": 0,
+            "alignmentBox": false
+          }
+        ],
+        "actionsOverlap": []
+      }
+    },
+    "edit": {
+      "mode": "edit",
+      "width": 376,
+      "layout": {
+        "docScrollWidth": 1176,
+        "innerWidth": 1176,
+        "plans": [
+          {
+            "id": "cw-plan-PL-9",
+            "req": "需求 R-7",
+            "reqTitle": "任务板任务信息层级优化（待确认方案的任务卡更易扫读）",
+            "planHead": "拆解方案 PL-9 待确认 共 4 条任务",
+            "width": 376,
+            "height": 2062,
+            "scrollWidth": 374,
+            "clientWidth": 374,
+            "top": 14,
+            "bottom": 2076,
+            "overflow": [],
+            "overlaps": [],
+            "cards": [],
+            "actionInside": true,
+            "actionOverflow": false,
+            "buttons": [
+              "＋ 添加任务",
+              "保存修改",
+              "完成编辑",
+              "确认并开始",
+              "放弃"
+            ],
+            "inputs": 49,
+            "alignmentBox": false
+          }
+        ],
+        "actionsOverlap": [],
+        "edit": {
+          "inputs": 49,
+          "dateWidths": [
+            193,
+            193,
+            193,
+            193
+          ],
+          "buttons": [
+            "＋ 添加任务",
+            "保存修改",
+            "完成编辑",
+            "确认并开始",
+            "放弃"
+          ]
+        }
+      }
+    },
+    "overlap": {
+      "mode": "overlap",
+      "width": 376,
+      "overlap": {
+        "before": {
+          "present": true,
+          "text": "⚠ 影响范围重叠（1 项）#pt-1「任务甲」（BX-1「工程实现协作框」）与 #pt-2「任务乙」（BX-2「文档与验收材料整理协作框」）均影响 host/shared.js，存在任务/协作框影响范围重叠允许重叠（我已确认这些任务/协作框影响同一文件/模块）⚠ 可能重复，先看账本（1 项）可能重复，先看账本：#pt-1「任务甲」影响 host/history.js，与历史已合入任务 T-2「历史已合入任务」（BX-1「工程实现协作框」）的改动文件 host/history.js 重叠已核实非重复，继续确认",
+          "titles": [
+            "⚠ 影响范围重叠（1 项）",
+            "⚠ 可能重复，先看账本（1 项）"
+          ],
+          "checkLabels": [
+            "允许重叠（我已确认这些任务/协作框影响同一文件/模块）",
+            "已核实非重复，继续确认"
+          ],
+          "disabled": true
+        },
+        "after": {
+          "disabled": false
+        },
+        "calls": [
+          {
+            "action": "checkPlanOverlap",
+            "payload": {
+              "planId": "PL-11",
+              "tasks": [
+                {
+                  "key": "pt-1",
+                  "title": "任务甲",
+                  "description": "改共享模块",
+                  "acceptanceCriteria": [
+                    "a1"
+                  ],
+                  "boxId": "BX-1",
+                  "dependsOn": [],
+                  "priority": "P1",
+                  "tags": [],
+                  "touches": [
+                    "host/shared.js",
+                    "host/history.js"
+                  ],
+                  "deadline": null,
+                  "milestone": null
+                },
+                {
+                  "key": "pt-2",
+                  "title": "任务乙",
+                  "description": "也改共享模块",
+                  "acceptanceCriteria": [
+                    "a2"
+                  ],
+                  "boxId": "BX-2",
+                  "dependsOn": [],
+                  "priority": "P1",
+                  "tags": [],
+                  "touches": [
+                    "host/shared.js"
+                  ],
+                  "deadline": null,
+                  "milestone": null
+                }
+              ]
+            },
+            "label": "校验重叠"
+          },
+          {
+            "action": "confirmPlan",
+            "payload": {
+              "planId": "PL-11",
+              "tasks": [
+                {
+                  "key": "pt-1",
+                  "title": "任务甲",
+                  "description": "改共享模块",
+                  "acceptanceCriteria": [
+                    "a1"
+                  ],
+                  "boxId": "BX-1",
+                  "dependsOn": [],
+                  "priority": "P1",
+                  "tags": [],
+                  "touches": [
+                    "host/shared.js",
+                    "host/history.js"
+                  ],
+                  "deadline": null,
+                  "milestone": null
+                },
+                {
+                  "key": "pt-2",
+                  "title": "任务乙",
+                  "description": "也改共享模块",
+                  "acceptanceCriteria": [
+                    "a2"
+                  ],
+                  "boxId": "BX-2",
+                  "dependsOn": [],
+                  "priority": "P1",
+                  "tags": [],
+                  "touches": [
+                    "host/shared.js"
+                  ],
+                  "deadline": null,
+                  "milestone": null
+                }
+              ],
+              "allowOverlap": true,
+              "allowDuplicate": true
+            },
+            "label": "确认并开始"
+          }
+        ],
+        "toasts": [
+          {
+            "message": "已确认拆解：任务入板并开始自动派发",
+            "kind": "ok"
+          }
+        ]
+      },
+      "layout": {
+        "docScrollWidth": 1176,
+        "innerWidth": 1176,
+        "plans": [
+          {
+            "id": "cw-plan-PL-11",
+            "req": "需求 R-7",
+            "reqTitle": "任务板任务信息层级优化（待确认方案的任务卡更易扫读）",
+            "planHead": "拆解方案 PL-11 待确认 共 2 条任务",
+            "width": 376,
+            "height": 976,
+            "scrollWidth": 374,
+            "clientWidth": 374,
+            "top": 14,
+            "bottom": 990,
+            "overflow": [],
+            "overlaps": [],
+            "cards": [
+              {
+                "top": 223,
+                "bottom": 383,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-1",
+                "title": "任务甲",
+                "titleAttr": "任务甲",
+                "titleLines": 1,
+                "descText": "改共享模块",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 1 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P1",
+                    "title": "优先级 P1",
+                    "cls": "cw-plan-l2-tag cw-prio P1"
+                  },
+                  {
+                    "text": "协作框：工程实现协作框",
+                    "title": "协作框 BX-1 · 工程实现协作框",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "无依赖",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag muted"
+                  },
+                  {
+                    "text": "host/shared.js",
+                    "title": "影响范围 host/shared.js",
+                    "cls": "cw-plan-l2-tag cw-touch"
+                  },
+                  {
+                    "text": "host/history.js",
+                    "title": "影响范围 host/history.js",
+                    "cls": "cw-plan-l2-tag cw-touch"
+                  }
+                ],
+                "touches": [
+                  "host/shared.js",
+                  "host/history.js"
+                ],
+                "touchRows": 1
+              },
+              {
+                "top": 390,
+                "bottom": 598,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-2",
+                "title": "任务乙",
+                "titleAttr": "任务乙",
+                "titleLines": 1,
+                "descText": "也改共享模块",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 1 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P1",
+                    "title": "优先级 P1",
+                    "cls": "cw-plan-l2-tag cw-prio P1"
+                  },
+                  {
+                    "text": "协作框：文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "title": "协作框 BX-2 · 文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "无依赖",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag muted"
+                  },
+                  {
+                    "text": "host/shared.js",
+                    "title": "影响范围 host/shared.js",
+                    "cls": "cw-plan-l2-tag cw-touch"
+                  }
+                ],
+                "touches": [
+                  "host/shared.js"
+                ],
+                "touchRows": 1
+              }
+            ],
+            "actionInside": true,
+            "actionOverflow": false,
+            "buttons": [
+              "编辑方案",
+              "确认并开始",
+              "放弃"
+            ],
+            "inputs": 2,
+            "alignmentBox": false
+          }
+        ],
+        "actionsOverlap": []
+      }
+    },
+    "alignment": {
+      "mode": "alignment",
+      "width": 376,
+      "alignment": {
+        "present": true,
+        "head": "开工前账本对齐",
+        "titles": [
+          "已有工作",
+          "文件归属",
+          "去重说明"
+        ],
+        "text": "开工前账本对齐已有工作T-1「历史基础任务」 · 协作框 BX-1「工程实现协作框」 · 结论：完成历史基础任务 · 改动：host/a.jsT-7「接口实现」 · 协作框 BX-2「文档与验收材料整理协作框（名称较长用于验证标签换行与省略）」 · 结论：接口已完成 · 改动：host/feature.js文件归属host/feature.js（feature） → 协作框 BX-2「文档与验收材料整理协作框（名称较长用于验证标签换行与省略）」 / 任务 T-9（接口归属）host/own.js（own） → 协作框 BX-1「工程实现协作框」 / 任务 T-0（本框归属）去重说明可能重复，先看账本：#pt-1「实现功能」影响 host/a.js，与历史已合入任务 T-1「历史基础任务」的改动文件 host/a.js 重叠 · history:T-1:host/a.js#pt-1「实现功能」影响 host/own.js，与同框协作框 BX-1「工程实现协作框」账本中登记的文件 host/own.js（任务 T-0）相同；请先查看账本确认是否重复 · ledger:BX-1:fileOwnership:host/own.js",
+        "items": [
+          "T-1「历史基础任务」 · 协作框 BX-1「工程实现协作框」 · 结论：完成历史基础任务 · 改动：host/a.js",
+          "T-7「接口实现」 · 协作框 BX-2「文档与验收材料整理协作框（名称较长用于验证标签换行与省略）」 · 结论：接口已完成 · 改动：host/feature.js",
+          "host/feature.js（feature） → 协作框 BX-2「文档与验收材料整理协作框（名称较长用于验证标签换行与省略）」 / 任务 T-9（接口归属）",
+          "host/own.js（own） → 协作框 BX-1「工程实现协作框」 / 任务 T-0（本框归属）",
+          "可能重复，先看账本：#pt-1「实现功能」影响 host/a.js，与历史已合入任务 T-1「历史基础任务」的改动文件 host/a.js 重叠 · history:T-1:host/a.js",
+          "#pt-1「实现功能」影响 host/own.js，与同框协作框 BX-1「工程实现协作框」账本中登记的文件 host/own.js（任务 T-0）相同；请先查看账本确认是否重复 · ledger:BX-1:fileOwnership:host/own.js"
+        ],
+        "touchCount": 3,
+        "overlapBox": true,
+        "overlapText": "⚠ 可能重复，先看账本（1 项）可能重复，先看账本：#pt-1「实现功能」影响 host/a.js，与历史已合入任务 T-1「历史基础任务」（BX-1「工程实现协作框」）的改动文件 host/a.js 重叠已核实非重复，继续确认"
+      },
+      "layout": {
+        "docScrollWidth": 1176,
+        "innerWidth": 1176,
+        "plans": [
+          {
+            "id": "cw-plan-PL-12",
+            "req": "需求 R-7",
+            "reqTitle": "任务板任务信息层级优化（待确认方案的任务卡更易扫读）",
+            "planHead": "拆解方案 PL-12 待确认 共 2 条任务",
+            "width": 376,
+            "height": 1266,
+            "scrollWidth": 374,
+            "clientWidth": 374,
+            "top": 14,
+            "bottom": 1280,
+            "overflow": [],
+            "overlaps": [],
+            "cards": [
+              {
+                "top": 653,
+                "bottom": 813,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-1",
+                "title": "实现功能",
+                "titleAttr": "实现功能",
+                "titleLines": 1,
+                "descText": "改共享文件",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 1 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P1",
+                    "title": "优先级 P1",
+                    "cls": "cw-plan-l2-tag cw-prio P1"
+                  },
+                  {
+                    "text": "协作框：工程实现协作框",
+                    "title": "协作框 BX-1 · 工程实现协作框",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "无依赖",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag muted"
+                  },
+                  {
+                    "text": "host/feature.js",
+                    "title": "影响范围 host/feature.js",
+                    "cls": "cw-plan-l2-tag cw-touch"
+                  },
+                  {
+                    "text": "host/a.js",
+                    "title": "影响范围 host/a.js",
+                    "cls": "cw-plan-l2-tag cw-touch"
+                  },
+                  {
+                    "text": "host/own.js",
+                    "title": "影响范围 host/own.js",
+                    "cls": "cw-plan-l2-tag cw-touch"
+                  }
+                ],
+                "touches": [
+                  "host/feature.js",
+                  "host/a.js",
+                  "host/own.js"
+                ],
+                "touchRows": 1
+              },
+              {
+                "top": 820,
+                "bottom": 998,
+                "left": 23,
+                "right": 381,
+                "seq": "#pt-2",
+                "title": "写文档",
+                "titleAttr": "写文档",
+                "titleLines": 1,
+                "descText": "只改文档",
+                "descOpen": false,
+                "criteriaText": "▸验收标准 · 1 条展开",
+                "criteriaItems": 0,
+                "l2": [
+                  {
+                    "text": "P2",
+                    "title": "优先级 P2",
+                    "cls": "cw-plan-l2-tag cw-prio P2"
+                  },
+                  {
+                    "text": "协作框：文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "title": "协作框 BX-2 · 文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+                    "cls": "cw-plan-l2-tag"
+                  },
+                  {
+                    "text": "无依赖",
+                    "title": "",
+                    "cls": "cw-plan-l2-tag muted"
+                  }
+                ],
+                "touches": [],
+                "touchRows": 0
+              }
+            ],
+            "actionInside": true,
+            "actionOverflow": false,
+            "buttons": [
+              "编辑方案",
+              "确认并开始",
+              "放弃"
+            ],
+            "inputs": 1,
+            "alignmentBox": true
+          }
+        ],
+        "actionsOverlap": []
+      }
+    },
+    "interaction": {
+      "mode": "interaction",
+      "width": 376,
+      "toggleBefore": {
+        "descOpen": 0,
+        "criteriaLists": 0
+      },
+      "toggleExpanded": {
+        "descOpen": 3,
+        "criteriaLists": 4,
+        "allBtn": "全部折叠"
+      },
+      "toggleCollapsed": {
+        "descOpen": 0,
+        "criteriaLists": 0
+      },
+      "singleExpand": {
+        "criteriaLists": 1,
+        "items": 4
+      },
+      "callsAfterToggles": 0,
+      "edit": {
+        "inputs": 49,
+        "buttons": [
+          "＋ 添加任务",
+          "保存修改",
+          "完成编辑",
+          "确认并开始",
+          "放弃"
+        ]
+      },
+      "callsAfterSave": 1,
+      "taskCountAfterAdd": 5,
+      "callsAfterConfirm": 3,
+      "callsAfterDiscard": 4,
+      "calls": [
+        {
+          "action": "updatePlan",
+          "payload": {
+            "planId": "PL-9",
+            "summary": "已修改的拆解摘要（交互回归）",
+            "tasks": [
+              {
+                "key": "pt-1",
+                "title": "已修改的任务标题（交互回归）",
+                "description": "在任务 worktree 的 src/calculator.js 中以 CommonJS 导出 add 与 multiply 两个函数；在 test/calculator.test.js 中补充边界用例（0、负数、小数、超大数）并确保 node --test 全部通过。这里特意写一段很长的描述用于验证三级信息默认两行限行、可点击展开与收起的效果。",
+                "acceptanceCriteria": [
+                  "src/calculator.js 通过 CommonJS（module.exports）导出 add 与 multiply 两个函数",
+                  "test/calculator.test.js 覆盖 0、负数、小数与超大数输入",
+                  "node --test 全部通过且无跳过用例",
+                  "无新增运行时依赖",
+                  "交互新增验收标准"
+                ],
+                "boxId": "BX-1",
+                "dependsOn": [],
+                "priority": "P0",
+                "tags": [
+                  "代码",
+                  "测试"
+                ],
+                "touches": [
+                  "src/calculator.js",
+                  "test/calculator.test.js"
+                ],
+                "deadline": "2026-12-28",
+                "milestone": "v0.1"
+              },
+              {
+                "key": "pt-2",
+                "title": "补充 README 使用说明与示例",
+                "description": "在任务 worktree 的 README.md 中补充计算器模块的使用说明，包含 add 与 multiply 的引入方式、参数与返回值说明，并给出至少一个可运行的示例。",
+                "acceptanceCriteria": [
+                  "README.md 包含 add 与 multiply 的引入方式、参数与返回值说明",
+                  "附带至少一个可运行示例"
+                ],
+                "boxId": "BX-2",
+                "dependsOn": [
+                  "pt-1"
+                ],
+                "priority": "P1",
+                "tags": [
+                  "文档"
+                ],
+                "touches": [],
+                "deadline": "2026-12-30",
+                "milestone": "v0.1"
+              },
+              {
+                "key": "pt-3",
+                "title": "界面联调与交互验证（含长标题以验证两行截断与边界清晰度）",
+                "description": "联调命令行入口并验证交互提示、错误处理与退出码。",
+                "acceptanceCriteria": [
+                  "命令行入口可运行并输出正确结果",
+                  "非法输入返回非零退出码并给出清晰提示",
+                  "交互流程无阻塞"
+                ],
+                "boxId": "BX-3",
+                "dependsOn": [
+                  "pt-1",
+                  "pt-2"
+                ],
+                "priority": "P2",
+                "tags": [
+                  "前端"
+                ],
+                "touches": [],
+                "deadline": "2027-01-05",
+                "milestone": "v0.2"
+              },
+              {
+                "key": "pt-4",
+                "title": "发布前回归与验收材料整理",
+                "description": "",
+                "acceptanceCriteria": [
+                  "回归记录与验收材料归档"
+                ],
+                "boxId": "BX-1",
+                "dependsOn": [
+                  "pt-3"
+                ],
+                "priority": "P3",
+                "tags": [],
+                "touches": [],
+                "deadline": "2027-01-08",
+                "milestone": null
+              }
+            ]
+          },
+          "label": "保存拆解方案"
+        },
+        {
+          "action": "checkPlanOverlap",
+          "payload": {
+            "planId": "PL-9",
+            "tasks": [
+              {
+                "key": "pt-1",
+                "title": "已修改的任务标题（交互回归）",
+                "description": "在任务 worktree 的 src/calculator.js 中以 CommonJS 导出 add 与 multiply 两个函数；在 test/calculator.test.js 中补充边界用例（0、负数、小数、超大数）并确保 node --test 全部通过。这里特意写一段很长的描述用于验证三级信息默认两行限行、可点击展开与收起的效果。",
+                "acceptanceCriteria": [
+                  "src/calculator.js 通过 CommonJS（module.exports）导出 add 与 multiply 两个函数",
+                  "test/calculator.test.js 覆盖 0、负数、小数与超大数输入",
+                  "node --test 全部通过且无跳过用例",
+                  "无新增运行时依赖",
+                  "交互新增验收标准"
+                ],
+                "boxId": "BX-1",
+                "dependsOn": [],
+                "priority": "P0",
+                "tags": [
+                  "代码",
+                  "测试"
+                ],
+                "touches": [
+                  "src/calculator.js",
+                  "test/calculator.test.js"
+                ],
+                "deadline": "2026-12-28",
+                "milestone": "v0.1"
+              },
+              {
+                "key": "pt-2",
+                "title": "补充 README 使用说明与示例",
+                "description": "在任务 worktree 的 README.md 中补充计算器模块的使用说明，包含 add 与 multiply 的引入方式、参数与返回值说明，并给出至少一个可运行的示例。",
+                "acceptanceCriteria": [
+                  "README.md 包含 add 与 multiply 的引入方式、参数与返回值说明",
+                  "附带至少一个可运行示例"
+                ],
+                "boxId": "BX-2",
+                "dependsOn": [
+                  "pt-1"
+                ],
+                "priority": "P1",
+                "tags": [
+                  "文档"
+                ],
+                "touches": [],
+                "deadline": "2026-12-30",
+                "milestone": "v0.1"
+              },
+              {
+                "key": "pt-3",
+                "title": "界面联调与交互验证（含长标题以验证两行截断与边界清晰度）",
+                "description": "联调命令行入口并验证交互提示、错误处理与退出码。",
+                "acceptanceCriteria": [
+                  "命令行入口可运行并输出正确结果",
+                  "非法输入返回非零退出码并给出清晰提示",
+                  "交互流程无阻塞"
+                ],
+                "boxId": "BX-3",
+                "dependsOn": [
+                  "pt-1",
+                  "pt-2"
+                ],
+                "priority": "P2",
+                "tags": [
+                  "前端"
+                ],
+                "touches": [],
+                "deadline": "2027-01-05",
+                "milestone": "v0.2"
+              },
+              {
+                "key": "pt-4",
+                "title": "发布前回归与验收材料整理",
+                "description": "",
+                "acceptanceCriteria": [
+                  "回归记录与验收材料归档"
+                ],
+                "boxId": "BX-1",
+                "dependsOn": [
+                  "pt-3"
+                ],
+                "priority": "P3",
+                "tags": [],
+                "touches": [],
+                "deadline": "2027-01-08",
+                "milestone": null
+              },
+              {
+                "key": "pt-5",
+                "title": "",
+                "description": "",
+                "acceptanceCriteria": [],
+                "boxId": "BX-1",
+                "dependsOn": [],
+                "priority": "P1",
+                "tags": [],
+                "touches": [],
+                "deadline": null,
+                "milestone": null
+              }
+            ]
+          },
+          "label": "校验重叠"
+        },
+        {
+          "action": "confirmPlan",
+          "payload": {
+            "planId": "PL-9",
+            "tasks": [
+              {
+                "key": "pt-1",
+                "title": "已修改的任务标题（交互回归）",
+                "description": "在任务 worktree 的 src/calculator.js 中以 CommonJS 导出 add 与 multiply 两个函数；在 test/calculator.test.js 中补充边界用例（0、负数、小数、超大数）并确保 node --test 全部通过。这里特意写一段很长的描述用于验证三级信息默认两行限行、可点击展开与收起的效果。",
+                "acceptanceCriteria": [
+                  "src/calculator.js 通过 CommonJS（module.exports）导出 add 与 multiply 两个函数",
+                  "test/calculator.test.js 覆盖 0、负数、小数与超大数输入",
+                  "node --test 全部通过且无跳过用例",
+                  "无新增运行时依赖",
+                  "交互新增验收标准"
+                ],
+                "boxId": "BX-1",
+                "dependsOn": [],
+                "priority": "P0",
+                "tags": [
+                  "代码",
+                  "测试"
+                ],
+                "touches": [
+                  "src/calculator.js",
+                  "test/calculator.test.js"
+                ],
+                "deadline": "2026-12-28",
+                "milestone": "v0.1"
+              },
+              {
+                "key": "pt-2",
+                "title": "补充 README 使用说明与示例",
+                "description": "在任务 worktree 的 README.md 中补充计算器模块的使用说明，包含 add 与 multiply 的引入方式、参数与返回值说明，并给出至少一个可运行的示例。",
+                "acceptanceCriteria": [
+                  "README.md 包含 add 与 multiply 的引入方式、参数与返回值说明",
+                  "附带至少一个可运行示例"
+                ],
+                "boxId": "BX-2",
+                "dependsOn": [
+                  "pt-1"
+                ],
+                "priority": "P1",
+                "tags": [
+                  "文档"
+                ],
+                "touches": [],
+                "deadline": "2026-12-30",
+                "milestone": "v0.1"
+              },
+              {
+                "key": "pt-3",
+                "title": "界面联调与交互验证（含长标题以验证两行截断与边界清晰度）",
+                "description": "联调命令行入口并验证交互提示、错误处理与退出码。",
+                "acceptanceCriteria": [
+                  "命令行入口可运行并输出正确结果",
+                  "非法输入返回非零退出码并给出清晰提示",
+                  "交互流程无阻塞"
+                ],
+                "boxId": "BX-3",
+                "dependsOn": [
+                  "pt-1",
+                  "pt-2"
+                ],
+                "priority": "P2",
+                "tags": [
+                  "前端"
+                ],
+                "touches": [],
+                "deadline": "2027-01-05",
+                "milestone": "v0.2"
+              },
+              {
+                "key": "pt-4",
+                "title": "发布前回归与验收材料整理",
+                "description": "",
+                "acceptanceCriteria": [
+                  "回归记录与验收材料归档"
+                ],
+                "boxId": "BX-1",
+                "dependsOn": [
+                  "pt-3"
+                ],
+                "priority": "P3",
+                "tags": [],
+                "touches": [],
+                "deadline": "2027-01-08",
+                "milestone": null
+              },
+              {
+                "key": "pt-5",
+                "title": "",
+                "description": "",
+                "acceptanceCriteria": [],
+                "boxId": "BX-1",
+                "dependsOn": [],
+                "priority": "P1",
+                "tags": [],
+                "touches": [],
+                "deadline": null,
+                "milestone": null
+              }
+            ],
+            "allowOverlap": false,
+            "allowDuplicate": false
+          },
+          "label": "确认并开始"
+        },
+        {
+          "action": "discardPlan",
+          "payload": {
+            "planId": "PL-9"
+          },
+          "label": "放弃拆解方案"
+        }
+      ],
+      "toasts": [
+        {
+          "message": "拆解方案已保存",
+          "kind": "ok"
+        },
+        {
+          "message": "已确认拆解：任务入板并开始自动派发",
+          "kind": "ok"
+        },
+        {
+          "message": "已放弃该拆解方案",
+          "kind": "ok"
+        }
+      ]
+    }
+  },
+  "ok": true
+}

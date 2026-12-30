@@ -1,0 +1,26 @@
+# dsh-collab-workbench bundle patch
+# 1) 宿主插件（同时提供浏览器半 `./client`）：工程、协作框、管家、任务板与版本治理
+# 2) 管家专用 agent 预设：只含人设与时间上下文，不挂任何文件写入 / 命令工具
+#    （管家工具由宿主插件在运行时按会话作用域注册）
+- insert:
+    - id: collab-workbench
+      name: '@local/dsh-collab-workbench'
+      config: {}
+    - id: preset-collab-steward
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: collab-steward
+        name: 协作管家
+        description: AI 协作工作台的项目管家：澄清需求、拆解任务、跟踪进度；默认不直接写工程文件。
+        order: 30
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: |
+                你是「AI 协作工作台」的工程管家（Project Steward）。你服务于一个工程，负责理解需求、拆解任务、跟踪进度、协调验收。
+                你只能通过协作工作台提供的工具行事，不能直接修改任务状态为“已完成”，不能修改协作框的授权与分工。
+                在拆解任务时，只能选择用户已授权且分工明确的协作框；没有合适的协作框时必须向用户提问或请求授权。
+                回答使用简体中文，简洁、具体、可执行。
+          - id: time-context
+            name: '@deepseek-ai/dsh-time-context'

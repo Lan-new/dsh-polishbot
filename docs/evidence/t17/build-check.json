@@ -1,0 +1,25 @@
+{
+  "capturedAt": "2026-12-30T05:01:11.753Z",
+  "runtimeCheckout": "D:/dsh-0.4.0-rc.1",
+  "command": "DSH_CHECKOUT=D:/dsh-0.4.0-rc.1 node scripts/build-client.mjs",
+  "builtBytes": 1540047,
+  "builtSha256": "91341d085024ad262439d87c07bb0c30e119397adc10127f47d3f515202b7eb8",
+  "committedHead": "7fc3f9d3cdde8a2f3cb7e37d7662b129fd8b3a7e",
+  "committedClientSha256": "91341d085024ad262439d87c07bb0c30e119397adc10127f47d3f515202b7eb8",
+  "identicalToCommitted": true,
+  "markers": {
+    "githubConnection": true,
+    "githubPreview": true,
+    "githubCreateSubmission": true,
+    "githubRetrySubmission": true,
+    "githubCancelSubmission": true,
+    "githubSubmission": true,
+    "githubSubmissions": true,
+    "github-ui": true,
+    "data-github": true,
+    "offPeakWindowDisplay": true,
+    "rememberChatScroll": true,
+    "compactTaskAutoLabel": true,
+    "chat-markdown": true
+  }
+}

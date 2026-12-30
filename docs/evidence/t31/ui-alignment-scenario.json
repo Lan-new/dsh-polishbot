@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-12-26T04:34:33.475Z",
+  "note": "component-level preview (real PlanEditor + real CSS + React 18 + headless Edge), NOT the running DSH workbench",
+  "alignment": {
+    "present": true,
+    "head": "开工前账本对齐",
+    "titles": [
+      "已有工作",
+      "文件归属",
+      "去重说明"
+    ],
+    "text": "开工前账本对齐已有工作T-1「历史基础任务」 · 协作框 BX-1「工程实现协作框」 · 结论：完成历史基础任务 · 改动：host/a.jsT-7「接口实现」 · 协作框 BX-2「文档与验收材料整理协作框（名称较长用于验证标签换行与省略）」 · 结论：接口已完成 · 改动：host/feature.js文件归属host/feature.js（feature） → 协作框 BX-2「文档与验收材料整理协作框（名称较长用于验证标签换行与省略）」 / 任务 T-9（接口归属）host/own.js（own） → 协作框 BX-1「工程实现协作框」 / 任务 T-0（本框归属）去重说明可能重复，先看账本：#pt-1「实现功能」影响 host/a.js，与历史已合入任务 T-1「历史基础任务」的改动文件 host/a.js 重叠 · history:T-1:host/a.js#pt-1「实现功能」影响 host/own.js，与同框协作框 BX-1「工程实现协作框」账本中登记的文件 host/own.js（任务 T-0）相同；请先查看账本确认是否重复 · ledger:BX-1:fileOwnership:host/own.js",
+    "items": [
+      "T-1「历史基础任务」 · 协作框 BX-1「工程实现协作框」 · 结论：完成历史基础任务 · 改动：host/a.js",
+      "T-7「接口实现」 · 协作框 BX-2「文档与验收材料整理协作框（名称较长用于验证标签换行与省略）」 · 结论：接口已完成 · 改动：host/feature.js",
+      "host/feature.js（feature） → 协作框 BX-2「文档与验收材料整理协作框（名称较长用于验证标签换行与省略）」 / 任务 T-9（接口归属）",
+      "host/own.js（own） → 协作框 BX-1「工程实现协作框」 / 任务 T-0（本框归属）",
+      "可能重复，先看账本：#pt-1「实现功能」影响 host/a.js，与历史已合入任务 T-1「历史基础任务」的改动文件 host/a.js 重叠 · history:T-1:host/a.js",
+      "#pt-1「实现功能」影响 host/own.js，与同框协作框 BX-1「工程实现协作框」账本中登记的文件 host/own.js（任务 T-0）相同；请先查看账本确认是否重复 · ledger:BX-1:fileOwnership:host/own.js"
+    ],
+    "touchCount": 3,
+    "overlapBox": true,
+    "overlapText": "⚠ 可能重复，先看账本（1 项）可能重复，先看账本：#pt-1「实现功能」影响 host/a.js，与历史已合入任务 T-1「历史基础任务」（BX-1「工程实现协作框」）的改动文件 host/a.js 重叠已核实非重复，继续确认"
+  },
+  "layout": [
+    {
+      "id": "cw-plan-PL-12",
+      "alignmentBox": true,
+      "cards": [
+        {
+          "title": "实现功能",
+          "touches": [
+            "host/feature.js",
+            "host/a.js",
+            "host/own.js"
+          ],
+          "touchRows": 1
+        },
+        {
+          "title": "写文档",
+          "touches": [],
+          "touchRows": 0
+        }
+      ]
+    }
+  ]
+}

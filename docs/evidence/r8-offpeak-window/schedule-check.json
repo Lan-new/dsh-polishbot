@@ -1,0 +1,126 @@
+{
+  "capturedAt": "2026-12-29T06:31:02.687Z",
+  "rule": "周一至周五（不含中国法定节假日）09:00–12:00、14:00–18:00 为高峰；其余时段（含周末及中国法定节假日全天）为闲时",
+  "holidaysCovered": [
+    2025,
+    2026,
+    2027
+  ],
+  "holidayCount": 90,
+  "samples": [
+    {
+      "label": "周五 09:00 高峰开始",
+      "beijingTime": "2026-12-25T09:00:00+08:00",
+      "custom": "",
+      "active": false,
+      "phase": "peak",
+      "mode": "deepseek",
+      "nextOffPeakStartAt": "2026-12-25T04:00:00.000Z",
+      "nextOffPeakEndAt": "2026-12-25T06:00:00.000Z",
+      "summary": "周一至周五（不含中国法定节假日）09:00–12:00、14:00–18:00 为高峰；其余时段（含周末及中国法定节假日全天）为闲时"
+    },
+    {
+      "label": "周五 12:00 午间闲时开始",
+      "beijingTime": "2026-12-25T12:00:00+08:00",
+      "custom": "",
+      "active": true,
+      "phase": "off_peak",
+      "mode": "deepseek",
+      "nextOffPeakStartAt": "2026-12-25T10:00:00.000Z",
+      "nextOffPeakEndAt": "2026-12-25T06:00:00.000Z",
+      "summary": "周一至周五（不含中国法定节假日）09:00–12:00、14:00–18:00 为高峰；其余时段（含周末及中国法定节假日全天）为闲时"
+    },
+    {
+      "label": "周五 14:00 午后高峰开始",
+      "beijingTime": "2026-12-25T14:00:00+08:00",
+      "custom": "",
+      "active": false,
+      "phase": "peak",
+      "mode": "deepseek",
+      "nextOffPeakStartAt": "2026-12-25T10:00:00.000Z",
+      "nextOffPeakEndAt": "2026-12-28T01:00:00.000Z",
+      "summary": "周一至周五（不含中国法定节假日）09:00–12:00、14:00–18:00 为高峰；其余时段（含周末及中国法定节假日全天）为闲时"
+    },
+    {
+      "label": "周五 18:00 闲时开始（跨周末）",
+      "beijingTime": "2026-12-25T18:00:00+08:00",
+      "custom": "",
+      "active": true,
+      "phase": "off_peak",
+      "mode": "deepseek",
+      "nextOffPeakStartAt": "2026-12-28T04:00:00.000Z",
+      "nextOffPeakEndAt": "2026-12-28T01:00:00.000Z",
+      "summary": "周一至周五（不含中国法定节假日）09:00–12:00、14:00–18:00 为高峰；其余时段（含周末及中国法定节假日全天）为闲时"
+    },
+    {
+      "label": "周六 10:00 周末全天空闲",
+      "beijingTime": "2026-12-26T10:00:00+08:00",
+      "custom": "",
+      "active": true,
+      "phase": "off_peak",
+      "mode": "deepseek",
+      "nextOffPeakStartAt": "2026-12-28T04:00:00.000Z",
+      "nextOffPeakEndAt": "2026-12-28T01:00:00.000Z",
+      "summary": "周一至周五（不含中国法定节假日）09:00–12:00、14:00–18:00 为高峰；其余时段（含周末及中国法定节假日全天）为闲时"
+    },
+    {
+      "label": "周一 09:00 高峰恢复",
+      "beijingTime": "2026-12-28T09:00:00+08:00",
+      "custom": "",
+      "active": false,
+      "phase": "peak",
+      "mode": "deepseek",
+      "nextOffPeakStartAt": "2026-12-28T04:00:00.000Z",
+      "nextOffPeakEndAt": "2026-12-28T06:00:00.000Z",
+      "summary": "周一至周五（不含中国法定节假日）09:00–12:00、14:00–18:00 为高峰；其余时段（含周末及中国法定节假日全天）为闲时"
+    },
+    {
+      "label": "2026 国庆 10:00 节假日全天空闲",
+      "beijingTime": "2026-10-01T10:00:00+08:00",
+      "custom": "",
+      "active": true,
+      "phase": "off_peak",
+      "mode": "deepseek",
+      "nextOffPeakStartAt": "2026-10-08T04:00:00.000Z",
+      "nextOffPeakEndAt": "2026-10-08T01:00:00.000Z",
+      "summary": "周一至周五（不含中国法定节假日）09:00–12:00、14:00–18:00 为高峰；其余时段（含周末及中国法定节假日全天）为闲时"
+    },
+    {
+      "label": "2027 端午 10:00 节假日全天空闲",
+      "beijingTime": "2027-06-09T10:00:00+08:00",
+      "custom": "",
+      "active": true,
+      "phase": "off_peak",
+      "mode": "deepseek",
+      "nextOffPeakStartAt": "2027-06-10T04:00:00.000Z",
+      "nextOffPeakEndAt": "2027-06-10T01:00:00.000Z",
+      "summary": "周一至周五（不含中国法定节假日）09:00–12:00、14:00–18:00 为高峰；其余时段（含周末及中国法定节假日全天）为闲时"
+    },
+    {
+      "label": "自定义 22:00-08:00 周六 10:00 为峰值",
+      "beijingTime": "2026-12-26T10:00:00+08:00",
+      "custom": "22:00-08:00",
+      "active": false,
+      "phase": "peak",
+      "mode": "custom",
+      "nextOffPeakStartAt": "2026-12-26T14:00:00.000Z",
+      "nextOffPeakEndAt": "2026-12-27T00:00:00.000Z",
+      "summary": "自定义闲时（每日，北京时间）：22:00-08:00"
+    },
+    {
+      "label": "自定义 22:00-08:00 周六 23:00 为闲时",
+      "beijingTime": "2026-12-26T23:00:00+08:00",
+      "custom": "22:00-08:00",
+      "active": true,
+      "phase": "off_peak",
+      "mode": "custom",
+      "nextOffPeakStartAt": "2026-12-27T14:00:00.000Z",
+      "nextOffPeakEndAt": "2026-12-27T00:00:00.000Z",
+      "summary": "自定义闲时（每日，北京时间）：22:00-08:00"
+    }
+  ],
+  "normalized": {
+    "22:00-08:00，12:00-14:00": "22:00-08:00, 12:00-14:00",
+    "  ": ""
+  }
+}

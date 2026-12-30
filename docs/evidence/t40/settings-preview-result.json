@@ -1,0 +1,1543 @@
+{
+  "settings-rules-1440": {
+    "caseName": "rules",
+    "width": 1410,
+    "height": 758,
+    "docScrollWidth": 1410,
+    "docClientWidth": 1410,
+    "bodyScrollWidth": 1410,
+    "initialActive": "运行规则",
+    "navLabels": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "sectionIds": [
+      "team",
+      "steward",
+      "rules",
+      "vcs",
+      "board",
+      "milestones",
+      "ops"
+    ],
+    "sectionTitles": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板列显示",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "pageScrollTop": 888,
+    "pageScrollHeight": 2926,
+    "pageClientHeight": 552,
+    "rulesTop": 102,
+    "header": {
+      "sticky": "sticky",
+      "height": 90,
+      "topRel": 0,
+      "text": "工程设置 · 运行规则 · 自动审批开关（R-6）PROJECT SETTINGS工程设置当前分区：运行规则 · 点击左侧切换全部设置入口"
+    },
+    "navSticky": "sticky",
+    "navDirection": "column",
+    "navOverflowX": "visible",
+    "navWidth": 200,
+    "contentWidth": 880,
+    "contentMaxWidth": "880px",
+    "settingsOverflow": false,
+    "contentOverflow": false,
+    "navInternalScroll": false,
+    "counts": {
+      "sections": 7,
+      "navItems": 7,
+      "subcards": 9,
+      "teamIdCards": 4,
+      "teamInputs": 0,
+      "stewardInputs": 5,
+      "rulesInputs": 8,
+      "gateRadios": 3,
+      "boardChecks": 6,
+      "vcsControls": 7,
+      "milestoneRows": 2,
+      "opsButtons": 4
+    },
+    "texts": {
+      "team": "团队与身份由协作框身份解析 · 自定义在「协作框」页编辑 衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B 构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5 微 知微 提示词调律师BX-2 · 提示词优化#E18D8D 溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5 野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA 查看团队名册 头像与职位在「协作框」页的「编辑分工」中修改或清除（留空回退派生）；昵称、身份色与符号仍由派生规则生成；头像风格 A（工牌肖像）生效。",
+      "steward": "管家模型 / 权限 / 人设 / 会话模型与权限管家模型跟随 DSH 默认模型DeepSeek / DeepSeek ChatDeepSeek / DeepSeek Reasoner权限预设跟随 DSH 默认跟随 DSH 默认工作区读写人设与写文件权限管家人设（工程专属补充，追加在内置管家人设之后）优先保证 R-6/R-7/R-9/R-10 的回归与可验收性；涉及界面改动前先给出预览。允许管家直接写工程文件（默认关闭；风险变更留痕）会话管理管家会话：s-steward（原生侧边栏可见）。每个工程有且仅有一个管家；默认只挂协作工具，不含文件写入工具。保存管家配置选择工作区内已有会话…已有会话 · 设计讨论（待换绑）（s-extra）更换管家会话重建管家会话",
+      "rules": "运行规则开工与验收 · 调度与重试闸门 1（分工确认）始终必须由用户操作，不可关闭；闸门 2（开工确认）按下方选择；闸门 3（验收确认）默认必须由用户操作，仅当开启「自动通过任务验收（自动审批）」时，待验收任务由系统按既有验收流程自动通过；重试与打回不重复确认开工。自动通过任务验收（自动审批）默认关闭R-6默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。开工与验收开工确认（闸门 2）按需求批次确认一次（默认）逐任务确认关闭（确认分工后自动派发）调度与重试失败重试上限（次）巡检间隔（秒）停滞阈值（分钟）最大并行任务数（0 = 不限，仅受协作框数量约束）调度排序优先级 → 截止时间 → 创建时间截止时间 → 优先级 → 创建时间保存闸门与调度",
+      "vcs": "版本与分支worktree / 分支 / 合并 / PR仓库根目录：D:/DSH work/plugin creat/dsh-collab-workbench；任务 worktree 默认存放在 DSH_HOME/worktrees/<projectId>/<taskId>-<slug>，集成分支使用 <worktreeBase>/_integration 独立 worktree，不碰主工作区。 启用版本管理（worktree / 分支 / 合并 / PR）集成分支PR 策略按需求提 PR（默认，从集成分支到目标分支）按任务提 PR（任务分支到目标分支）不提 PRPR 目标分支（留空 = 仓库默认分支）worktree 清理策略（只清理 worktree，不删除分支）保留（默认）完成后清理取消后清理worktree 存放目录（留空 = DSH_HOME/worktrees/<projectId>）合并前校验命令（在任务 worktree 中执行，留空 = 不校验；失败则阻塞并保留分支）node --test \"tests/*.test.js\"保存版本配置禁止强制推送、禁止丢弃未合并提交；合并冲突或校验失败时任务转为阻塞并升级提醒。PR 创建依赖 GitHub CLI（gh）与 origin 远端，不可用时保留分支并记录失败提示。",
+      "board": "看板列显示排序仍在运行规则中设置显示「待确认」显示「待办 / 就绪」显示「执行中」显示「待验收」显示「已完成」显示「阻塞 / 失败」",
+      "milestones": "里程碑2 个M-1v0.3 账本与上下文对齐R-10 账本、回报与重叠校验；长文本回归：milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-2027-01-02编辑删除M-2v0.4 团队化 UI 评审与落地R-11 设计、预览与实施；T-36/T-37/T-38/T-39/T-40/T-41 全链路回归2027-01-07编辑删除＋ 新增里程碑",
+      "ops": "导出与工程操作导出 / 归档 / 危险区导出导出任务清单与验收记录（Markdown）导出 JSON工程归档归档仅隐藏工程（不删除数据、不删除会话与文件），归档期间不巡检、不派发；取消归档后工程重新显示在列表并可继续调度。归档工程归档与取消归档都需要确认。危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "team": {
+      "steward": "衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B",
+      "stewardColor": "#CBB38B",
+      "idCards": [
+        {
+          "id": "BX-1",
+          "color": "#4FB3A5",
+          "text": "构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5"
+        },
+        {
+          "id": "BX-2",
+          "color": "#E18D8D",
+          "text": "微 知微 提示词调律师BX-2 · 提示词优化#E18D8D"
+        },
+        {
+          "id": "BX-3",
+          "color": "#7F9CF5",
+          "text": "溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5"
+        },
+        {
+          "id": "BX-4",
+          "color": "#A78BFA",
+          "text": "野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA"
+        }
+      ],
+      "hexes": [
+        "#CBB38B",
+        "#4FB3A5",
+        "#E18D8D",
+        "#7F9CF5",
+        "#A78BFA"
+      ],
+      "linkText": "查看团队名册",
+      "linkButton": true
+    },
+    "auto": {
+      "present": true,
+      "position": "before-open-radio",
+      "checked": false,
+      "chip": "默认关闭",
+      "topbar": "自动验收关",
+      "disabled": false,
+      "inputClass": "cw-switch",
+      "r6Tag": "R-6",
+      "label": "自动通过任务验收（自动审批）默认关闭",
+      "hint": "默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。"
+    },
+    "danger": {
+      "card": true,
+      "button": "删除工程（仅插件数据）",
+      "buttonClass": "cw-btn cw-btn-danger cw-btn-danger-solid",
+      "cardText": "危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    }
+  },
+  "settings-team-1440": {
+    "caseName": "team",
+    "width": 1410,
+    "height": 758,
+    "docScrollWidth": 1410,
+    "docClientWidth": 1410,
+    "bodyScrollWidth": 1410,
+    "initialActive": "运行规则",
+    "navLabels": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "sectionIds": [
+      "team",
+      "steward",
+      "rules",
+      "vcs",
+      "board",
+      "milestones",
+      "ops"
+    ],
+    "sectionTitles": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板列显示",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "pageScrollTop": 888,
+    "pageScrollHeight": 2926,
+    "pageClientHeight": 552,
+    "rulesTop": 102,
+    "header": {
+      "sticky": "sticky",
+      "height": 90,
+      "topRel": 0,
+      "text": "工程设置 · 运行规则 · 自动审批开关（R-6）PROJECT SETTINGS工程设置当前分区：运行规则 · 点击左侧切换全部设置入口"
+    },
+    "navSticky": "sticky",
+    "navDirection": "column",
+    "navOverflowX": "visible",
+    "navWidth": 200,
+    "contentWidth": 880,
+    "contentMaxWidth": "880px",
+    "settingsOverflow": false,
+    "contentOverflow": false,
+    "navInternalScroll": false,
+    "counts": {
+      "sections": 7,
+      "navItems": 7,
+      "subcards": 9,
+      "teamIdCards": 4,
+      "teamInputs": 0,
+      "stewardInputs": 5,
+      "rulesInputs": 8,
+      "gateRadios": 3,
+      "boardChecks": 6,
+      "vcsControls": 7,
+      "milestoneRows": 2,
+      "opsButtons": 4
+    },
+    "texts": {
+      "team": "团队与身份由协作框身份解析 · 自定义在「协作框」页编辑 衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B 构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5 微 知微 提示词调律师BX-2 · 提示词优化#E18D8D 溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5 野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA 查看团队名册 头像与职位在「协作框」页的「编辑分工」中修改或清除（留空回退派生）；昵称、身份色与符号仍由派生规则生成；头像风格 A（工牌肖像）生效。",
+      "steward": "管家模型 / 权限 / 人设 / 会话模型与权限管家模型跟随 DSH 默认模型DeepSeek / DeepSeek ChatDeepSeek / DeepSeek Reasoner权限预设跟随 DSH 默认跟随 DSH 默认工作区读写人设与写文件权限管家人设（工程专属补充，追加在内置管家人设之后）优先保证 R-6/R-7/R-9/R-10 的回归与可验收性；涉及界面改动前先给出预览。允许管家直接写工程文件（默认关闭；风险变更留痕）会话管理管家会话：s-steward（原生侧边栏可见）。每个工程有且仅有一个管家；默认只挂协作工具，不含文件写入工具。保存管家配置选择工作区内已有会话…已有会话 · 设计讨论（待换绑）（s-extra）更换管家会话重建管家会话",
+      "rules": "运行规则开工与验收 · 调度与重试闸门 1（分工确认）始终必须由用户操作，不可关闭；闸门 2（开工确认）按下方选择；闸门 3（验收确认）默认必须由用户操作，仅当开启「自动通过任务验收（自动审批）」时，待验收任务由系统按既有验收流程自动通过；重试与打回不重复确认开工。自动通过任务验收（自动审批）默认关闭R-6默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。开工与验收开工确认（闸门 2）按需求批次确认一次（默认）逐任务确认关闭（确认分工后自动派发）调度与重试失败重试上限（次）巡检间隔（秒）停滞阈值（分钟）最大并行任务数（0 = 不限，仅受协作框数量约束）调度排序优先级 → 截止时间 → 创建时间截止时间 → 优先级 → 创建时间保存闸门与调度",
+      "vcs": "版本与分支worktree / 分支 / 合并 / PR仓库根目录：D:/DSH work/plugin creat/dsh-collab-workbench；任务 worktree 默认存放在 DSH_HOME/worktrees/<projectId>/<taskId>-<slug>，集成分支使用 <worktreeBase>/_integration 独立 worktree，不碰主工作区。 启用版本管理（worktree / 分支 / 合并 / PR）集成分支PR 策略按需求提 PR（默认，从集成分支到目标分支）按任务提 PR（任务分支到目标分支）不提 PRPR 目标分支（留空 = 仓库默认分支）worktree 清理策略（只清理 worktree，不删除分支）保留（默认）完成后清理取消后清理worktree 存放目录（留空 = DSH_HOME/worktrees/<projectId>）合并前校验命令（在任务 worktree 中执行，留空 = 不校验；失败则阻塞并保留分支）node --test \"tests/*.test.js\"保存版本配置禁止强制推送、禁止丢弃未合并提交；合并冲突或校验失败时任务转为阻塞并升级提醒。PR 创建依赖 GitHub CLI（gh）与 origin 远端，不可用时保留分支并记录失败提示。",
+      "board": "看板列显示排序仍在运行规则中设置显示「待确认」显示「待办 / 就绪」显示「执行中」显示「待验收」显示「已完成」显示「阻塞 / 失败」",
+      "milestones": "里程碑2 个M-1v0.3 账本与上下文对齐R-10 账本、回报与重叠校验；长文本回归：milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-2027-01-02编辑删除M-2v0.4 团队化 UI 评审与落地R-11 设计、预览与实施；T-36/T-37/T-38/T-39/T-40/T-41 全链路回归2027-01-07编辑删除＋ 新增里程碑",
+      "ops": "导出与工程操作导出 / 归档 / 危险区导出导出任务清单与验收记录（Markdown）导出 JSON工程归档归档仅隐藏工程（不删除数据、不删除会话与文件），归档期间不巡检、不派发；取消归档后工程重新显示在列表并可继续调度。归档工程归档与取消归档都需要确认。危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "team": {
+      "steward": "衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B",
+      "stewardColor": "#CBB38B",
+      "idCards": [
+        {
+          "id": "BX-1",
+          "color": "#4FB3A5",
+          "text": "构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5"
+        },
+        {
+          "id": "BX-2",
+          "color": "#E18D8D",
+          "text": "微 知微 提示词调律师BX-2 · 提示词优化#E18D8D"
+        },
+        {
+          "id": "BX-3",
+          "color": "#7F9CF5",
+          "text": "溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5"
+        },
+        {
+          "id": "BX-4",
+          "color": "#A78BFA",
+          "text": "野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA"
+        }
+      ],
+      "hexes": [
+        "#CBB38B",
+        "#4FB3A5",
+        "#E18D8D",
+        "#7F9CF5",
+        "#A78BFA"
+      ],
+      "linkText": "查看团队名册",
+      "linkButton": true
+    },
+    "auto": {
+      "present": true,
+      "position": "before-open-radio",
+      "checked": false,
+      "chip": "默认关闭",
+      "topbar": "自动验收关",
+      "disabled": false,
+      "inputClass": "cw-switch",
+      "r6Tag": "R-6",
+      "label": "自动通过任务验收（自动审批）默认关闭",
+      "hint": "默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。"
+    },
+    "danger": {
+      "card": true,
+      "button": "删除工程（仅插件数据）",
+      "buttonClass": "cw-btn cw-btn-danger cw-btn-danger-solid",
+      "cardText": "危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "active": "团队与身份",
+    "teamActive": true
+  },
+  "settings-rules-1024": {
+    "caseName": "rules",
+    "width": 994,
+    "height": 758,
+    "docScrollWidth": 994,
+    "docClientWidth": 994,
+    "bodyScrollWidth": 994,
+    "initialActive": "运行规则",
+    "navLabels": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "sectionIds": [
+      "team",
+      "steward",
+      "rules",
+      "vcs",
+      "board",
+      "milestones",
+      "ops"
+    ],
+    "sectionTitles": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板列显示",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "pageScrollTop": 980,
+    "pageScrollHeight": 3198,
+    "pageClientHeight": 552,
+    "rulesTop": 102,
+    "header": {
+      "sticky": "sticky",
+      "height": 90,
+      "topRel": 0,
+      "text": "工程设置 · 运行规则 · 自动审批开关（R-6）PROJECT SETTINGS工程设置当前分区：运行规则 · 点击左侧切换全部设置入口"
+    },
+    "navSticky": "sticky",
+    "navDirection": "column",
+    "navOverflowX": "visible",
+    "navWidth": 200,
+    "contentWidth": 738,
+    "contentMaxWidth": "880px",
+    "settingsOverflow": false,
+    "contentOverflow": false,
+    "navInternalScroll": false,
+    "counts": {
+      "sections": 7,
+      "navItems": 7,
+      "subcards": 9,
+      "teamIdCards": 4,
+      "teamInputs": 0,
+      "stewardInputs": 5,
+      "rulesInputs": 8,
+      "gateRadios": 3,
+      "boardChecks": 6,
+      "vcsControls": 7,
+      "milestoneRows": 2,
+      "opsButtons": 4
+    },
+    "texts": {
+      "team": "团队与身份由协作框身份解析 · 自定义在「协作框」页编辑 衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B 构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5 微 知微 提示词调律师BX-2 · 提示词优化#E18D8D 溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5 野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA 查看团队名册 头像与职位在「协作框」页的「编辑分工」中修改或清除（留空回退派生）；昵称、身份色与符号仍由派生规则生成；头像风格 A（工牌肖像）生效。",
+      "steward": "管家模型 / 权限 / 人设 / 会话模型与权限管家模型跟随 DSH 默认模型DeepSeek / DeepSeek ChatDeepSeek / DeepSeek Reasoner权限预设跟随 DSH 默认跟随 DSH 默认工作区读写人设与写文件权限管家人设（工程专属补充，追加在内置管家人设之后）优先保证 R-6/R-7/R-9/R-10 的回归与可验收性；涉及界面改动前先给出预览。允许管家直接写工程文件（默认关闭；风险变更留痕）会话管理管家会话：s-steward（原生侧边栏可见）。每个工程有且仅有一个管家；默认只挂协作工具，不含文件写入工具。保存管家配置选择工作区内已有会话…已有会话 · 设计讨论（待换绑）（s-extra）更换管家会话重建管家会话",
+      "rules": "运行规则开工与验收 · 调度与重试闸门 1（分工确认）始终必须由用户操作，不可关闭；闸门 2（开工确认）按下方选择；闸门 3（验收确认）默认必须由用户操作，仅当开启「自动通过任务验收（自动审批）」时，待验收任务由系统按既有验收流程自动通过；重试与打回不重复确认开工。自动通过任务验收（自动审批）默认关闭R-6默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。开工与验收开工确认（闸门 2）按需求批次确认一次（默认）逐任务确认关闭（确认分工后自动派发）调度与重试失败重试上限（次）巡检间隔（秒）停滞阈值（分钟）最大并行任务数（0 = 不限，仅受协作框数量约束）调度排序优先级 → 截止时间 → 创建时间截止时间 → 优先级 → 创建时间保存闸门与调度",
+      "vcs": "版本与分支worktree / 分支 / 合并 / PR仓库根目录：D:/DSH work/plugin creat/dsh-collab-workbench；任务 worktree 默认存放在 DSH_HOME/worktrees/<projectId>/<taskId>-<slug>，集成分支使用 <worktreeBase>/_integration 独立 worktree，不碰主工作区。 启用版本管理（worktree / 分支 / 合并 / PR）集成分支PR 策略按需求提 PR（默认，从集成分支到目标分支）按任务提 PR（任务分支到目标分支）不提 PRPR 目标分支（留空 = 仓库默认分支）worktree 清理策略（只清理 worktree，不删除分支）保留（默认）完成后清理取消后清理worktree 存放目录（留空 = DSH_HOME/worktrees/<projectId>）合并前校验命令（在任务 worktree 中执行，留空 = 不校验；失败则阻塞并保留分支）node --test \"tests/*.test.js\"保存版本配置禁止强制推送、禁止丢弃未合并提交；合并冲突或校验失败时任务转为阻塞并升级提醒。PR 创建依赖 GitHub CLI（gh）与 origin 远端，不可用时保留分支并记录失败提示。",
+      "board": "看板列显示排序仍在运行规则中设置显示「待确认」显示「待办 / 就绪」显示「执行中」显示「待验收」显示「已完成」显示「阻塞 / 失败」",
+      "milestones": "里程碑2 个M-1v0.3 账本与上下文对齐R-10 账本、回报与重叠校验；长文本回归：milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-2027-01-02编辑删除M-2v0.4 团队化 UI 评审与落地R-11 设计、预览与实施；T-36/T-37/T-38/T-39/T-40/T-41 全链路回归2027-01-07编辑删除＋ 新增里程碑",
+      "ops": "导出与工程操作导出 / 归档 / 危险区导出导出任务清单与验收记录（Markdown）导出 JSON工程归档归档仅隐藏工程（不删除数据、不删除会话与文件），归档期间不巡检、不派发；取消归档后工程重新显示在列表并可继续调度。归档工程归档与取消归档都需要确认。危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "team": {
+      "steward": "衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B",
+      "stewardColor": "#CBB38B",
+      "idCards": [
+        {
+          "id": "BX-1",
+          "color": "#4FB3A5",
+          "text": "构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5"
+        },
+        {
+          "id": "BX-2",
+          "color": "#E18D8D",
+          "text": "微 知微 提示词调律师BX-2 · 提示词优化#E18D8D"
+        },
+        {
+          "id": "BX-3",
+          "color": "#7F9CF5",
+          "text": "溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5"
+        },
+        {
+          "id": "BX-4",
+          "color": "#A78BFA",
+          "text": "野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA"
+        }
+      ],
+      "hexes": [
+        "#CBB38B",
+        "#4FB3A5",
+        "#E18D8D",
+        "#7F9CF5",
+        "#A78BFA"
+      ],
+      "linkText": "查看团队名册",
+      "linkButton": true
+    },
+    "auto": {
+      "present": true,
+      "position": "before-open-radio",
+      "checked": false,
+      "chip": "默认关闭",
+      "topbar": "自动验收关",
+      "disabled": false,
+      "inputClass": "cw-switch",
+      "r6Tag": "R-6",
+      "label": "自动通过任务验收（自动审批）默认关闭",
+      "hint": "默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。"
+    },
+    "danger": {
+      "card": true,
+      "button": "删除工程（仅插件数据）",
+      "buttonClass": "cw-btn cw-btn-danger cw-btn-danger-solid",
+      "cardText": "危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    }
+  },
+  "settings-team-760": {
+    "caseName": "team",
+    "width": 730,
+    "height": 758,
+    "docScrollWidth": 730,
+    "docClientWidth": 730,
+    "bodyScrollWidth": 730,
+    "initialActive": "运行规则",
+    "navLabels": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "sectionIds": [
+      "team",
+      "steward",
+      "rules",
+      "vcs",
+      "board",
+      "milestones",
+      "ops"
+    ],
+    "sectionTitles": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板列显示",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "pageScrollTop": 1005,
+    "pageScrollHeight": 3295,
+    "pageClientHeight": 521,
+    "rulesTop": 150,
+    "header": {
+      "sticky": "sticky",
+      "height": 90,
+      "topRel": 48,
+      "text": "工程设置 · 运行规则 · 自动审批开关（R-6）PROJECT SETTINGS工程设置当前分区：运行规则 · 点击左侧切换全部设置入口"
+    },
+    "navSticky": "sticky",
+    "navDirection": "row",
+    "navOverflowX": "auto",
+    "navWidth": 706,
+    "contentWidth": 706,
+    "contentMaxWidth": "none",
+    "settingsOverflow": false,
+    "contentOverflow": false,
+    "navInternalScroll": false,
+    "counts": {
+      "sections": 7,
+      "navItems": 7,
+      "subcards": 9,
+      "teamIdCards": 4,
+      "teamInputs": 0,
+      "stewardInputs": 5,
+      "rulesInputs": 8,
+      "gateRadios": 3,
+      "boardChecks": 6,
+      "vcsControls": 7,
+      "milestoneRows": 2,
+      "opsButtons": 4
+    },
+    "texts": {
+      "team": "团队与身份由协作框身份解析 · 自定义在「协作框」页编辑 衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B 构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5 微 知微 提示词调律师BX-2 · 提示词优化#E18D8D 溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5 野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA 查看团队名册 头像与职位在「协作框」页的「编辑分工」中修改或清除（留空回退派生）；昵称、身份色与符号仍由派生规则生成；头像风格 A（工牌肖像）生效。",
+      "steward": "管家模型 / 权限 / 人设 / 会话模型与权限管家模型跟随 DSH 默认模型DeepSeek / DeepSeek ChatDeepSeek / DeepSeek Reasoner权限预设跟随 DSH 默认跟随 DSH 默认工作区读写人设与写文件权限管家人设（工程专属补充，追加在内置管家人设之后）优先保证 R-6/R-7/R-9/R-10 的回归与可验收性；涉及界面改动前先给出预览。允许管家直接写工程文件（默认关闭；风险变更留痕）会话管理管家会话：s-steward（原生侧边栏可见）。每个工程有且仅有一个管家；默认只挂协作工具，不含文件写入工具。保存管家配置选择工作区内已有会话…已有会话 · 设计讨论（待换绑）（s-extra）更换管家会话重建管家会话",
+      "rules": "运行规则开工与验收 · 调度与重试闸门 1（分工确认）始终必须由用户操作，不可关闭；闸门 2（开工确认）按下方选择；闸门 3（验收确认）默认必须由用户操作，仅当开启「自动通过任务验收（自动审批）」时，待验收任务由系统按既有验收流程自动通过；重试与打回不重复确认开工。自动通过任务验收（自动审批）默认关闭R-6默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。开工与验收开工确认（闸门 2）按需求批次确认一次（默认）逐任务确认关闭（确认分工后自动派发）调度与重试失败重试上限（次）巡检间隔（秒）停滞阈值（分钟）最大并行任务数（0 = 不限，仅受协作框数量约束）调度排序优先级 → 截止时间 → 创建时间截止时间 → 优先级 → 创建时间保存闸门与调度",
+      "vcs": "版本与分支worktree / 分支 / 合并 / PR仓库根目录：D:/DSH work/plugin creat/dsh-collab-workbench；任务 worktree 默认存放在 DSH_HOME/worktrees/<projectId>/<taskId>-<slug>，集成分支使用 <worktreeBase>/_integration 独立 worktree，不碰主工作区。 启用版本管理（worktree / 分支 / 合并 / PR）集成分支PR 策略按需求提 PR（默认，从集成分支到目标分支）按任务提 PR（任务分支到目标分支）不提 PRPR 目标分支（留空 = 仓库默认分支）worktree 清理策略（只清理 worktree，不删除分支）保留（默认）完成后清理取消后清理worktree 存放目录（留空 = DSH_HOME/worktrees/<projectId>）合并前校验命令（在任务 worktree 中执行，留空 = 不校验；失败则阻塞并保留分支）node --test \"tests/*.test.js\"保存版本配置禁止强制推送、禁止丢弃未合并提交；合并冲突或校验失败时任务转为阻塞并升级提醒。PR 创建依赖 GitHub CLI（gh）与 origin 远端，不可用时保留分支并记录失败提示。",
+      "board": "看板列显示排序仍在运行规则中设置显示「待确认」显示「待办 / 就绪」显示「执行中」显示「待验收」显示「已完成」显示「阻塞 / 失败」",
+      "milestones": "里程碑2 个M-1v0.3 账本与上下文对齐R-10 账本、回报与重叠校验；长文本回归：milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-2027-01-02编辑删除M-2v0.4 团队化 UI 评审与落地R-11 设计、预览与实施；T-36/T-37/T-38/T-39/T-40/T-41 全链路回归2027-01-07编辑删除＋ 新增里程碑",
+      "ops": "导出与工程操作导出 / 归档 / 危险区导出导出任务清单与验收记录（Markdown）导出 JSON工程归档归档仅隐藏工程（不删除数据、不删除会话与文件），归档期间不巡检、不派发；取消归档后工程重新显示在列表并可继续调度。归档工程归档与取消归档都需要确认。危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "team": {
+      "steward": "衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B",
+      "stewardColor": "#CBB38B",
+      "idCards": [
+        {
+          "id": "BX-1",
+          "color": "#4FB3A5",
+          "text": "构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5"
+        },
+        {
+          "id": "BX-2",
+          "color": "#E18D8D",
+          "text": "微 知微 提示词调律师BX-2 · 提示词优化#E18D8D"
+        },
+        {
+          "id": "BX-3",
+          "color": "#7F9CF5",
+          "text": "溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5"
+        },
+        {
+          "id": "BX-4",
+          "color": "#A78BFA",
+          "text": "野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA"
+        }
+      ],
+      "hexes": [
+        "#CBB38B",
+        "#4FB3A5",
+        "#E18D8D",
+        "#7F9CF5",
+        "#A78BFA"
+      ],
+      "linkText": "查看团队名册",
+      "linkButton": true
+    },
+    "auto": {
+      "present": true,
+      "position": "before-open-radio",
+      "checked": false,
+      "chip": "默认关闭",
+      "topbar": "自动验收关",
+      "disabled": false,
+      "inputClass": "cw-switch",
+      "r6Tag": "R-6",
+      "label": "自动通过任务验收（自动审批）默认关闭",
+      "hint": "默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。"
+    },
+    "danger": {
+      "card": true,
+      "button": "删除工程（仅插件数据）",
+      "buttonClass": "cw-btn cw-btn-danger cw-btn-danger-solid",
+      "cardText": "危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "active": "团队与身份",
+    "teamActive": true
+  },
+  "settings-vcs-1440": {
+    "caseName": "vcs",
+    "width": 1410,
+    "height": 758,
+    "docScrollWidth": 1410,
+    "docClientWidth": 1410,
+    "bodyScrollWidth": 1410,
+    "initialActive": "运行规则",
+    "navLabels": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "sectionIds": [
+      "team",
+      "steward",
+      "rules",
+      "vcs",
+      "board",
+      "milestones",
+      "ops"
+    ],
+    "sectionTitles": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板列显示",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "pageScrollTop": 888,
+    "pageScrollHeight": 2926,
+    "pageClientHeight": 552,
+    "rulesTop": 102,
+    "header": {
+      "sticky": "sticky",
+      "height": 90,
+      "topRel": 0,
+      "text": "工程设置 · 运行规则 · 自动审批开关（R-6）PROJECT SETTINGS工程设置当前分区：运行规则 · 点击左侧切换全部设置入口"
+    },
+    "navSticky": "sticky",
+    "navDirection": "column",
+    "navOverflowX": "visible",
+    "navWidth": 200,
+    "contentWidth": 880,
+    "contentMaxWidth": "880px",
+    "settingsOverflow": false,
+    "contentOverflow": false,
+    "navInternalScroll": false,
+    "counts": {
+      "sections": 7,
+      "navItems": 7,
+      "subcards": 9,
+      "teamIdCards": 4,
+      "teamInputs": 0,
+      "stewardInputs": 5,
+      "rulesInputs": 8,
+      "gateRadios": 3,
+      "boardChecks": 6,
+      "vcsControls": 7,
+      "milestoneRows": 2,
+      "opsButtons": 4
+    },
+    "texts": {
+      "team": "团队与身份由协作框身份解析 · 自定义在「协作框」页编辑 衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B 构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5 微 知微 提示词调律师BX-2 · 提示词优化#E18D8D 溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5 野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA 查看团队名册 头像与职位在「协作框」页的「编辑分工」中修改或清除（留空回退派生）；昵称、身份色与符号仍由派生规则生成；头像风格 A（工牌肖像）生效。",
+      "steward": "管家模型 / 权限 / 人设 / 会话模型与权限管家模型跟随 DSH 默认模型DeepSeek / DeepSeek ChatDeepSeek / DeepSeek Reasoner权限预设跟随 DSH 默认跟随 DSH 默认工作区读写人设与写文件权限管家人设（工程专属补充，追加在内置管家人设之后）优先保证 R-6/R-7/R-9/R-10 的回归与可验收性；涉及界面改动前先给出预览。允许管家直接写工程文件（默认关闭；风险变更留痕）会话管理管家会话：s-steward（原生侧边栏可见）。每个工程有且仅有一个管家；默认只挂协作工具，不含文件写入工具。保存管家配置选择工作区内已有会话…已有会话 · 设计讨论（待换绑）（s-extra）更换管家会话重建管家会话",
+      "rules": "运行规则开工与验收 · 调度与重试闸门 1（分工确认）始终必须由用户操作，不可关闭；闸门 2（开工确认）按下方选择；闸门 3（验收确认）默认必须由用户操作，仅当开启「自动通过任务验收（自动审批）」时，待验收任务由系统按既有验收流程自动通过；重试与打回不重复确认开工。自动通过任务验收（自动审批）默认关闭R-6默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。开工与验收开工确认（闸门 2）按需求批次确认一次（默认）逐任务确认关闭（确认分工后自动派发）调度与重试失败重试上限（次）巡检间隔（秒）停滞阈值（分钟）最大并行任务数（0 = 不限，仅受协作框数量约束）调度排序优先级 → 截止时间 → 创建时间截止时间 → 优先级 → 创建时间保存闸门与调度",
+      "vcs": "版本与分支worktree / 分支 / 合并 / PR仓库根目录：D:/DSH work/plugin creat/dsh-collab-workbench；任务 worktree 默认存放在 DSH_HOME/worktrees/<projectId>/<taskId>-<slug>，集成分支使用 <worktreeBase>/_integration 独立 worktree，不碰主工作区。 启用版本管理（worktree / 分支 / 合并 / PR）集成分支PR 策略按需求提 PR（默认，从集成分支到目标分支）按任务提 PR（任务分支到目标分支）不提 PRPR 目标分支（留空 = 仓库默认分支）worktree 清理策略（只清理 worktree，不删除分支）保留（默认）完成后清理取消后清理worktree 存放目录（留空 = DSH_HOME/worktrees/<projectId>）合并前校验命令（在任务 worktree 中执行，留空 = 不校验；失败则阻塞并保留分支）node --test \"tests/*.test.js\"保存版本配置禁止强制推送、禁止丢弃未合并提交；合并冲突或校验失败时任务转为阻塞并升级提醒。PR 创建依赖 GitHub CLI（gh）与 origin 远端，不可用时保留分支并记录失败提示。",
+      "board": "看板列显示排序仍在运行规则中设置显示「待确认」显示「待办 / 就绪」显示「执行中」显示「待验收」显示「已完成」显示「阻塞 / 失败」",
+      "milestones": "里程碑2 个M-1v0.3 账本与上下文对齐R-10 账本、回报与重叠校验；长文本回归：milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-2027-01-02编辑删除M-2v0.4 团队化 UI 评审与落地R-11 设计、预览与实施；T-36/T-37/T-38/T-39/T-40/T-41 全链路回归2027-01-07编辑删除＋ 新增里程碑",
+      "ops": "导出与工程操作导出 / 归档 / 危险区导出导出任务清单与验收记录（Markdown）导出 JSON工程归档归档仅隐藏工程（不删除数据、不删除会话与文件），归档期间不巡检、不派发；取消归档后工程重新显示在列表并可继续调度。归档工程归档与取消归档都需要确认。危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "team": {
+      "steward": "衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B",
+      "stewardColor": "#CBB38B",
+      "idCards": [
+        {
+          "id": "BX-1",
+          "color": "#4FB3A5",
+          "text": "构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5"
+        },
+        {
+          "id": "BX-2",
+          "color": "#E18D8D",
+          "text": "微 知微 提示词调律师BX-2 · 提示词优化#E18D8D"
+        },
+        {
+          "id": "BX-3",
+          "color": "#7F9CF5",
+          "text": "溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5"
+        },
+        {
+          "id": "BX-4",
+          "color": "#A78BFA",
+          "text": "野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA"
+        }
+      ],
+      "hexes": [
+        "#CBB38B",
+        "#4FB3A5",
+        "#E18D8D",
+        "#7F9CF5",
+        "#A78BFA"
+      ],
+      "linkText": "查看团队名册",
+      "linkButton": true
+    },
+    "auto": {
+      "present": true,
+      "position": "before-open-radio",
+      "checked": false,
+      "chip": "默认关闭",
+      "topbar": "自动验收关",
+      "disabled": false,
+      "inputClass": "cw-switch",
+      "r6Tag": "R-6",
+      "label": "自动通过任务验收（自动审批）默认关闭",
+      "hint": "默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。"
+    },
+    "danger": {
+      "card": true,
+      "button": "删除工程（仅插件数据）",
+      "buttonClass": "cw-btn cw-btn-danger cw-btn-danger-solid",
+      "cardText": "危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "active": "版本与分支"
+  },
+  "settings-ops-1440": {
+    "caseName": "ops",
+    "width": 1410,
+    "height": 758,
+    "docScrollWidth": 1410,
+    "docClientWidth": 1410,
+    "bodyScrollWidth": 1410,
+    "initialActive": "运行规则",
+    "navLabels": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "sectionIds": [
+      "team",
+      "steward",
+      "rules",
+      "vcs",
+      "board",
+      "milestones",
+      "ops"
+    ],
+    "sectionTitles": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板列显示",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "pageScrollTop": 888,
+    "pageScrollHeight": 2926,
+    "pageClientHeight": 552,
+    "rulesTop": 102,
+    "header": {
+      "sticky": "sticky",
+      "height": 90,
+      "topRel": 0,
+      "text": "工程设置 · 运行规则 · 自动审批开关（R-6）PROJECT SETTINGS工程设置当前分区：运行规则 · 点击左侧切换全部设置入口"
+    },
+    "navSticky": "sticky",
+    "navDirection": "column",
+    "navOverflowX": "visible",
+    "navWidth": 200,
+    "contentWidth": 880,
+    "contentMaxWidth": "880px",
+    "settingsOverflow": false,
+    "contentOverflow": false,
+    "navInternalScroll": false,
+    "counts": {
+      "sections": 7,
+      "navItems": 7,
+      "subcards": 9,
+      "teamIdCards": 4,
+      "teamInputs": 0,
+      "stewardInputs": 5,
+      "rulesInputs": 8,
+      "gateRadios": 3,
+      "boardChecks": 6,
+      "vcsControls": 7,
+      "milestoneRows": 2,
+      "opsButtons": 4
+    },
+    "texts": {
+      "team": "团队与身份由协作框身份解析 · 自定义在「协作框」页编辑 衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B 构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5 微 知微 提示词调律师BX-2 · 提示词优化#E18D8D 溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5 野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA 查看团队名册 头像与职位在「协作框」页的「编辑分工」中修改或清除（留空回退派生）；昵称、身份色与符号仍由派生规则生成；头像风格 A（工牌肖像）生效。",
+      "steward": "管家模型 / 权限 / 人设 / 会话模型与权限管家模型跟随 DSH 默认模型DeepSeek / DeepSeek ChatDeepSeek / DeepSeek Reasoner权限预设跟随 DSH 默认跟随 DSH 默认工作区读写人设与写文件权限管家人设（工程专属补充，追加在内置管家人设之后）优先保证 R-6/R-7/R-9/R-10 的回归与可验收性；涉及界面改动前先给出预览。允许管家直接写工程文件（默认关闭；风险变更留痕）会话管理管家会话：s-steward（原生侧边栏可见）。每个工程有且仅有一个管家；默认只挂协作工具，不含文件写入工具。保存管家配置选择工作区内已有会话…已有会话 · 设计讨论（待换绑）（s-extra）更换管家会话重建管家会话",
+      "rules": "运行规则开工与验收 · 调度与重试闸门 1（分工确认）始终必须由用户操作，不可关闭；闸门 2（开工确认）按下方选择；闸门 3（验收确认）默认必须由用户操作，仅当开启「自动通过任务验收（自动审批）」时，待验收任务由系统按既有验收流程自动通过；重试与打回不重复确认开工。自动通过任务验收（自动审批）默认关闭R-6默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。开工与验收开工确认（闸门 2）按需求批次确认一次（默认）逐任务确认关闭（确认分工后自动派发）调度与重试失败重试上限（次）巡检间隔（秒）停滞阈值（分钟）最大并行任务数（0 = 不限，仅受协作框数量约束）调度排序优先级 → 截止时间 → 创建时间截止时间 → 优先级 → 创建时间保存闸门与调度",
+      "vcs": "版本与分支worktree / 分支 / 合并 / PR仓库根目录：D:/DSH work/plugin creat/dsh-collab-workbench；任务 worktree 默认存放在 DSH_HOME/worktrees/<projectId>/<taskId>-<slug>，集成分支使用 <worktreeBase>/_integration 独立 worktree，不碰主工作区。 启用版本管理（worktree / 分支 / 合并 / PR）集成分支PR 策略按需求提 PR（默认，从集成分支到目标分支）按任务提 PR（任务分支到目标分支）不提 PRPR 目标分支（留空 = 仓库默认分支）worktree 清理策略（只清理 worktree，不删除分支）保留（默认）完成后清理取消后清理worktree 存放目录（留空 = DSH_HOME/worktrees/<projectId>）合并前校验命令（在任务 worktree 中执行，留空 = 不校验；失败则阻塞并保留分支）node --test \"tests/*.test.js\"保存版本配置禁止强制推送、禁止丢弃未合并提交；合并冲突或校验失败时任务转为阻塞并升级提醒。PR 创建依赖 GitHub CLI（gh）与 origin 远端，不可用时保留分支并记录失败提示。",
+      "board": "看板列显示排序仍在运行规则中设置显示「待确认」显示「待办 / 就绪」显示「执行中」显示「待验收」显示「已完成」显示「阻塞 / 失败」",
+      "milestones": "里程碑2 个M-1v0.3 账本与上下文对齐R-10 账本、回报与重叠校验；长文本回归：milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-2027-01-02编辑删除M-2v0.4 团队化 UI 评审与落地R-11 设计、预览与实施；T-36/T-37/T-38/T-39/T-40/T-41 全链路回归2027-01-07编辑删除＋ 新增里程碑",
+      "ops": "导出与工程操作导出 / 归档 / 危险区导出导出任务清单与验收记录（Markdown）导出 JSON工程归档归档仅隐藏工程（不删除数据、不删除会话与文件），归档期间不巡检、不派发；取消归档后工程重新显示在列表并可继续调度。归档工程归档与取消归档都需要确认。危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "team": {
+      "steward": "衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B",
+      "stewardColor": "#CBB38B",
+      "idCards": [
+        {
+          "id": "BX-1",
+          "color": "#4FB3A5",
+          "text": "构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5"
+        },
+        {
+          "id": "BX-2",
+          "color": "#E18D8D",
+          "text": "微 知微 提示词调律师BX-2 · 提示词优化#E18D8D"
+        },
+        {
+          "id": "BX-3",
+          "color": "#7F9CF5",
+          "text": "溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5"
+        },
+        {
+          "id": "BX-4",
+          "color": "#A78BFA",
+          "text": "野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA"
+        }
+      ],
+      "hexes": [
+        "#CBB38B",
+        "#4FB3A5",
+        "#E18D8D",
+        "#7F9CF5",
+        "#A78BFA"
+      ],
+      "linkText": "查看团队名册",
+      "linkButton": true
+    },
+    "auto": {
+      "present": true,
+      "position": "before-open-radio",
+      "checked": false,
+      "chip": "默认关闭",
+      "topbar": "自动验收关",
+      "disabled": false,
+      "inputClass": "cw-switch",
+      "r6Tag": "R-6",
+      "label": "自动通过任务验收（自动审批）默认关闭",
+      "hint": "默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。"
+    },
+    "danger": {
+      "card": true,
+      "button": "删除工程（仅插件数据）",
+      "buttonClass": "cw-btn cw-btn-danger cw-btn-danger-solid",
+      "cardText": "危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "active": "导出与工程操作"
+  },
+  "settings-auto-on-1440": {
+    "caseName": "auto-on",
+    "width": 1410,
+    "height": 758,
+    "docScrollWidth": 1410,
+    "docClientWidth": 1410,
+    "bodyScrollWidth": 1410,
+    "initialActive": "运行规则",
+    "navLabels": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "sectionIds": [
+      "team",
+      "steward",
+      "rules",
+      "vcs",
+      "board",
+      "milestones",
+      "ops"
+    ],
+    "sectionTitles": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板列显示",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "pageScrollTop": 888,
+    "pageScrollHeight": 2926,
+    "pageClientHeight": 552,
+    "rulesTop": 102,
+    "header": {
+      "sticky": "sticky",
+      "height": 90,
+      "topRel": 0,
+      "text": "工程设置 · 运行规则 · 自动审批开关（R-6）PROJECT SETTINGS工程设置当前分区：运行规则 · 点击左侧切换全部设置入口"
+    },
+    "navSticky": "sticky",
+    "navDirection": "column",
+    "navOverflowX": "visible",
+    "navWidth": 200,
+    "contentWidth": 880,
+    "contentMaxWidth": "880px",
+    "settingsOverflow": false,
+    "contentOverflow": false,
+    "navInternalScroll": false,
+    "counts": {
+      "sections": 7,
+      "navItems": 7,
+      "subcards": 9,
+      "teamIdCards": 4,
+      "teamInputs": 0,
+      "stewardInputs": 5,
+      "rulesInputs": 8,
+      "gateRadios": 3,
+      "boardChecks": 6,
+      "vcsControls": 7,
+      "milestoneRows": 2,
+      "opsButtons": 4
+    },
+    "texts": {
+      "team": "团队与身份由协作框身份解析 · 自定义在「协作框」页编辑 衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B 构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5 微 知微 提示词调律师BX-2 · 提示词优化#E18D8D 溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5 野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA 查看团队名册 头像与职位在「协作框」页的「编辑分工」中修改或清除（留空回退派生）；昵称、身份色与符号仍由派生规则生成；头像风格 A（工牌肖像）生效。",
+      "steward": "管家模型 / 权限 / 人设 / 会话模型与权限管家模型跟随 DSH 默认模型DeepSeek / DeepSeek ChatDeepSeek / DeepSeek Reasoner权限预设跟随 DSH 默认跟随 DSH 默认工作区读写人设与写文件权限管家人设（工程专属补充，追加在内置管家人设之后）优先保证 R-6/R-7/R-9/R-10 的回归与可验收性；涉及界面改动前先给出预览。允许管家直接写工程文件（默认关闭；风险变更留痕）会话管理管家会话：s-steward（原生侧边栏可见）。每个工程有且仅有一个管家；默认只挂协作工具，不含文件写入工具。保存管家配置选择工作区内已有会话…已有会话 · 设计讨论（待换绑）（s-extra）更换管家会话重建管家会话",
+      "rules": "运行规则开工与验收 · 调度与重试闸门 1（分工确认）始终必须由用户操作，不可关闭；闸门 2（开工确认）按下方选择；闸门 3（验收确认）默认必须由用户操作，仅当开启「自动通过任务验收（自动审批）」时，待验收任务由系统按既有验收流程自动通过；重试与打回不重复确认开工。自动通过任务验收（自动审批）已开启R-6默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。开工与验收开工确认（闸门 2）按需求批次确认一次（默认）逐任务确认关闭（确认分工后自动派发）调度与重试失败重试上限（次）巡检间隔（秒）停滞阈值（分钟）最大并行任务数（0 = 不限，仅受协作框数量约束）调度排序优先级 → 截止时间 → 创建时间截止时间 → 优先级 → 创建时间保存闸门与调度",
+      "vcs": "版本与分支worktree / 分支 / 合并 / PR仓库根目录：D:/DSH work/plugin creat/dsh-collab-workbench；任务 worktree 默认存放在 DSH_HOME/worktrees/<projectId>/<taskId>-<slug>，集成分支使用 <worktreeBase>/_integration 独立 worktree，不碰主工作区。 启用版本管理（worktree / 分支 / 合并 / PR）集成分支PR 策略按需求提 PR（默认，从集成分支到目标分支）按任务提 PR（任务分支到目标分支）不提 PRPR 目标分支（留空 = 仓库默认分支）worktree 清理策略（只清理 worktree，不删除分支）保留（默认）完成后清理取消后清理worktree 存放目录（留空 = DSH_HOME/worktrees/<projectId>）合并前校验命令（在任务 worktree 中执行，留空 = 不校验；失败则阻塞并保留分支）node --test \"tests/*.test.js\"保存版本配置禁止强制推送、禁止丢弃未合并提交；合并冲突或校验失败时任务转为阻塞并升级提醒。PR 创建依赖 GitHub CLI（gh）与 origin 远端，不可用时保留分支并记录失败提示。",
+      "board": "看板列显示排序仍在运行规则中设置显示「待确认」显示「待办 / 就绪」显示「执行中」显示「待验收」显示「已完成」显示「阻塞 / 失败」",
+      "milestones": "里程碑2 个M-1v0.3 账本与上下文对齐R-10 账本、回报与重叠校验；长文本回归：milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-2027-01-02编辑删除M-2v0.4 团队化 UI 评审与落地R-11 设计、预览与实施；T-36/T-37/T-38/T-39/T-40/T-41 全链路回归2027-01-07编辑删除＋ 新增里程碑",
+      "ops": "导出与工程操作导出 / 归档 / 危险区导出导出任务清单与验收记录（Markdown）导出 JSON工程归档归档仅隐藏工程（不删除数据、不删除会话与文件），归档期间不巡检、不派发；取消归档后工程重新显示在列表并可继续调度。归档工程归档与取消归档都需要确认。危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "team": {
+      "steward": "衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B",
+      "stewardColor": "#CBB38B",
+      "idCards": [
+        {
+          "id": "BX-1",
+          "color": "#4FB3A5",
+          "text": "构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5"
+        },
+        {
+          "id": "BX-2",
+          "color": "#E18D8D",
+          "text": "微 知微 提示词调律师BX-2 · 提示词优化#E18D8D"
+        },
+        {
+          "id": "BX-3",
+          "color": "#7F9CF5",
+          "text": "溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5"
+        },
+        {
+          "id": "BX-4",
+          "color": "#A78BFA",
+          "text": "野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA"
+        }
+      ],
+      "hexes": [
+        "#CBB38B",
+        "#4FB3A5",
+        "#E18D8D",
+        "#7F9CF5",
+        "#A78BFA"
+      ],
+      "linkText": "查看团队名册",
+      "linkButton": true
+    },
+    "auto": {
+      "present": true,
+      "position": "before-open-radio",
+      "checked": true,
+      "chip": "已开启",
+      "topbar": "自动验收开",
+      "disabled": false,
+      "inputClass": "cw-switch",
+      "r6Tag": "R-6",
+      "label": "自动通过任务验收（自动审批）已开启",
+      "hint": "默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。"
+    },
+    "danger": {
+      "card": true,
+      "button": "删除工程（仅插件数据）",
+      "buttonClass": "cw-btn cw-btn-danger cw-btn-danger-solid",
+      "cardText": "危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "active": "运行规则"
+  },
+  "settings-confirm-1440": {
+    "caseName": "confirm-auto",
+    "width": 1410,
+    "height": 758,
+    "docScrollWidth": 1410,
+    "docClientWidth": 1410,
+    "bodyScrollWidth": 1410,
+    "initialActive": "运行规则",
+    "navLabels": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "sectionIds": [
+      "team",
+      "steward",
+      "rules",
+      "vcs",
+      "board",
+      "milestones",
+      "ops"
+    ],
+    "sectionTitles": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板列显示",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "pageScrollTop": 888,
+    "pageScrollHeight": 2926,
+    "pageClientHeight": 552,
+    "rulesTop": 102,
+    "header": {
+      "sticky": "sticky",
+      "height": 90,
+      "topRel": 0,
+      "text": "工程设置 · 运行规则 · 自动审批开关（R-6）PROJECT SETTINGS工程设置当前分区：运行规则 · 点击左侧切换全部设置入口"
+    },
+    "navSticky": "sticky",
+    "navDirection": "column",
+    "navOverflowX": "visible",
+    "navWidth": 200,
+    "contentWidth": 880,
+    "contentMaxWidth": "880px",
+    "settingsOverflow": false,
+    "contentOverflow": false,
+    "navInternalScroll": false,
+    "counts": {
+      "sections": 7,
+      "navItems": 7,
+      "subcards": 9,
+      "teamIdCards": 4,
+      "teamInputs": 0,
+      "stewardInputs": 5,
+      "rulesInputs": 8,
+      "gateRadios": 3,
+      "boardChecks": 6,
+      "vcsControls": 7,
+      "milestoneRows": 2,
+      "opsButtons": 4
+    },
+    "texts": {
+      "team": "团队与身份由协作框身份解析 · 自定义在「协作框」页编辑 衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B 构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5 微 知微 提示词调律师BX-2 · 提示词优化#E18D8D 溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5 野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA 查看团队名册 头像与职位在「协作框」页的「编辑分工」中修改或清除（留空回退派生）；昵称、身份色与符号仍由派生规则生成；头像风格 A（工牌肖像）生效。",
+      "steward": "管家模型 / 权限 / 人设 / 会话模型与权限管家模型跟随 DSH 默认模型DeepSeek / DeepSeek ChatDeepSeek / DeepSeek Reasoner权限预设跟随 DSH 默认跟随 DSH 默认工作区读写人设与写文件权限管家人设（工程专属补充，追加在内置管家人设之后）优先保证 R-6/R-7/R-9/R-10 的回归与可验收性；涉及界面改动前先给出预览。允许管家直接写工程文件（默认关闭；风险变更留痕）会话管理管家会话：s-steward（原生侧边栏可见）。每个工程有且仅有一个管家；默认只挂协作工具，不含文件写入工具。保存管家配置选择工作区内已有会话…已有会话 · 设计讨论（待换绑）（s-extra）更换管家会话重建管家会话",
+      "rules": "运行规则开工与验收 · 调度与重试闸门 1（分工确认）始终必须由用户操作，不可关闭；闸门 2（开工确认）按下方选择；闸门 3（验收确认）默认必须由用户操作，仅当开启「自动通过任务验收（自动审批）」时，待验收任务由系统按既有验收流程自动通过；重试与打回不重复确认开工。自动通过任务验收（自动审批）默认关闭R-6默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。开工与验收开工确认（闸门 2）按需求批次确认一次（默认）逐任务确认关闭（确认分工后自动派发）调度与重试失败重试上限（次）巡检间隔（秒）停滞阈值（分钟）最大并行任务数（0 = 不限，仅受协作框数量约束）调度排序优先级 → 截止时间 → 创建时间截止时间 → 优先级 → 创建时间保存闸门与调度",
+      "vcs": "版本与分支worktree / 分支 / 合并 / PR仓库根目录：D:/DSH work/plugin creat/dsh-collab-workbench；任务 worktree 默认存放在 DSH_HOME/worktrees/<projectId>/<taskId>-<slug>，集成分支使用 <worktreeBase>/_integration 独立 worktree，不碰主工作区。 启用版本管理（worktree / 分支 / 合并 / PR）集成分支PR 策略按需求提 PR（默认，从集成分支到目标分支）按任务提 PR（任务分支到目标分支）不提 PRPR 目标分支（留空 = 仓库默认分支）worktree 清理策略（只清理 worktree，不删除分支）保留（默认）完成后清理取消后清理worktree 存放目录（留空 = DSH_HOME/worktrees/<projectId>）合并前校验命令（在任务 worktree 中执行，留空 = 不校验；失败则阻塞并保留分支）node --test \"tests/*.test.js\"保存版本配置禁止强制推送、禁止丢弃未合并提交；合并冲突或校验失败时任务转为阻塞并升级提醒。PR 创建依赖 GitHub CLI（gh）与 origin 远端，不可用时保留分支并记录失败提示。",
+      "board": "看板列显示排序仍在运行规则中设置显示「待确认」显示「待办 / 就绪」显示「执行中」显示「待验收」显示「已完成」显示「阻塞 / 失败」",
+      "milestones": "里程碑2 个M-1v0.3 账本与上下文对齐R-10 账本、回报与重叠校验；长文本回归：milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-2027-01-02编辑删除M-2v0.4 团队化 UI 评审与落地R-11 设计、预览与实施；T-36/T-37/T-38/T-39/T-40/T-41 全链路回归2027-01-07编辑删除＋ 新增里程碑",
+      "ops": "导出与工程操作导出 / 归档 / 危险区导出导出任务清单与验收记录（Markdown）导出 JSON工程归档归档仅隐藏工程（不删除数据、不删除会话与文件），归档期间不巡检、不派发；取消归档后工程重新显示在列表并可继续调度。归档工程归档与取消归档都需要确认。危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "team": {
+      "steward": "衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B",
+      "stewardColor": "#CBB38B",
+      "idCards": [
+        {
+          "id": "BX-1",
+          "color": "#4FB3A5",
+          "text": "构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5"
+        },
+        {
+          "id": "BX-2",
+          "color": "#E18D8D",
+          "text": "微 知微 提示词调律师BX-2 · 提示词优化#E18D8D"
+        },
+        {
+          "id": "BX-3",
+          "color": "#7F9CF5",
+          "text": "溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5"
+        },
+        {
+          "id": "BX-4",
+          "color": "#A78BFA",
+          "text": "野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA"
+        }
+      ],
+      "hexes": [
+        "#CBB38B",
+        "#4FB3A5",
+        "#E18D8D",
+        "#7F9CF5",
+        "#A78BFA"
+      ],
+      "linkText": "查看团队名册",
+      "linkButton": true
+    },
+    "auto": {
+      "present": true,
+      "position": "before-open-radio",
+      "checked": false,
+      "chip": "默认关闭",
+      "topbar": "自动验收关",
+      "disabled": false,
+      "inputClass": "cw-switch",
+      "r6Tag": "R-6",
+      "label": "自动通过任务验收（自动审批）默认关闭",
+      "hint": "默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。"
+    },
+    "danger": {
+      "card": true,
+      "button": "删除工程（仅插件数据）",
+      "buttonClass": "cw-btn cw-btn-danger cw-btn-danger-solid",
+      "cardText": "危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "active": "运行规则",
+    "modal": {
+      "title": "开启自动审批✕",
+      "body": "开启后，本工程当前所有待验收任务将立即自动通过验收（等价于你点击「通过验收」）；之后协作框回报完成进入待验收的任务也会自动验收。校验命令与合并仍照常执行，失败会阻塞并保留分支/worktree；分工方案确认、需求关闭规则、协作框授权与分工不变。",
+      "buttons": [
+        "取消",
+        "开启自动审批"
+      ],
+      "headClose": true
+    }
+  },
+  "settings-danger-confirm-1440": {
+    "caseName": "danger",
+    "width": 1410,
+    "height": 758,
+    "docScrollWidth": 1410,
+    "docClientWidth": 1410,
+    "bodyScrollWidth": 1410,
+    "initialActive": "运行规则",
+    "navLabels": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "sectionIds": [
+      "team",
+      "steward",
+      "rules",
+      "vcs",
+      "board",
+      "milestones",
+      "ops"
+    ],
+    "sectionTitles": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板列显示",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "pageScrollTop": 888,
+    "pageScrollHeight": 2926,
+    "pageClientHeight": 552,
+    "rulesTop": 102,
+    "header": {
+      "sticky": "sticky",
+      "height": 90,
+      "topRel": 0,
+      "text": "工程设置 · 运行规则 · 自动审批开关（R-6）PROJECT SETTINGS工程设置当前分区：运行规则 · 点击左侧切换全部设置入口"
+    },
+    "navSticky": "sticky",
+    "navDirection": "column",
+    "navOverflowX": "visible",
+    "navWidth": 200,
+    "contentWidth": 880,
+    "contentMaxWidth": "880px",
+    "settingsOverflow": false,
+    "contentOverflow": false,
+    "navInternalScroll": false,
+    "counts": {
+      "sections": 7,
+      "navItems": 7,
+      "subcards": 9,
+      "teamIdCards": 4,
+      "teamInputs": 0,
+      "stewardInputs": 5,
+      "rulesInputs": 8,
+      "gateRadios": 3,
+      "boardChecks": 6,
+      "vcsControls": 7,
+      "milestoneRows": 2,
+      "opsButtons": 4
+    },
+    "texts": {
+      "team": "团队与身份由协作框身份解析 · 自定义在「协作框」页编辑 衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B 构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5 微 知微 提示词调律师BX-2 · 提示词优化#E18D8D 溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5 野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA 查看团队名册 头像与职位在「协作框」页的「编辑分工」中修改或清除（留空回退派生）；昵称、身份色与符号仍由派生规则生成；头像风格 A（工牌肖像）生效。",
+      "steward": "管家模型 / 权限 / 人设 / 会话模型与权限管家模型跟随 DSH 默认模型DeepSeek / DeepSeek ChatDeepSeek / DeepSeek Reasoner权限预设跟随 DSH 默认跟随 DSH 默认工作区读写人设与写文件权限管家人设（工程专属补充，追加在内置管家人设之后）优先保证 R-6/R-7/R-9/R-10 的回归与可验收性；涉及界面改动前先给出预览。允许管家直接写工程文件（默认关闭；风险变更留痕）会话管理管家会话：s-steward（原生侧边栏可见）。每个工程有且仅有一个管家；默认只挂协作工具，不含文件写入工具。保存管家配置选择工作区内已有会话…已有会话 · 设计讨论（待换绑）（s-extra）更换管家会话重建管家会话",
+      "rules": "运行规则开工与验收 · 调度与重试闸门 1（分工确认）始终必须由用户操作，不可关闭；闸门 2（开工确认）按下方选择；闸门 3（验收确认）默认必须由用户操作，仅当开启「自动通过任务验收（自动审批）」时，待验收任务由系统按既有验收流程自动通过；重试与打回不重复确认开工。自动通过任务验收（自动审批）默认关闭R-6默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。开工与验收开工确认（闸门 2）按需求批次确认一次（默认）逐任务确认关闭（确认分工后自动派发）调度与重试失败重试上限（次）巡检间隔（秒）停滞阈值（分钟）最大并行任务数（0 = 不限，仅受协作框数量约束）调度排序优先级 → 截止时间 → 创建时间截止时间 → 优先级 → 创建时间保存闸门与调度",
+      "vcs": "版本与分支worktree / 分支 / 合并 / PR仓库根目录：D:/DSH work/plugin creat/dsh-collab-workbench；任务 worktree 默认存放在 DSH_HOME/worktrees/<projectId>/<taskId>-<slug>，集成分支使用 <worktreeBase>/_integration 独立 worktree，不碰主工作区。 启用版本管理（worktree / 分支 / 合并 / PR）集成分支PR 策略按需求提 PR（默认，从集成分支到目标分支）按任务提 PR（任务分支到目标分支）不提 PRPR 目标分支（留空 = 仓库默认分支）worktree 清理策略（只清理 worktree，不删除分支）保留（默认）完成后清理取消后清理worktree 存放目录（留空 = DSH_HOME/worktrees/<projectId>）合并前校验命令（在任务 worktree 中执行，留空 = 不校验；失败则阻塞并保留分支）node --test \"tests/*.test.js\"保存版本配置禁止强制推送、禁止丢弃未合并提交；合并冲突或校验失败时任务转为阻塞并升级提醒。PR 创建依赖 GitHub CLI（gh）与 origin 远端，不可用时保留分支并记录失败提示。",
+      "board": "看板列显示排序仍在运行规则中设置显示「待确认」显示「待办 / 就绪」显示「执行中」显示「待验收」显示「已完成」显示「阻塞 / 失败」",
+      "milestones": "里程碑2 个M-1v0.3 账本与上下文对齐R-10 账本、回报与重叠校验；长文本回归：milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-2027-01-02编辑删除M-2v0.4 团队化 UI 评审与落地R-11 设计、预览与实施；T-36/T-37/T-38/T-39/T-40/T-41 全链路回归2027-01-07编辑删除＋ 新增里程碑",
+      "ops": "导出与工程操作导出 / 归档 / 危险区导出导出任务清单与验收记录（Markdown）导出 JSON工程归档归档仅隐藏工程（不删除数据、不删除会话与文件），归档期间不巡检、不派发；取消归档后工程重新显示在列表并可继续调度。归档工程归档与取消归档都需要确认。危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "team": {
+      "steward": "衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B",
+      "stewardColor": "#CBB38B",
+      "idCards": [
+        {
+          "id": "BX-1",
+          "color": "#4FB3A5",
+          "text": "构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5"
+        },
+        {
+          "id": "BX-2",
+          "color": "#E18D8D",
+          "text": "微 知微 提示词调律师BX-2 · 提示词优化#E18D8D"
+        },
+        {
+          "id": "BX-3",
+          "color": "#7F9CF5",
+          "text": "溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5"
+        },
+        {
+          "id": "BX-4",
+          "color": "#A78BFA",
+          "text": "野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA"
+        }
+      ],
+      "hexes": [
+        "#CBB38B",
+        "#4FB3A5",
+        "#E18D8D",
+        "#7F9CF5",
+        "#A78BFA"
+      ],
+      "linkText": "查看团队名册",
+      "linkButton": true
+    },
+    "auto": {
+      "present": true,
+      "position": "before-open-radio",
+      "checked": false,
+      "chip": "默认关闭",
+      "topbar": "自动验收关",
+      "disabled": false,
+      "inputClass": "cw-switch",
+      "r6Tag": "R-6",
+      "label": "自动通过任务验收（自动审批）默认关闭",
+      "hint": "默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。"
+    },
+    "danger": {
+      "card": true,
+      "button": "删除工程（仅插件数据）",
+      "buttonClass": "cw-btn cw-btn-danger cw-btn-danger-solid",
+      "cardText": "危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "active": "导出与工程操作",
+    "archiveModal": {
+      "title": "归档工程✕",
+      "body": "归档仅隐藏工程（不删除数据、不删除会话与文件），归档期间不巡检、不派发。",
+      "buttons": [
+        "取消",
+        "归档"
+      ],
+      "headClose": true
+    },
+    "stewardActive": "管家",
+    "riskModal": {
+      "title": "开启「管家可直接写工程文件」✕",
+      "body": "风险提示：开启后管家工具将获得直接写入工程目录文件的能力（仅限工程目录内），每次写入都会记录审计事件。默认关闭，仅在明确需要时开启。",
+      "buttons": [
+        "取消",
+        "开启并保存"
+      ],
+      "headClose": true
+    },
+    "deleteModal": {
+      "title": "删除工程✕",
+      "body": "删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。",
+      "buttons": [
+        "取消",
+        "确认删除工程"
+      ],
+      "headClose": true
+    }
+  },
+  "auto-flow": {
+    "caseName": "auto-flow",
+    "width": 1410,
+    "height": 758,
+    "docScrollWidth": 1410,
+    "docClientWidth": 1410,
+    "bodyScrollWidth": 1410,
+    "initialActive": "运行规则",
+    "navLabels": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "sectionIds": [
+      "team",
+      "steward",
+      "rules",
+      "vcs",
+      "board",
+      "milestones",
+      "ops"
+    ],
+    "sectionTitles": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板列显示",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "pageScrollTop": 888,
+    "pageScrollHeight": 2926,
+    "pageClientHeight": 552,
+    "rulesTop": 102,
+    "header": {
+      "sticky": "sticky",
+      "height": 90,
+      "topRel": 0,
+      "text": "工程设置 · 运行规则 · 自动审批开关（R-6）PROJECT SETTINGS工程设置当前分区：运行规则 · 点击左侧切换全部设置入口"
+    },
+    "navSticky": "sticky",
+    "navDirection": "column",
+    "navOverflowX": "visible",
+    "navWidth": 200,
+    "contentWidth": 880,
+    "contentMaxWidth": "880px",
+    "settingsOverflow": false,
+    "contentOverflow": false,
+    "navInternalScroll": false,
+    "counts": {
+      "sections": 7,
+      "navItems": 7,
+      "subcards": 9,
+      "teamIdCards": 4,
+      "teamInputs": 0,
+      "stewardInputs": 5,
+      "rulesInputs": 8,
+      "gateRadios": 3,
+      "boardChecks": 6,
+      "vcsControls": 7,
+      "milestoneRows": 2,
+      "opsButtons": 4
+    },
+    "texts": {
+      "team": "团队与身份由协作框身份解析 · 自定义在「协作框」页编辑 衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B 构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5 微 知微 提示词调律师BX-2 · 提示词优化#E18D8D 溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5 野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA 查看团队名册 头像与职位在「协作框」页的「编辑分工」中修改或清除（留空回退派生）；昵称、身份色与符号仍由派生规则生成；头像风格 A（工牌肖像）生效。",
+      "steward": "管家模型 / 权限 / 人设 / 会话模型与权限管家模型跟随 DSH 默认模型DeepSeek / DeepSeek ChatDeepSeek / DeepSeek Reasoner权限预设跟随 DSH 默认跟随 DSH 默认工作区读写人设与写文件权限管家人设（工程专属补充，追加在内置管家人设之后）优先保证 R-6/R-7/R-9/R-10 的回归与可验收性；涉及界面改动前先给出预览。允许管家直接写工程文件（默认关闭；风险变更留痕）会话管理管家会话：s-steward（原生侧边栏可见）。每个工程有且仅有一个管家；默认只挂协作工具，不含文件写入工具。保存管家配置选择工作区内已有会话…已有会话 · 设计讨论（待换绑）（s-extra）更换管家会话重建管家会话",
+      "rules": "运行规则开工与验收 · 调度与重试闸门 1（分工确认）始终必须由用户操作，不可关闭；闸门 2（开工确认）按下方选择；闸门 3（验收确认）默认必须由用户操作，仅当开启「自动通过任务验收（自动审批）」时，待验收任务由系统按既有验收流程自动通过；重试与打回不重复确认开工。自动通过任务验收（自动审批）默认关闭R-6默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。开工与验收开工确认（闸门 2）按需求批次确认一次（默认）逐任务确认关闭（确认分工后自动派发）调度与重试失败重试上限（次）巡检间隔（秒）停滞阈值（分钟）最大并行任务数（0 = 不限，仅受协作框数量约束）调度排序优先级 → 截止时间 → 创建时间截止时间 → 优先级 → 创建时间保存闸门与调度",
+      "vcs": "版本与分支worktree / 分支 / 合并 / PR仓库根目录：D:/DSH work/plugin creat/dsh-collab-workbench；任务 worktree 默认存放在 DSH_HOME/worktrees/<projectId>/<taskId>-<slug>，集成分支使用 <worktreeBase>/_integration 独立 worktree，不碰主工作区。 启用版本管理（worktree / 分支 / 合并 / PR）集成分支PR 策略按需求提 PR（默认，从集成分支到目标分支）按任务提 PR（任务分支到目标分支）不提 PRPR 目标分支（留空 = 仓库默认分支）worktree 清理策略（只清理 worktree，不删除分支）保留（默认）完成后清理取消后清理worktree 存放目录（留空 = DSH_HOME/worktrees/<projectId>）合并前校验命令（在任务 worktree 中执行，留空 = 不校验；失败则阻塞并保留分支）node --test \"tests/*.test.js\"保存版本配置禁止强制推送、禁止丢弃未合并提交；合并冲突或校验失败时任务转为阻塞并升级提醒。PR 创建依赖 GitHub CLI（gh）与 origin 远端，不可用时保留分支并记录失败提示。",
+      "board": "看板列显示排序仍在运行规则中设置显示「待确认」显示「待办 / 就绪」显示「执行中」显示「待验收」显示「已完成」显示「阻塞 / 失败」",
+      "milestones": "里程碑2 个M-1v0.3 账本与上下文对齐R-10 账本、回报与重叠校验；长文本回归：milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-2027-01-02编辑删除M-2v0.4 团队化 UI 评审与落地R-11 设计、预览与实施；T-36/T-37/T-38/T-39/T-40/T-41 全链路回归2027-01-07编辑删除＋ 新增里程碑",
+      "ops": "导出与工程操作导出 / 归档 / 危险区导出导出任务清单与验收记录（Markdown）导出 JSON工程归档归档仅隐藏工程（不删除数据、不删除会话与文件），归档期间不巡检、不派发；取消归档后工程重新显示在列表并可继续调度。归档工程归档与取消归档都需要确认。危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "team": {
+      "steward": "衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B",
+      "stewardColor": "#CBB38B",
+      "idCards": [
+        {
+          "id": "BX-1",
+          "color": "#4FB3A5",
+          "text": "构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5"
+        },
+        {
+          "id": "BX-2",
+          "color": "#E18D8D",
+          "text": "微 知微 提示词调律师BX-2 · 提示词优化#E18D8D"
+        },
+        {
+          "id": "BX-3",
+          "color": "#7F9CF5",
+          "text": "溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5"
+        },
+        {
+          "id": "BX-4",
+          "color": "#A78BFA",
+          "text": "野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA"
+        }
+      ],
+      "hexes": [
+        "#CBB38B",
+        "#4FB3A5",
+        "#E18D8D",
+        "#7F9CF5",
+        "#A78BFA"
+      ],
+      "linkText": "查看团队名册",
+      "linkButton": true
+    },
+    "auto": {
+      "present": true,
+      "position": "before-open-radio",
+      "checked": false,
+      "chip": "默认关闭",
+      "topbar": "自动验收关",
+      "disabled": false,
+      "inputClass": "cw-switch",
+      "r6Tag": "R-6",
+      "label": "自动通过任务验收（自动审批）默认关闭",
+      "hint": "默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。"
+    },
+    "danger": {
+      "card": true,
+      "button": "删除工程（仅插件数据）",
+      "buttonClass": "cw-btn cw-btn-danger cw-btn-danger-solid",
+      "cardText": "危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "active": "运行规则",
+    "flow": {
+      "initial": {
+        "checked": false,
+        "chip": "默认关闭",
+        "topbar": "自动验收关"
+      },
+      "confirmModal": {
+        "title": "开启自动审批✕",
+        "body": "开启后，本工程当前所有待验收任务将立即自动通过验收（等价于你点击「通过验收」）；之后协作框回报完成进入待验收的任务也会自动验收。校验命令与合并仍照常执行，失败会阻塞并保留分支/worktree；分工方案确认、需求关闭规则、协作框授权与分工不变。",
+        "buttons": [
+          "取消",
+          "开启自动审批"
+        ],
+        "headClose": true
+      },
+      "afterConfirm": {
+        "checked": true,
+        "chip": "已开启",
+        "topbar": "自动验收开",
+        "toast": "已开启自动审批",
+        "modalOpen": false
+      },
+      "afterRefresh": {
+        "checked": true,
+        "chip": "已开启",
+        "topbar": "自动验收开"
+      },
+      "afterOff": {
+        "checked": false,
+        "chip": "默认关闭",
+        "topbar": "自动验收关",
+        "toast": "已关闭自动审批",
+        "modalOpen": false
+      },
+      "calls": [
+        {
+          "action": "updateProject",
+          "autoApprove": true,
+          "projectId": "P-3"
+        },
+        {
+          "action": "updateProject",
+          "autoApprove": false,
+          "projectId": "P-3"
+        }
+      ]
+    }
+  },
+  "team-link": {
+    "caseName": "team-link",
+    "width": 1410,
+    "height": 758,
+    "docScrollWidth": 1410,
+    "docClientWidth": 1410,
+    "bodyScrollWidth": 1410,
+    "initialActive": "运行规则",
+    "navLabels": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "sectionIds": [
+      "team",
+      "steward",
+      "rules",
+      "vcs",
+      "board",
+      "milestones",
+      "ops"
+    ],
+    "sectionTitles": [
+      "团队与身份",
+      "管家",
+      "运行规则",
+      "版本与分支",
+      "看板列显示",
+      "里程碑",
+      "导出与工程操作"
+    ],
+    "pageScrollTop": 888,
+    "pageScrollHeight": 2926,
+    "pageClientHeight": 552,
+    "rulesTop": 102,
+    "header": {
+      "sticky": "sticky",
+      "height": 90,
+      "topRel": 0,
+      "text": "工程设置 · 运行规则 · 自动审批开关（R-6）PROJECT SETTINGS工程设置当前分区：运行规则 · 点击左侧切换全部设置入口"
+    },
+    "navSticky": "sticky",
+    "navDirection": "column",
+    "navOverflowX": "visible",
+    "navWidth": 200,
+    "contentWidth": 880,
+    "contentMaxWidth": "880px",
+    "settingsOverflow": false,
+    "contentOverflow": false,
+    "navInternalScroll": false,
+    "counts": {
+      "sections": 7,
+      "navItems": 7,
+      "subcards": 9,
+      "teamIdCards": 4,
+      "teamInputs": 0,
+      "stewardInputs": 5,
+      "rulesInputs": 8,
+      "gateRadios": 3,
+      "boardChecks": 6,
+      "vcsControls": 7,
+      "milestoneRows": 2,
+      "opsButtons": 4
+    },
+    "texts": {
+      "team": "团队与身份由协作框身份解析 · 自定义在「协作框」页编辑 衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B 构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5 微 知微 提示词调律师BX-2 · 提示词优化#E18D8D 溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5 野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA 查看团队名册 头像与职位在「协作框」页的「编辑分工」中修改或清除（留空回退派生）；昵称、身份色与符号仍由派生规则生成；头像风格 A（工牌肖像）生效。",
+      "steward": "管家模型 / 权限 / 人设 / 会话模型与权限管家模型跟随 DSH 默认模型DeepSeek / DeepSeek ChatDeepSeek / DeepSeek Reasoner权限预设跟随 DSH 默认跟随 DSH 默认工作区读写人设与写文件权限管家人设（工程专属补充，追加在内置管家人设之后）优先保证 R-6/R-7/R-9/R-10 的回归与可验收性；涉及界面改动前先给出预览。允许管家直接写工程文件（默认关闭；风险变更留痕）会话管理管家会话：s-steward（原生侧边栏可见）。每个工程有且仅有一个管家；默认只挂协作工具，不含文件写入工具。保存管家配置选择工作区内已有会话…已有会话 · 设计讨论（待换绑）（s-extra）更换管家会话重建管家会话",
+      "rules": "运行规则开工与验收 · 调度与重试闸门 1（分工确认）始终必须由用户操作，不可关闭；闸门 2（开工确认）按下方选择；闸门 3（验收确认）默认必须由用户操作，仅当开启「自动通过任务验收（自动审批）」时，待验收任务由系统按既有验收流程自动通过；重试与打回不重复确认开工。自动通过任务验收（自动审批）默认关闭R-6默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。开工与验收开工确认（闸门 2）按需求批次确认一次（默认）逐任务确认关闭（确认分工后自动派发）调度与重试失败重试上限（次）巡检间隔（秒）停滞阈值（分钟）最大并行任务数（0 = 不限，仅受协作框数量约束）调度排序优先级 → 截止时间 → 创建时间截止时间 → 优先级 → 创建时间保存闸门与调度",
+      "vcs": "版本与分支worktree / 分支 / 合并 / PR仓库根目录：D:/DSH work/plugin creat/dsh-collab-workbench；任务 worktree 默认存放在 DSH_HOME/worktrees/<projectId>/<taskId>-<slug>，集成分支使用 <worktreeBase>/_integration 独立 worktree，不碰主工作区。 启用版本管理（worktree / 分支 / 合并 / PR）集成分支PR 策略按需求提 PR（默认，从集成分支到目标分支）按任务提 PR（任务分支到目标分支）不提 PRPR 目标分支（留空 = 仓库默认分支）worktree 清理策略（只清理 worktree，不删除分支）保留（默认）完成后清理取消后清理worktree 存放目录（留空 = DSH_HOME/worktrees/<projectId>）合并前校验命令（在任务 worktree 中执行，留空 = 不校验；失败则阻塞并保留分支）node --test \"tests/*.test.js\"保存版本配置禁止强制推送、禁止丢弃未合并提交；合并冲突或校验失败时任务转为阻塞并升级提醒。PR 创建依赖 GitHub CLI（gh）与 origin 远端，不可用时保留分支并记录失败提示。",
+      "board": "看板列显示排序仍在运行规则中设置显示「待确认」显示「待办 / 就绪」显示「执行中」显示「待验收」显示「已完成」显示「阻塞 / 失败」",
+      "milestones": "里程碑2 个M-1v0.3 账本与上下文对齐R-10 账本、回报与重叠校验；长文本回归：milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-milestone-long-text-2027-01-02编辑删除M-2v0.4 团队化 UI 评审与落地R-11 设计、预览与实施；T-36/T-37/T-38/T-39/T-40/T-41 全链路回归2027-01-07编辑删除＋ 新增里程碑",
+      "ops": "导出与工程操作导出 / 归档 / 危险区导出导出任务清单与验收记录（Markdown）导出 JSON工程归档归档仅隐藏工程（不删除数据、不删除会话与文件），归档期间不巡检、不派发；取消归档后工程重新显示在列表并可继续调度。归档工程归档与取消归档都需要确认。危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "team": {
+      "steward": "衡 阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B",
+      "stewardColor": "#CBB38B",
+      "idCards": [
+        {
+          "id": "BX-1",
+          "color": "#4FB3A5",
+          "text": "构 阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5"
+        },
+        {
+          "id": "BX-2",
+          "color": "#E18D8D",
+          "text": "微 知微 提示词调律师BX-2 · 提示词优化#E18D8D"
+        },
+        {
+          "id": "BX-3",
+          "color": "#7F9CF5",
+          "text": "溪 言溪 对话设计师BX-3 · 对话框提示词#7F9CF5"
+        },
+        {
+          "id": "BX-4",
+          "color": "#A78BFA",
+          "text": "野 绘野 界面设计师BX-4 · DSH多工程AI协作工作台-UI设计#A78BFA"
+        }
+      ],
+      "hexes": [
+        "#CBB38B",
+        "#4FB3A5",
+        "#E18D8D",
+        "#7F9CF5",
+        "#A78BFA"
+      ],
+      "linkText": "查看团队名册",
+      "linkButton": true
+    },
+    "auto": {
+      "present": true,
+      "position": "before-open-radio",
+      "checked": false,
+      "chip": "默认关闭",
+      "topbar": "自动验收关",
+      "disabled": false,
+      "inputClass": "cw-switch",
+      "r6Tag": "R-6",
+      "label": "自动通过任务验收（自动审批）默认关闭",
+      "hint": "默认关闭。开启后，本工程的待验收任务将自动通过验收（等价于你点击「通过验收」）：仍会执行校验命令、合并回集成分支并按 PR 策略创建 PR；校验或合并失败时照常转为阻塞。仅对待验收任务生效，不会自动确认分工方案、不会改变需求关闭规则或协作框授权与分工。开启后立即处理当前工程的待验收任务；关闭后立即停止自动验收（已在执行的一次不回收）。"
+    },
+    "danger": {
+      "card": true,
+      "button": "删除工程（仅插件数据）",
+      "buttonClass": "cw-btn cw-btn-danger cw-btn-danger-solid",
+      "cardText": "危险操作删除只移除插件侧数据（工程、任务、协作框绑定、配置、记录），不会删除工作区文件，也不会删除 DSH 会话。此操作不可恢复，需要二次确认。删除工程（仅插件数据）"
+    },
+    "active": "团队与身份",
+    "linkResult": {
+      "activeTab": "协作框（4）",
+      "roster": true,
+      "settingsGone": true
+    }
+  }
+}

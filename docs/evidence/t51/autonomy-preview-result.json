@@ -1,0 +1,839 @@
+{
+  "autonomy-board-1440": {
+    "scenario": "board",
+    "width": 1416,
+    "height": 861,
+    "calls": [],
+    "fixtures": {
+      "PAST_START": "2026-12-27T09:00",
+      "FUTURE_START": "2026-12-30T10:30",
+      "OLD_START": "2026-12-26T09:00",
+      "futureNew": "2026-12-30T09:30"
+    },
+    "initial": {
+      "cards": {
+        "T-2": {
+          "text": "知微提示词调律师P0T-2计划开始后被时间门拦截截止 2027-01-02◆ v2 计划开始计划开始 12-30 10:30暂不可派发：等待里程碑「v2 计划开始」开始时间到达后再派发",
+          "autonomyTag": "计划开始 12-30 10:30",
+          "autoTags": [],
+          "autoChips": []
+        },
+        "T-1": {
+          "text": "阿构系统工程师P1T-1自主范围内的待开工任务截止 2026-12-31◆ v1 自主启动自主中自动 2",
+          "autonomyTag": "自主中",
+          "autoTags": [
+            "自动 2"
+          ],
+          "autoChips": [
+            "自动 2"
+          ]
+        },
+        "T-4": {
+          "text": "阿构系统工程师P2T-4无开始时间的普通任务截止 2026-12-29◆ v4 普通里程碑",
+          "autonomyTag": "",
+          "autoTags": [],
+          "autoChips": []
+        },
+        "T-6": {
+          "text": "知微提示词调律师P1T-6自主范围待验收任务截止 2026-12-30◆ v1 自主启动自主中自动 3待验收：等待用户验收",
+          "autonomyTag": "自主中",
+          "autoTags": [
+            "自动 3"
+          ],
+          "autoChips": [
+            "自动 3"
+          ]
+        },
+        "T-7": {
+          "text": "绘野界面设计师P1T-7已自动验收任务◆ v1 自主启动自动 1自动验收",
+          "autonomyTag": "",
+          "autoTags": [
+            "自动 1"
+          ],
+          "autoChips": [
+            "自动 1",
+            "自动验收"
+          ]
+        },
+        "T-5": {
+          "text": "绘野界面设计师P2T-5无里程碑的已完成任务自动验收",
+          "autonomyTag": "",
+          "autoTags": [],
+          "autoChips": [
+            "自动验收"
+          ]
+        },
+        "T-3": {
+          "text": "言溪对话设计师P1T-3已停止自主后的阻塞任务◆ v3 已停止自主自主已停自动 2",
+          "autonomyTag": "自主已停",
+          "autoTags": [
+            "自动 2"
+          ],
+          "autoChips": [
+            "自动 2"
+          ]
+        }
+      },
+      "auditToggle": "自动操作记录 10 展开",
+      "planNote": "1/2 项任务属于已开始的自主里程碑：混合方案仍需人工确认",
+      "planNotes": [
+        "1/2 项任务属于已开始的自主里程碑：混合方案仍需人工确认",
+        "1/2 项任务属于已开始的自主里程碑：混合方案仍需人工确认"
+      ],
+      "taskDetail": null
+    },
+    "audit": [
+      {
+        "action": "autonomy_unresolved",
+        "text": "自动自主无法解决（保留人工处理）T-312-28 15:59 · ◆ v3 已停止自主自主自动裁决达到上限，保留给用户"
+      },
+      {
+        "action": "task_accept_failed",
+        "text": "自动自动验收失败（未伪造完成）T-612-28 15:45 · ◆ v1 自主启动自动验收校验失败，任务保持阻塞原因：verify_failed"
+      },
+      {
+        "action": "steward_question_auto_answered",
+        "text": "自动自动裁决管家提问PL-5012-28 15:30 · ◆ v1 自主启动自动裁决管家提问：由管家自行决定并继续"
+      },
+      {
+        "action": "box_question_auto_answered",
+        "text": "自动自动回复协作框 needs_inputT-312-28 15:16 · ◆ v3 已停止自主自动回复协作框 needs_input（第 1 次）"
+      },
+      {
+        "action": "approval_allowed",
+        "text": "自动自动放行命令/工具审批T-612-28 15:01 · ◆ v1 自主启动自动放行命令/工具审批：pwsh工具：pwsh · 运行单元测试"
+      },
+      {
+        "action": "task_accepted",
+        "text": "自动自动验收通过T-712-28 14:47 · ◆ v1 自主启动自动验收通过 T-7（校验/合并通过）"
+      },
+      {
+        "action": "task_dispatched",
+        "text": "自动自动派发任务T-612-28 14:33 · ◆ v1 自主启动自动派发 T-6 到 BX-2"
+      },
+      {
+        "action": "gate2_confirmed",
+        "text": "自动自动确认开工T-112-28 14:18 · ◆ v1 自主启动自动确认开工 T-1（自主里程碑）"
+      },
+      {
+        "action": "overlap_acknowledged",
+        "text": "自动自动放行重叠提示T-1PL-5012-28 14:04 · ◆ v1 自主启动自动放行重叠/可能重复提示（历史账本重叠）"
+      },
+      {
+        "action": "plan_confirmed",
+        "text": "自动自动确认分工方案PL-5012-28 13:49 · ◆ v1 自主启动自动确认 PL-50：全部工作包属于已开始的自主里程碑"
+      }
+    ],
+    "taskDetail": {
+      "text": "T-1 · 自主范围内的待开工任务✕就绪P1 阿构系统工程师管家已授权 自主与自动操作自主进行中◆ v1 自主启动 · 开始 2026-12-27 09:00自动操作记录 2 条（点击展开审计） 自动自动确认开工T-112-28 14:18 · ◆ v1 自主启动自动确认开工 T-1（自主里程碑） 自动自动放行重叠提示T-1PL-5012-28 14:04 · ◆ v1 自主启动自动放行重叠/可能重复提示（历史账本重叠）当前里程碑全面自主：系统会自动确认分工/开工/验收、自动回答并放行审批与重叠提示；在里程碑视图或工程设置 → 里程碑可停止自主或清除开始时间，回到人工确认。取消任务任务信息描述自主里程碑内自动开工验收标准可验证前置依赖（无）后继任务（无）截止 / 里程碑2026-12-31 ｜ ◆ v1 自主启动标签（无）来源需求手动创建分支 / worktree（尚未创建）PR（无）时间创建 12-25 18:37 ｜ 更新 12-27 18:37队列位置—打开协作框会话打开管家会话产物（0）暂无产物。协作框回报时可在 artifacts 中附上文件路径或链接。事件时间线（0）编辑任务删除任务关闭",
+      "autoSection": "自主与自动操作自主进行中◆ v1 自主启动 · 开始 2026-12-27 09:00自动操作记录 2 条（点击展开审计） 自动自动确认开工T-112-28 14:18 · ◆ v1 自主启动自动确认开工 T-1（自主里程碑） 自动自动放行重叠提示T-1PL-5012-28 14:04 · ◆ v1 自主启动自动放行重叠/可能重复提示（历史账本重叠）当前里程碑全面自主：系统会自动确认分工/开工/验收、自动回答并放行审批与重叠提示；在里程碑视图或工程设置 → 里程碑可停止自主或清除开始时间，回到人工确认。",
+      "detailsSummary": "自动操作记录 2 条（点击展开审计）",
+      "audit": [
+        {
+          "action": "autonomy_unresolved",
+          "text": "自动自主无法解决（保留人工处理）T-312-28 15:59 · ◆ v3 已停止自主自主自动裁决达到上限，保留给用户"
+        },
+        {
+          "action": "task_accept_failed",
+          "text": "自动自动验收失败（未伪造完成）T-612-28 15:45 · ◆ v1 自主启动自动验收校验失败，任务保持阻塞原因：verify_failed"
+        },
+        {
+          "action": "steward_question_auto_answered",
+          "text": "自动自动裁决管家提问PL-5012-28 15:30 · ◆ v1 自主启动自动裁决管家提问：由管家自行决定并继续"
+        },
+        {
+          "action": "box_question_auto_answered",
+          "text": "自动自动回复协作框 needs_inputT-312-28 15:16 · ◆ v3 已停止自主自动回复协作框 needs_input（第 1 次）"
+        },
+        {
+          "action": "approval_allowed",
+          "text": "自动自动放行命令/工具审批T-612-28 15:01 · ◆ v1 自主启动自动放行命令/工具审批：pwsh工具：pwsh · 运行单元测试"
+        },
+        {
+          "action": "task_accepted",
+          "text": "自动自动验收通过T-712-28 14:47 · ◆ v1 自主启动自动验收通过 T-7（校验/合并通过）"
+        },
+        {
+          "action": "task_dispatched",
+          "text": "自动自动派发任务T-612-28 14:33 · ◆ v1 自主启动自动派发 T-6 到 BX-2"
+        },
+        {
+          "action": "gate2_confirmed",
+          "text": "自动自动确认开工T-112-28 14:18 · ◆ v1 自主启动自动确认开工 T-1（自主里程碑）"
+        },
+        {
+          "action": "overlap_acknowledged",
+          "text": "自动自动放行重叠提示T-1PL-5012-28 14:04 · ◆ v1 自主启动自动放行重叠/可能重复提示（历史账本重叠）"
+        },
+        {
+          "action": "plan_confirmed",
+          "text": "自动自动确认分工方案PL-5012-28 13:49 · ◆ v1 自主启动自动确认 PL-50：全部工作包属于已开始的自主里程碑"
+        },
+        {
+          "action": "gate2_confirmed",
+          "text": "自动自动确认开工T-112-28 14:18 · ◆ v1 自主启动自动确认开工 T-1（自主里程碑）"
+        },
+        {
+          "action": "overlap_acknowledged",
+          "text": "自动自动放行重叠提示T-1PL-5012-28 14:04 · ◆ v1 自主启动自动放行重叠/可能重复提示（历史账本重叠）"
+        }
+      ],
+      "chip": "自主进行中"
+    },
+    "taskDetailAuditAfterExpand": [
+      {
+        "action": "autonomy_unresolved",
+        "text": "自动自主无法解决（保留人工处理）T-312-28 15:59 · ◆ v3 已停止自主自主自动裁决达到上限，保留给用户"
+      },
+      {
+        "action": "task_accept_failed",
+        "text": "自动自动验收失败（未伪造完成）T-612-28 15:45 · ◆ v1 自主启动自动验收校验失败，任务保持阻塞原因：verify_failed"
+      },
+      {
+        "action": "steward_question_auto_answered",
+        "text": "自动自动裁决管家提问PL-5012-28 15:30 · ◆ v1 自主启动自动裁决管家提问：由管家自行决定并继续"
+      },
+      {
+        "action": "box_question_auto_answered",
+        "text": "自动自动回复协作框 needs_inputT-312-28 15:16 · ◆ v3 已停止自主自动回复协作框 needs_input（第 1 次）"
+      },
+      {
+        "action": "approval_allowed",
+        "text": "自动自动放行命令/工具审批T-612-28 15:01 · ◆ v1 自主启动自动放行命令/工具审批：pwsh工具：pwsh · 运行单元测试"
+      },
+      {
+        "action": "task_accepted",
+        "text": "自动自动验收通过T-712-28 14:47 · ◆ v1 自主启动自动验收通过 T-7（校验/合并通过）"
+      },
+      {
+        "action": "task_dispatched",
+        "text": "自动自动派发任务T-612-28 14:33 · ◆ v1 自主启动自动派发 T-6 到 BX-2"
+      },
+      {
+        "action": "gate2_confirmed",
+        "text": "自动自动确认开工T-112-28 14:18 · ◆ v1 自主启动自动确认开工 T-1（自主里程碑）"
+      },
+      {
+        "action": "overlap_acknowledged",
+        "text": "自动自动放行重叠提示T-1PL-5012-28 14:04 · ◆ v1 自主启动自动放行重叠/可能重复提示（历史账本重叠）"
+      },
+      {
+        "action": "plan_confirmed",
+        "text": "自动自动确认分工方案PL-5012-28 13:49 · ◆ v1 自主启动自动确认 PL-50：全部工作包属于已开始的自主里程碑"
+      },
+      {
+        "action": "gate2_confirmed",
+        "text": "自动自动确认开工T-112-28 14:18 · ◆ v1 自主启动自动确认开工 T-1（自主里程碑）"
+      },
+      {
+        "action": "overlap_acknowledged",
+        "text": "自动自动放行重叠提示T-1PL-5012-28 14:04 · ◆ v1 自主启动自动放行重叠/可能重复提示（历史账本重叠）"
+      }
+    ]
+  },
+  "autonomy-task-detail-1440": {
+    "scenario": "detail",
+    "width": 1416,
+    "height": 861,
+    "calls": [],
+    "fixtures": {
+      "PAST_START": "2026-12-27T09:00",
+      "FUTURE_START": "2026-12-30T10:30",
+      "OLD_START": "2026-12-26T09:00",
+      "futureNew": "2026-12-30T09:30"
+    },
+    "taskDetail": {
+      "text": "T-1 · 自主范围内的待开工任务✕就绪P1 阿构系统工程师管家已授权 自主与自动操作自主进行中◆ v1 自主启动 · 开始 2026-12-27 09:00自动操作记录 2 条（点击展开审计） 自动自动确认开工T-112-28 14:18 · ◆ v1 自主启动自动确认开工 T-1（自主里程碑） 自动自动放行重叠提示T-1PL-5012-28 14:04 · ◆ v1 自主启动自动放行重叠/可能重复提示（历史账本重叠）当前里程碑全面自主：系统会自动确认分工/开工/验收、自动回答并放行审批与重叠提示；在里程碑视图或工程设置 → 里程碑可停止自主或清除开始时间，回到人工确认。取消任务任务信息描述自主里程碑内自动开工验收标准可验证前置依赖（无）后继任务（无）截止 / 里程碑2026-12-31 ｜ ◆ v1 自主启动标签（无）来源需求手动创建分支 / worktree（尚未创建）PR（无）时间创建 12-25 18:37 ｜ 更新 12-27 18:37队列位置—打开协作框会话打开管家会话产物（0）暂无产物。协作框回报时可在 artifacts 中附上文件路径或链接。事件时间线（0）编辑任务删除任务关闭",
+      "autoSection": "自主与自动操作自主进行中◆ v1 自主启动 · 开始 2026-12-27 09:00自动操作记录 2 条（点击展开审计） 自动自动确认开工T-112-28 14:18 · ◆ v1 自主启动自动确认开工 T-1（自主里程碑） 自动自动放行重叠提示T-1PL-5012-28 14:04 · ◆ v1 自主启动自动放行重叠/可能重复提示（历史账本重叠）当前里程碑全面自主：系统会自动确认分工/开工/验收、自动回答并放行审批与重叠提示；在里程碑视图或工程设置 → 里程碑可停止自主或清除开始时间，回到人工确认。",
+      "audit": [
+        {
+          "action": "gate2_confirmed",
+          "text": "自动自动确认开工T-112-28 14:18 · ◆ v1 自主启动自动确认开工 T-1（自主里程碑）"
+        },
+        {
+          "action": "overlap_acknowledged",
+          "text": "自动自动放行重叠提示T-1PL-5012-28 14:04 · ◆ v1 自主启动自动放行重叠/可能重复提示（历史账本重叠）"
+        }
+      ],
+      "chip": "自主进行中"
+    }
+  },
+  "autonomy-time-1440": {
+    "scenario": "time",
+    "width": 1416,
+    "height": 861,
+    "calls": [],
+    "fixtures": {
+      "PAST_START": "2026-12-27T09:00",
+      "FUTURE_START": "2026-12-30T10:30",
+      "OLD_START": "2026-12-26T09:00",
+      "futureNew": "2026-12-30T09:30"
+    },
+    "headers": [
+      {
+        "section": "M-1",
+        "status": "active",
+        "title": "◆ v1 自主启动",
+        "chip": "自主进行中",
+        "start": "开始 2026-12-27 09:00",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "清除开始"
+        ],
+        "hasPlaceholder": false,
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-2",
+        "status": "scheduled",
+        "title": "◆ v2 计划开始",
+        "chip": "计划开始",
+        "start": "开始 2026-12-30 10:30",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "清除开始"
+        ],
+        "hasPlaceholder": false,
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-3",
+        "status": "stopped",
+        "title": "◆ v3 已停止自主",
+        "chip": "自主已停止",
+        "start": "开始 2026-12-26 09:00",
+        "actions": [
+          "编辑开始",
+          "清除开始"
+        ],
+        "hasPlaceholder": false,
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-4",
+        "status": "disabled",
+        "title": "◆ v4 普通里程碑",
+        "chip": "",
+        "start": "",
+        "actions": [
+          "设置开始"
+        ],
+        "hasPlaceholder": true,
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "__unassigned__",
+        "status": "disabled",
+        "title": "未归属里程碑",
+        "chip": "",
+        "start": "",
+        "actions": [],
+        "hasPlaceholder": false,
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      }
+    ],
+    "overflow": {
+      "docScroll": 1416,
+      "docClient": 1416,
+      "viewOverflow": 0
+    },
+    "toolbar": "◆ 按里程碑分组 5每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。7 项任务近期待截止已逾期 07 天内到期 4全部展开全部折叠"
+  },
+  "autonomy-time-1024": {
+    "scenario": "time",
+    "width": 1000,
+    "height": 761,
+    "calls": [],
+    "fixtures": {
+      "PAST_START": "2026-12-27T09:00",
+      "FUTURE_START": "2026-12-30T10:30",
+      "OLD_START": "2026-12-26T09:00",
+      "futureNew": "2026-12-30T09:30"
+    },
+    "headers": [
+      {
+        "section": "M-1",
+        "status": "active",
+        "title": "◆ v1 自主启动",
+        "chip": "自主进行中",
+        "start": "开始 2026-12-27 09:00",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "清除开始"
+        ],
+        "hasPlaceholder": false,
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-2",
+        "status": "scheduled",
+        "title": "◆ v2 计划开始",
+        "chip": "计划开始",
+        "start": "开始 2026-12-30 10:30",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "清除开始"
+        ],
+        "hasPlaceholder": false,
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-3",
+        "status": "stopped",
+        "title": "◆ v3 已停止自主",
+        "chip": "自主已停止",
+        "start": "开始 2026-12-26 09:00",
+        "actions": [
+          "编辑开始",
+          "清除开始"
+        ],
+        "hasPlaceholder": false,
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-4",
+        "status": "disabled",
+        "title": "◆ v4 普通里程碑",
+        "chip": "",
+        "start": "",
+        "actions": [
+          "设置开始"
+        ],
+        "hasPlaceholder": true,
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "__unassigned__",
+        "status": "disabled",
+        "title": "未归属里程碑",
+        "chip": "",
+        "start": "",
+        "actions": [],
+        "hasPlaceholder": false,
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      }
+    ],
+    "overflow": {
+      "docScroll": 1000,
+      "docClient": 1000,
+      "viewOverflow": 0
+    },
+    "toolbar": "◆ 按里程碑分组 5每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。7 项任务近期待截止已逾期 07 天内到期 4全部展开全部折叠"
+  },
+  "autonomy-time-760": {
+    "scenario": "time",
+    "width": 736,
+    "height": 761,
+    "calls": [],
+    "fixtures": {
+      "PAST_START": "2026-12-27T09:00",
+      "FUTURE_START": "2026-12-30T10:30",
+      "OLD_START": "2026-12-26T09:00",
+      "futureNew": "2026-12-30T09:30"
+    },
+    "headers": [
+      {
+        "section": "M-1",
+        "status": "active",
+        "title": "◆ v1 自主启动",
+        "chip": "自主进行中",
+        "start": "开始 2026-12-27 09:00",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "清除开始"
+        ],
+        "hasPlaceholder": false,
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-2",
+        "status": "scheduled",
+        "title": "◆ v2 计划开始",
+        "chip": "计划开始",
+        "start": "开始 2026-12-30 10:30",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "清除开始"
+        ],
+        "hasPlaceholder": false,
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-3",
+        "status": "stopped",
+        "title": "◆ v3 已停止自主",
+        "chip": "自主已停止",
+        "start": "开始 2026-12-26 09:00",
+        "actions": [
+          "编辑开始",
+          "清除开始"
+        ],
+        "hasPlaceholder": false,
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-4",
+        "status": "disabled",
+        "title": "◆ v4 普通里程碑",
+        "chip": "",
+        "start": "",
+        "actions": [
+          "设置开始"
+        ],
+        "hasPlaceholder": true,
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "__unassigned__",
+        "status": "disabled",
+        "title": "未归属里程碑",
+        "chip": "",
+        "start": "",
+        "actions": [],
+        "hasPlaceholder": false,
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      }
+    ],
+    "overflow": {
+      "docScroll": 736,
+      "docClient": 736,
+      "viewOverflow": 0
+    },
+    "toolbar": "◆ 按里程碑分组 5每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。7 项任务近期待截止已逾期 07 天内到期 4全部展开全部折叠"
+  },
+  "autonomy-stop-clear-1440": {
+    "scenario": "stop-clear",
+    "width": 1416,
+    "height": 861,
+    "calls": [
+      {
+        "action": "stopMilestoneAutonomy",
+        "payload": {
+          "action": "stopMilestoneAutonomy",
+          "milestoneId": "M-1",
+          "projectId": "P-51"
+        }
+      },
+      {
+        "action": "saveMilestone",
+        "payload": {
+          "action": "saveMilestone",
+          "id": "M-1",
+          "name": "v1 自主启动",
+          "description": "已到开始时间的自主里程碑",
+          "dueDate": "2027-01-03",
+          "startAt": "",
+          "projectId": "P-51"
+        }
+      }
+    ],
+    "fixtures": {
+      "PAST_START": "2026-12-27T09:00",
+      "FUTURE_START": "2026-12-30T10:30",
+      "OLD_START": "2026-12-26T09:00",
+      "futureNew": "2026-12-30T09:30"
+    },
+    "afterStop": {
+      "headers": [
+        {
+          "section": "M-1",
+          "status": "stopped",
+          "title": "◆ v1 自主启动",
+          "chip": "自主已停止",
+          "start": "开始 2026-12-27 09:00",
+          "actions": [
+            "编辑开始",
+            "清除开始"
+          ],
+          "hasPlaceholder": false,
+          "rowOverflow": 0,
+          "sectionOverflow": false
+        },
+        {
+          "section": "M-2",
+          "status": "scheduled",
+          "title": "◆ v2 计划开始",
+          "chip": "计划开始",
+          "start": "开始 2026-12-30 10:30",
+          "actions": [
+            "编辑开始",
+            "停止自主",
+            "清除开始"
+          ],
+          "hasPlaceholder": false,
+          "rowOverflow": 0,
+          "sectionOverflow": false
+        },
+        {
+          "section": "M-3",
+          "status": "stopped",
+          "title": "◆ v3 已停止自主",
+          "chip": "自主已停止",
+          "start": "开始 2026-12-26 09:00",
+          "actions": [
+            "编辑开始",
+            "清除开始"
+          ],
+          "hasPlaceholder": false,
+          "rowOverflow": 0,
+          "sectionOverflow": false
+        },
+        {
+          "section": "M-4",
+          "status": "disabled",
+          "title": "◆ v4 普通里程碑",
+          "chip": "",
+          "start": "",
+          "actions": [
+            "设置开始"
+          ],
+          "hasPlaceholder": true,
+          "rowOverflow": 0,
+          "sectionOverflow": false
+        },
+        {
+          "section": "__unassigned__",
+          "status": "disabled",
+          "title": "未归属里程碑",
+          "chip": "",
+          "start": "",
+          "actions": [],
+          "hasPlaceholder": false,
+          "rowOverflow": 0,
+          "sectionOverflow": false
+        }
+      ],
+      "chips": [
+        "自主已停止",
+        "计划开始",
+        "自主已停止",
+        "自主已停止",
+        "计划开始",
+        "自主已停止"
+      ],
+      "auditTop": "自主里程碑1 个计划开始 · 尚未开启计划开始 1已停止 2到点且未停止时，系统自动确认分工/开工/验收、自动回答并放行审批与重叠提示。自动操作记录 10 展开自主已停止◆ v1 自主启动开始 2026-12-27 09:00已停止：保留开始时间，后续自动推进停止，回到人工确认编辑开始清除开始计划开始◆ v2 计划开始开始 2026-12-30 10:30未到开始时间：任务受时间门限制不派发，不自动推进编辑开始停止自主清除开始自主已停止◆ v3 已停止自主开始 2026-12-26 09:00已停止：保留开始时间，后续自动推进停止，回到人工确认编辑开始清除开始"
+    },
+    "afterClear": {
+      "headers": [
+        {
+          "section": "M-1",
+          "status": "disabled",
+          "title": "◆ v1 自主启动",
+          "chip": "",
+          "start": "",
+          "actions": [
+            "设置开始"
+          ],
+          "hasPlaceholder": true,
+          "rowOverflow": 0,
+          "sectionOverflow": false
+        },
+        {
+          "section": "M-2",
+          "status": "scheduled",
+          "title": "◆ v2 计划开始",
+          "chip": "计划开始",
+          "start": "开始 2026-12-30 10:30",
+          "actions": [
+            "编辑开始",
+            "停止自主",
+            "清除开始"
+          ],
+          "hasPlaceholder": false,
+          "rowOverflow": 0,
+          "sectionOverflow": false
+        },
+        {
+          "section": "M-3",
+          "status": "stopped",
+          "title": "◆ v3 已停止自主",
+          "chip": "自主已停止",
+          "start": "开始 2026-12-26 09:00",
+          "actions": [
+            "编辑开始",
+            "清除开始"
+          ],
+          "hasPlaceholder": false,
+          "rowOverflow": 0,
+          "sectionOverflow": false
+        },
+        {
+          "section": "M-4",
+          "status": "disabled",
+          "title": "◆ v4 普通里程碑",
+          "chip": "",
+          "start": "",
+          "actions": [
+            "设置开始"
+          ],
+          "hasPlaceholder": true,
+          "rowOverflow": 0,
+          "sectionOverflow": false
+        },
+        {
+          "section": "__unassigned__",
+          "status": "disabled",
+          "title": "未归属里程碑",
+          "chip": "",
+          "start": "",
+          "actions": [],
+          "hasPlaceholder": false,
+          "rowOverflow": 0,
+          "sectionOverflow": false
+        }
+      ],
+      "chips": [
+        "计划开始",
+        "自主已停止",
+        "计划开始",
+        "自主已停止"
+      ]
+    },
+    "afterClearBoard": {
+      "cards": {
+        "T-2": {
+          "text": "知微提示词调律师P0T-2计划开始后被时间门拦截截止 2027-01-02◆ v2 计划开始计划开始 12-30 10:30暂不可派发：等待里程碑「v2 计划开始」开始时间到达后再派发",
+          "autonomyTag": "计划开始 12-30 10:30",
+          "autoTags": [],
+          "autoChips": []
+        },
+        "T-1": {
+          "text": "阿构系统工程师P1T-1自主范围内的待开工任务截止 2026-12-31◆ v1 自主启动自动 2",
+          "autonomyTag": "",
+          "autoTags": [
+            "自动 2"
+          ],
+          "autoChips": [
+            "自动 2"
+          ]
+        },
+        "T-4": {
+          "text": "阿构系统工程师P2T-4无开始时间的普通任务截止 2026-12-29◆ v4 普通里程碑",
+          "autonomyTag": "",
+          "autoTags": [],
+          "autoChips": []
+        },
+        "T-6": {
+          "text": "知微提示词调律师P1T-6自主范围待验收任务截止 2026-12-30◆ v1 自主启动自动 3待验收：等待用户验收",
+          "autonomyTag": "",
+          "autoTags": [
+            "自动 3"
+          ],
+          "autoChips": [
+            "自动 3"
+          ]
+        },
+        "T-7": {
+          "text": "绘野界面设计师P1T-7已自动验收任务◆ v1 自主启动自动 1自动验收",
+          "autonomyTag": "",
+          "autoTags": [
+            "自动 1"
+          ],
+          "autoChips": [
+            "自动 1",
+            "自动验收"
+          ]
+        },
+        "T-5": {
+          "text": "绘野界面设计师P2T-5无里程碑的已完成任务自动验收",
+          "autonomyTag": "",
+          "autoTags": [],
+          "autoChips": [
+            "自动验收"
+          ]
+        },
+        "T-3": {
+          "text": "言溪对话设计师P1T-3已停止自主后的阻塞任务◆ v3 已停止自主自主已停自动 2",
+          "autonomyTag": "自主已停",
+          "autoTags": [
+            "自动 2"
+          ],
+          "autoChips": [
+            "自动 2"
+          ]
+        }
+      },
+      "auditToggle": "自动操作记录 10 展开",
+      "panelText": "自主里程碑1 个计划开始 · 尚未开启计划开始 1已停止 1到点且未停止时，系统自动确认分工/开工/验收、自动回答并放行审批与重叠提示。自动操作记录 10 展开计划开始◆ v2 计划开始开始 2026-12-30 10:30未到开始时间：任务受时间门限制不派发，不自动推进编辑开始停止自主清除开始自主已停止◆ v3 已停止自主开始 2026-12-26 09:00已停止：保留开始时间，后续自动推进停止，回到人工确认编辑开始清除开始"
+    }
+  },
+  "autonomy-modal-1440": {
+    "scenario": "modal",
+    "width": 1416,
+    "height": 861,
+    "calls": [
+      {
+        "action": "saveMilestone",
+        "payload": {
+          "action": "saveMilestone",
+          "projectId": "P-51",
+          "id": "M-4",
+          "name": "v4 普通里程碑",
+          "description": "没有开始时间",
+          "dueDate": "2027-01-17",
+          "startAt": "2026-12-30T09:30"
+        }
+      },
+      {
+        "action": "saveMilestone",
+        "payload": {
+          "action": "saveMilestone",
+          "projectId": "P-51",
+          "id": "M-4",
+          "name": "v4 普通里程碑",
+          "description": "没有开始时间",
+          "dueDate": "2027-01-17",
+          "startAt": null
+        }
+      }
+    ],
+    "fixtures": {
+      "PAST_START": "2026-12-27T09:00",
+      "FUTURE_START": "2026-12-30T10:30",
+      "OLD_START": "2026-12-26T09:00",
+      "futureNew": "2026-12-30T09:30"
+    },
+    "modalBefore": {
+      "title": "编辑里程碑✕",
+      "startValue": "",
+      "statusText": "编辑里程碑✕名称 *说明没有开始时间截止日期开始时间（可选 · 本地时区）本地墙上时间，分钟精度。未到开始时间不派发该里程碑任务；到点且未停止时进入全面自主：自动确认分工（重叠自动放行）、自动开工、自动验收、自动回答管家/协作框问题并自动放行命令/工具审批。清空开始时间 = 恢复无时间门/无自主的原规则；「停止自主」保留开始时间但停止后续自动推进，回到人工确认；已发生的自动操作与记录不撤销。取消保存",
+      "typeAccept": "datetime-local"
+    },
+    "rowAfterSave": "M-4v4 普通里程碑没有开始时间2027-01-17计划开始开始 2026-12-30 09:30编辑删除",
+    "reopened": {
+      "startValue": "2026-12-30T09:30",
+      "text": "编辑里程碑✕名称 *说明没有开始时间截止日期开始时间（可选 · 本地时区）清除开始时间计划开始开始 2026-12-30 09:30 · 改时间或清除后需保存生效停止自主本地墙上时间，分钟精度。未到开始时间不派发该里程碑任务；到点且未停止时进入全面自主：自动确认分工（重叠自动放行）、自动开工、自动验收、自动回答管家/协作框问题并自动放行命令/工具审批。清空开始时间 = 恢复无时间门/无自主的原规则；「停止自主」保留开始时间但停止后续自动推进，回到人工确认；已发生的自动操作与记录不撤销。取消保存"
+    },
+    "afterClearClick": {
+      "startValue": ""
+    },
+    "m1Modal": {
+      "text": "编辑里程碑✕名称 *说明已到开始时间的自主里程碑截止日期开始时间（可选 · 本地时区）清除开始时间自主进行中开始 2026-12-27 09:00 · 改时间或清除后需保存生效停止自主本地墙上时间，分钟精度。未到开始时间不派发该里程碑任务；到点且未停止时进入全面自主：自动确认分工（重叠自动放行）、自动开工、自动验收、自动回答管家/协作框问题并自动放行命令/工具审批。清空开始时间 = 恢复无时间门/无自主的原规则；「停止自主」保留开始时间但停止后续自动推进，回到人工确认；已发生的自动操作与记录不撤销。取消保存",
+      "chip": "自主进行中",
+      "stopButton": true,
+      "startValue": "2026-12-27T09:00",
+      "clearButton": true
+    }
+  }
+}

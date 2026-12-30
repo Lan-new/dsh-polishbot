@@ -1,0 +1,31 @@
+{
+  "capturedAt": "2026-12-30T05:23:37.509Z",
+  "servedClient": {
+    "status": 200,
+    "combinedBundleBytes": 11380432,
+    "rev": "e3fd0080c0fd",
+    "markers": {
+      "data-overlap-fullscreen": true,
+      "data-overlap-reader": true,
+      "data-overlap-reader-item": true,
+      "data-overlap-reader-all": true,
+      "data-overlap-bottom-bar": true,
+      "data-overlap-reader-close": true,
+      "data-overlap-reader-input": true,
+      "overlapItemDetail": true,
+      "chat-markdown": true,
+      "createPortal": true,
+      "react-dom": true,
+      "githubConnection": true,
+      "offPeakWindowDisplay": true,
+      "rememberChatScroll": true,
+      "compactTaskAutoLabel": true
+    },
+    "hasReactDomRequire": true
+  },
+  "runningHost": {
+    "note": "DSH Web process 22832/29876 started 2026-12-30 08:26, before T-15/T-16/T-17/T-24/T-25 integration into main (main advanced 4b2ec03 -> 7fc3f9d -> c07a757 -> 2d9bf22). R-22 (T-23+T-24) is frontend-only, so a browser hard refresh loads the new UI from the served client bundle. The in-memory host is still old; GitHub host RPCs (from T-15/T-17) remain unavailable until DSH is restarted (T-17 restart note).",
+    "stateOk": true,
+    "projectConfigGithub": null
+  }
+}

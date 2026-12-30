@@ -1,0 +1,91 @@
+{
+  "generatedAt": "2026-12-26T07:06:39.439Z",
+  "task": "T-32",
+  "baselineCommit": "c87bb0313b313c2bfebb00da73a3bbfa9d5f4b20",
+  "headAtRun": "3ea4190d43c39a2e6d66e5ae05c0ac8ba3a328b5",
+  "baselineIsAncestorOfHead": true,
+  "isolated": {
+    "tempRootPrefix": "C:\\Users\\ADMIN~1\\AppData\\Local\\Temp",
+    "tempRootInOsTmp": true,
+    "stateFile": "C:\\Users\\ADMIN~1\\AppData\\Local\\Temp\\cw-test-7h1AiW\\state.json",
+    "vcsEnabled": false,
+    "writeRootOnly": true
+  },
+  "checks": [
+    {
+      "name": "基线 commit 已记录且为当前 HEAD 祖先；数据隔离在系统临时目录",
+      "ok": true,
+      "detail": "baseline=c87bb0313b313c2bfebb00da73a3bbfa9d5f4b20 head=3ea4190d43c39a2e6d66e5ae05c0ac8ba3a328b5"
+    },
+    {
+      "name": "账本初始化：3 个协作框各自独立账本，.collab/context/BX-n.md 与状态逐字符一致",
+      "ok": true,
+      "detail": ".collab/context/BX-1..3.md"
+    },
+    {
+      "name": "账本更新走会话工具（source=tool:box:BX-3）并同步 Markdown；本框账本归属写入",
+      "ok": true,
+      "detail": "BX-3 fileOwnership/decision, BX-1 ownership"
+    },
+    {
+      "name": "toolBoardOverview 返回完整回报 lastReport（summary/changedFiles/artifacts/decisions）与 touches",
+      "ok": true,
+      "detail": "task=T-1"
+    },
+    {
+      "name": "验收后账本自动写回（source=accept:<taskId>、顶层关键决策追加）与 Markdown 同步",
+      "ok": true,
+      "detail": "task=T-1"
+    },
+    {
+      "name": "待确认方案 alignment 来自真实历史/账本匹配：已有工作/文件归属/去重说明/重叠引用与看板一致",
+      "ok": true,
+      "detail": "plan=PL-1 matches=1/2/4 overlaps=5"
+    },
+    {
+      "name": "管家固定规则（人设 + 新需求提示）含任务板/账本先查、引用与重叠提示先看账本约束",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "确认前重叠校验：内部重叠阻止直接确认（allowDuplicate 不放行）；允许重叠后确认并留痕任务/方案与 overlap_acknowledged 事件",
+      "ok": true,
+      "detail": "internal=2 external=3 tasks=T-2/T-3/T-4"
+    },
+    {
+      "name": "派发提示包含同需求其他任务/相关账本摘要/重复冲突回报指引",
+      "ok": true,
+      "detail": "dispatch=T-2"
+    },
+    {
+      "name": "验收写回账本（accept 来源 + 顶层决策 + Markdown）；接续任务 T-3 自动派发提示含前置回报、同需求任务、touches 账本摘要与重复/冲突指引",
+      "ok": true,
+      "detail": "follow=T-3 prompt=1234 chars"
+    },
+    {
+      "name": "管家读取账本（全部/指定，含结构/更新时间/来源），.collab/context Markdown 与看板/账本一致",
+      "ok": true,
+      "detail": "ledgers=3"
+    },
+    {
+      "name": "端到端闭环各环节通过；数据完全隔离于临时目录，未触碰 P-3 正式状态",
+      "ok": true,
+      "detail": "tempRoot=C:\\Users\\ADMIN~1\\AppData\\Local\\Temp\\cw-test-7h1AiW"
+    }
+  ],
+  "artifacts": [
+    {
+      "title": "R-10 E2E report JSON",
+      "path": "docs/evidence/t32/r10-e2e-report.json"
+    },
+    {
+      "title": "R-10 E2E console output",
+      "path": "docs/evidence/t32/r10-e2e-output.txt"
+    }
+  ],
+  "cleanup": {
+    "removed": true,
+    "tempRoot": "C:\\Users\\ADMIN~1\\AppData\\Local\\Temp\\cw-test-7h1AiW"
+  },
+  "ok": true
+}

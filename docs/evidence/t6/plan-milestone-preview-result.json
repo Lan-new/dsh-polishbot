@@ -1,0 +1,3982 @@
+{
+  "plan-milestone-edit-1440": {
+    "scenario": "edit",
+    "width": 1416,
+    "height": 861,
+    "milestones": [
+      {
+        "id": "M-1",
+        "name": "v1 闲时纯勾选"
+      },
+      {
+        "id": "M-2",
+        "name": "v2 闲时+开始时间双门"
+      },
+      {
+        "id": "M-3",
+        "name": "v4 手动里程碑"
+      },
+      {
+        "id": "M-4",
+        "name": "同名里程碑"
+      },
+      {
+        "id": "M-5",
+        "name": "同名里程碑"
+      }
+    ],
+    "state": {
+      "editing": true,
+      "buttons": [
+        "＋ 添加工作包",
+        "保存修改",
+        "取消编辑",
+        "完成编辑",
+        "确认并开始",
+        "放弃"
+      ],
+      "emptyNote": "",
+      "err": "",
+      "overflow": {
+        "docScroll": 1416,
+        "docClient": 1416,
+        "planOverflow": 0
+      },
+      "tasks": [
+        {
+          "key": "pt-1",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-1 里程碑",
+          "value": "M-1",
+          "selectedText": "v1 闲时纯勾选",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-2",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-2 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-3",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-3 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [
+            "原值「v1 闲时旧名」不是当前工程的里程碑，已失效，不会提交；保存/确认后将清除。可改选现有里程碑或保持「不设置里程碑」。"
+          ],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-4",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-4 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [
+            "原值「同名里程碑」对应多个同名里程碑（M-4、M-5），后端按名称匹配无法确定归属；保存/确认前请改选唯一名称的里程碑或保持「不设置里程碑」（将清除该值）。"
+          ],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-5",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-5 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        }
+      ]
+    },
+    "callsAll": []
+  },
+  "plan-milestone-save-1440": {
+    "scenario": "save",
+    "width": 1416,
+    "height": 861,
+    "milestones": [
+      {
+        "id": "M-1",
+        "name": "v1 闲时纯勾选"
+      },
+      {
+        "id": "M-2",
+        "name": "v2 闲时+开始时间双门"
+      },
+      {
+        "id": "M-3",
+        "name": "v4 手动里程碑"
+      },
+      {
+        "id": "M-4",
+        "name": "同名里程碑"
+      },
+      {
+        "id": "M-5",
+        "name": "同名里程碑"
+      }
+    ],
+    "initial": {
+      "editing": true,
+      "buttons": [
+        "＋ 添加工作包",
+        "保存修改",
+        "取消编辑",
+        "完成编辑",
+        "确认并开始",
+        "放弃"
+      ],
+      "emptyNote": "",
+      "err": "",
+      "overflow": {
+        "docScroll": 1416,
+        "docClient": 1416,
+        "planOverflow": 0
+      },
+      "tasks": [
+        {
+          "key": "pt-1",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-1 里程碑",
+          "value": "M-1",
+          "selectedText": "v1 闲时纯勾选",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-2",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-2 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-3",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-3 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [
+            "原值「v1 闲时旧名」不是当前工程的里程碑，已失效，不会提交；保存/确认后将清除。可改选现有里程碑或保持「不设置里程碑」。"
+          ],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-4",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-4 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [
+            "原值「同名里程碑」对应多个同名里程碑（M-4、M-5），后端按名称匹配无法确定归属；保存/确认前请改选唯一名称的里程碑或保持「不设置里程碑」（将清除该值）。"
+          ],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-5",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-5 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        }
+      ]
+    },
+    "beforeBlock": {
+      "editing": true,
+      "buttons": [
+        "＋ 添加工作包",
+        "保存修改",
+        "取消编辑",
+        "完成编辑",
+        "确认并开始",
+        "放弃"
+      ],
+      "emptyNote": "",
+      "err": "",
+      "overflow": {
+        "docScroll": 1416,
+        "docClient": 1416,
+        "planOverflow": 0
+      },
+      "tasks": [
+        {
+          "key": "pt-1",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-1 里程碑",
+          "value": "M-2",
+          "selectedText": "v2 闲时+开始时间双门",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-2",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-2 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-3",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-3 里程碑",
+          "value": "M-3",
+          "selectedText": "v4 手动里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-4",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-4 里程碑",
+          "value": "M-4",
+          "selectedText": "同名里程碑（M-4）",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [
+            "所选里程碑「同名里程碑」与 M-5 同名：后端按名称匹配无法区分，保存/确认前请先在「工程设置 → 里程碑」改名，或改选/清除。"
+          ],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-5",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-5 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        }
+      ]
+    },
+    "blocked": {
+      "state": {
+        "editing": true,
+        "buttons": [
+          "＋ 添加工作包",
+          "保存修改",
+          "取消编辑",
+          "完成编辑",
+          "确认并开始",
+          "放弃"
+        ],
+        "emptyNote": "",
+        "err": "里程碑无法唯一归属：工作包 #pt-4 所选里程碑「同名里程碑」与 M-5 同名，后端按名称匹配无法唯一确定归属。请先在「工程设置 → 里程碑」为同名里程碑改名，或改选/清除后再保存/确认。",
+        "overflow": {
+          "docScroll": 1416,
+          "docClient": 1416,
+          "planOverflow": 0
+        },
+        "tasks": [
+          {
+            "key": "pt-1",
+            "hasSelect": true,
+            "selectLabel": "工作包 #pt-1 里程碑",
+            "value": "M-2",
+            "selectedText": "v2 闲时+开始时间双门",
+            "options": [
+              {
+                "value": "",
+                "text": "不设置里程碑"
+              },
+              {
+                "value": "M-1",
+                "text": "v1 闲时纯勾选"
+              },
+              {
+                "value": "M-2",
+                "text": "v2 闲时+开始时间双门"
+              },
+              {
+                "value": "M-3",
+                "text": "v4 手动里程碑"
+              },
+              {
+                "value": "M-4",
+                "text": "同名里程碑（M-4）"
+              },
+              {
+                "value": "M-5",
+                "text": "同名里程碑（M-5）"
+              }
+            ],
+            "notes": [],
+            "freeText": false,
+            "overviewMilestoneTags": [],
+            "freeInputs": [
+              "工作包标题 *",
+              "date",
+              "标签（逗号分隔）"
+            ]
+          },
+          {
+            "key": "pt-2",
+            "hasSelect": true,
+            "selectLabel": "工作包 #pt-2 里程碑",
+            "value": "",
+            "selectedText": "不设置里程碑",
+            "options": [
+              {
+                "value": "",
+                "text": "不设置里程碑"
+              },
+              {
+                "value": "M-1",
+                "text": "v1 闲时纯勾选"
+              },
+              {
+                "value": "M-2",
+                "text": "v2 闲时+开始时间双门"
+              },
+              {
+                "value": "M-3",
+                "text": "v4 手动里程碑"
+              },
+              {
+                "value": "M-4",
+                "text": "同名里程碑（M-4）"
+              },
+              {
+                "value": "M-5",
+                "text": "同名里程碑（M-5）"
+              }
+            ],
+            "notes": [],
+            "freeText": false,
+            "overviewMilestoneTags": [],
+            "freeInputs": [
+              "工作包标题 *",
+              "date",
+              "标签（逗号分隔）"
+            ]
+          },
+          {
+            "key": "pt-3",
+            "hasSelect": true,
+            "selectLabel": "工作包 #pt-3 里程碑",
+            "value": "M-3",
+            "selectedText": "v4 手动里程碑",
+            "options": [
+              {
+                "value": "",
+                "text": "不设置里程碑"
+              },
+              {
+                "value": "M-1",
+                "text": "v1 闲时纯勾选"
+              },
+              {
+                "value": "M-2",
+                "text": "v2 闲时+开始时间双门"
+              },
+              {
+                "value": "M-3",
+                "text": "v4 手动里程碑"
+              },
+              {
+                "value": "M-4",
+                "text": "同名里程碑（M-4）"
+              },
+              {
+                "value": "M-5",
+                "text": "同名里程碑（M-5）"
+              }
+            ],
+            "notes": [],
+            "freeText": false,
+            "overviewMilestoneTags": [],
+            "freeInputs": [
+              "工作包标题 *",
+              "date",
+              "标签（逗号分隔）"
+            ]
+          },
+          {
+            "key": "pt-4",
+            "hasSelect": true,
+            "selectLabel": "工作包 #pt-4 里程碑",
+            "value": "M-4",
+            "selectedText": "同名里程碑（M-4）",
+            "options": [
+              {
+                "value": "",
+                "text": "不设置里程碑"
+              },
+              {
+                "value": "M-1",
+                "text": "v1 闲时纯勾选"
+              },
+              {
+                "value": "M-2",
+                "text": "v2 闲时+开始时间双门"
+              },
+              {
+                "value": "M-3",
+                "text": "v4 手动里程碑"
+              },
+              {
+                "value": "M-4",
+                "text": "同名里程碑（M-4）"
+              },
+              {
+                "value": "M-5",
+                "text": "同名里程碑（M-5）"
+              }
+            ],
+            "notes": [
+              "所选里程碑「同名里程碑」与 M-5 同名：后端按名称匹配无法区分，保存/确认前请先在「工程设置 → 里程碑」改名，或改选/清除。"
+            ],
+            "freeText": false,
+            "overviewMilestoneTags": [],
+            "freeInputs": [
+              "工作包标题 *",
+              "date",
+              "标签（逗号分隔）"
+            ]
+          },
+          {
+            "key": "pt-5",
+            "hasSelect": true,
+            "selectLabel": "工作包 #pt-5 里程碑",
+            "value": "",
+            "selectedText": "不设置里程碑",
+            "options": [
+              {
+                "value": "",
+                "text": "不设置里程碑"
+              },
+              {
+                "value": "M-1",
+                "text": "v1 闲时纯勾选"
+              },
+              {
+                "value": "M-2",
+                "text": "v2 闲时+开始时间双门"
+              },
+              {
+                "value": "M-3",
+                "text": "v4 手动里程碑"
+              },
+              {
+                "value": "M-4",
+                "text": "同名里程碑（M-4）"
+              },
+              {
+                "value": "M-5",
+                "text": "同名里程碑（M-5）"
+              }
+            ],
+            "notes": [],
+            "freeText": false,
+            "overviewMilestoneTags": [],
+            "freeInputs": [
+              "工作包标题 *",
+              "date",
+              "标签（逗号分隔）"
+            ]
+          }
+        ]
+      },
+      "updatePlanCalls": 0
+    },
+    "saved": {
+      "editing": false,
+      "buttons": [
+        "编辑方案",
+        "确认并开始",
+        "放弃"
+      ],
+      "emptyNote": "",
+      "err": "",
+      "overflow": {
+        "docScroll": 1416,
+        "docClient": 1416,
+        "planOverflow": 0
+      },
+      "tasks": [
+        {
+          "key": "pt-1",
+          "hasSelect": false,
+          "selectLabel": "",
+          "value": "",
+          "selectedText": "",
+          "options": [],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [
+            "◆ v2 闲时+开始时间双门"
+          ],
+          "freeInputs": []
+        },
+        {
+          "key": "pt-2",
+          "hasSelect": false,
+          "selectLabel": "",
+          "value": "",
+          "selectedText": "",
+          "options": [],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": []
+        },
+        {
+          "key": "pt-3",
+          "hasSelect": false,
+          "selectLabel": "",
+          "value": "",
+          "selectedText": "",
+          "options": [],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [
+            "◆ v4 手动里程碑"
+          ],
+          "freeInputs": []
+        },
+        {
+          "key": "pt-4",
+          "hasSelect": false,
+          "selectLabel": "",
+          "value": "",
+          "selectedText": "",
+          "options": [],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": []
+        },
+        {
+          "key": "pt-5",
+          "hasSelect": false,
+          "selectLabel": "",
+          "value": "",
+          "selectedText": "",
+          "options": [],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": []
+        }
+      ]
+    },
+    "savedCalls": [
+      {
+        "action": "updatePlan",
+        "payload": {
+          "action": "updatePlan",
+          "planId": "PL-6",
+          "summary": "待确认方案：验证里程碑下拉选择（T-6）。",
+          "tasks": [
+            {
+              "key": "pt-1",
+              "title": "归属 M-1 的工作包（原名唯一匹配）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P1",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v2 闲时+开始时间双门",
+              "milestoneId": "M-2"
+            },
+            {
+              "key": "pt-2",
+              "title": "未设置里程碑的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-3",
+              "title": "原值失效的工作包（旧名不在里程碑中）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-3",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v4 手动里程碑",
+              "milestoneId": "M-3"
+            },
+            {
+              "key": "pt-4",
+              "title": "原值同名歧义的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-5",
+              "title": "改选目标的工作包（默认无里程碑）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            }
+          ],
+          "projectId": "P-16"
+        }
+      }
+    ],
+    "reopened": {
+      "editing": true,
+      "buttons": [
+        "＋ 添加工作包",
+        "保存修改",
+        "取消编辑",
+        "完成编辑",
+        "确认并开始",
+        "放弃"
+      ],
+      "emptyNote": "",
+      "err": "",
+      "overflow": {
+        "docScroll": 1416,
+        "docClient": 1416,
+        "planOverflow": 0
+      },
+      "tasks": [
+        {
+          "key": "pt-1",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-1 里程碑",
+          "value": "M-2",
+          "selectedText": "v2 闲时+开始时间双门",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-2",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-2 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-3",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-3 里程碑",
+          "value": "M-3",
+          "selectedText": "v4 手动里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-4",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-4 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-5",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-5 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        }
+      ]
+    },
+    "beforeCancel": {
+      "editing": true,
+      "buttons": [
+        "＋ 添加工作包",
+        "保存修改",
+        "取消编辑",
+        "完成编辑",
+        "确认并开始",
+        "放弃"
+      ],
+      "emptyNote": "",
+      "err": "",
+      "overflow": {
+        "docScroll": 1416,
+        "docClient": 1416,
+        "planOverflow": 0
+      },
+      "tasks": [
+        {
+          "key": "pt-1",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-1 里程碑",
+          "value": "M-2",
+          "selectedText": "v2 闲时+开始时间双门",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-2",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-2 里程碑",
+          "value": "M-1",
+          "selectedText": "v1 闲时纯勾选",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-3",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-3 里程碑",
+          "value": "M-3",
+          "selectedText": "v4 手动里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-4",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-4 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-5",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-5 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        }
+      ]
+    },
+    "cancelled": {
+      "editing": false,
+      "buttons": [
+        "编辑方案",
+        "确认并开始",
+        "放弃"
+      ],
+      "emptyNote": "",
+      "err": "",
+      "overflow": {
+        "docScroll": 1416,
+        "docClient": 1416,
+        "planOverflow": 0
+      },
+      "tasks": [
+        {
+          "key": "pt-1",
+          "hasSelect": false,
+          "selectLabel": "",
+          "value": "",
+          "selectedText": "",
+          "options": [],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [
+            "◆ v2 闲时+开始时间双门"
+          ],
+          "freeInputs": []
+        },
+        {
+          "key": "pt-2",
+          "hasSelect": false,
+          "selectLabel": "",
+          "value": "",
+          "selectedText": "",
+          "options": [],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": []
+        },
+        {
+          "key": "pt-3",
+          "hasSelect": false,
+          "selectLabel": "",
+          "value": "",
+          "selectedText": "",
+          "options": [],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [
+            "◆ v4 手动里程碑"
+          ],
+          "freeInputs": []
+        },
+        {
+          "key": "pt-4",
+          "hasSelect": false,
+          "selectLabel": "",
+          "value": "",
+          "selectedText": "",
+          "options": [],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": []
+        },
+        {
+          "key": "pt-5",
+          "hasSelect": false,
+          "selectLabel": "",
+          "value": "",
+          "selectedText": "",
+          "options": [],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": []
+        }
+      ]
+    },
+    "cancelCallDelta": 0,
+    "afterCancelReopen": {
+      "editing": true,
+      "buttons": [
+        "＋ 添加工作包",
+        "保存修改",
+        "取消编辑",
+        "完成编辑",
+        "确认并开始",
+        "放弃"
+      ],
+      "emptyNote": "",
+      "err": "",
+      "overflow": {
+        "docScroll": 1416,
+        "docClient": 1416,
+        "planOverflow": 0
+      },
+      "tasks": [
+        {
+          "key": "pt-1",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-1 里程碑",
+          "value": "M-2",
+          "selectedText": "v2 闲时+开始时间双门",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-2",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-2 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-3",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-3 里程碑",
+          "value": "M-3",
+          "selectedText": "v4 手动里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-4",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-4 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-5",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-5 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        }
+      ]
+    },
+    "callsAll": [
+      {
+        "action": "updatePlan",
+        "payload": {
+          "action": "updatePlan",
+          "planId": "PL-6",
+          "summary": "待确认方案：验证里程碑下拉选择（T-6）。",
+          "tasks": [
+            {
+              "key": "pt-1",
+              "title": "归属 M-1 的工作包（原名唯一匹配）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P1",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v2 闲时+开始时间双门",
+              "milestoneId": "M-2"
+            },
+            {
+              "key": "pt-2",
+              "title": "未设置里程碑的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-3",
+              "title": "原值失效的工作包（旧名不在里程碑中）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-3",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v4 手动里程碑",
+              "milestoneId": "M-3"
+            },
+            {
+              "key": "pt-4",
+              "title": "原值同名歧义的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-5",
+              "title": "改选目标的工作包（默认无里程碑）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            }
+          ],
+          "projectId": "P-16"
+        }
+      }
+    ]
+  },
+  "plan-milestone-confirm-1440": {
+    "scenario": "confirm",
+    "width": 1416,
+    "height": 861,
+    "milestones": [
+      {
+        "id": "M-1",
+        "name": "v1 闲时纯勾选"
+      },
+      {
+        "id": "M-2",
+        "name": "v2 闲时+开始时间双门"
+      },
+      {
+        "id": "M-3",
+        "name": "v4 手动里程碑"
+      },
+      {
+        "id": "M-4",
+        "name": "同名里程碑"
+      },
+      {
+        "id": "M-5",
+        "name": "同名里程碑"
+      }
+    ],
+    "blocked": {
+      "state": {
+        "editing": true,
+        "buttons": [
+          "＋ 添加工作包",
+          "保存修改",
+          "取消编辑",
+          "完成编辑",
+          "确认并开始",
+          "放弃"
+        ],
+        "emptyNote": "",
+        "err": "里程碑无法唯一归属：工作包 #pt-4 所选里程碑「同名里程碑」与 M-4 同名，后端按名称匹配无法唯一确定归属。请先在「工程设置 → 里程碑」为同名里程碑改名，或改选/清除后再保存/确认。",
+        "overflow": {
+          "docScroll": 1416,
+          "docClient": 1416,
+          "planOverflow": 0
+        },
+        "tasks": [
+          {
+            "key": "pt-1",
+            "hasSelect": true,
+            "selectLabel": "工作包 #pt-1 里程碑",
+            "value": "M-1",
+            "selectedText": "v1 闲时纯勾选",
+            "options": [
+              {
+                "value": "",
+                "text": "不设置里程碑"
+              },
+              {
+                "value": "M-1",
+                "text": "v1 闲时纯勾选"
+              },
+              {
+                "value": "M-2",
+                "text": "v2 闲时+开始时间双门"
+              },
+              {
+                "value": "M-3",
+                "text": "v4 手动里程碑"
+              },
+              {
+                "value": "M-4",
+                "text": "同名里程碑（M-4）"
+              },
+              {
+                "value": "M-5",
+                "text": "同名里程碑（M-5）"
+              }
+            ],
+            "notes": [],
+            "freeText": false,
+            "overviewMilestoneTags": [],
+            "freeInputs": [
+              "工作包标题 *",
+              "date",
+              "标签（逗号分隔）"
+            ]
+          },
+          {
+            "key": "pt-2",
+            "hasSelect": true,
+            "selectLabel": "工作包 #pt-2 里程碑",
+            "value": "M-3",
+            "selectedText": "v4 手动里程碑",
+            "options": [
+              {
+                "value": "",
+                "text": "不设置里程碑"
+              },
+              {
+                "value": "M-1",
+                "text": "v1 闲时纯勾选"
+              },
+              {
+                "value": "M-2",
+                "text": "v2 闲时+开始时间双门"
+              },
+              {
+                "value": "M-3",
+                "text": "v4 手动里程碑"
+              },
+              {
+                "value": "M-4",
+                "text": "同名里程碑（M-4）"
+              },
+              {
+                "value": "M-5",
+                "text": "同名里程碑（M-5）"
+              }
+            ],
+            "notes": [],
+            "freeText": false,
+            "overviewMilestoneTags": [],
+            "freeInputs": [
+              "工作包标题 *",
+              "date",
+              "标签（逗号分隔）"
+            ]
+          },
+          {
+            "key": "pt-3",
+            "hasSelect": true,
+            "selectLabel": "工作包 #pt-3 里程碑",
+            "value": "",
+            "selectedText": "不设置里程碑",
+            "options": [
+              {
+                "value": "",
+                "text": "不设置里程碑"
+              },
+              {
+                "value": "M-1",
+                "text": "v1 闲时纯勾选"
+              },
+              {
+                "value": "M-2",
+                "text": "v2 闲时+开始时间双门"
+              },
+              {
+                "value": "M-3",
+                "text": "v4 手动里程碑"
+              },
+              {
+                "value": "M-4",
+                "text": "同名里程碑（M-4）"
+              },
+              {
+                "value": "M-5",
+                "text": "同名里程碑（M-5）"
+              }
+            ],
+            "notes": [
+              "原值「v1 闲时旧名」不是当前工程的里程碑，已失效，不会提交；保存/确认后将清除。可改选现有里程碑或保持「不设置里程碑」。"
+            ],
+            "freeText": false,
+            "overviewMilestoneTags": [],
+            "freeInputs": [
+              "工作包标题 *",
+              "date",
+              "标签（逗号分隔）"
+            ]
+          },
+          {
+            "key": "pt-4",
+            "hasSelect": true,
+            "selectLabel": "工作包 #pt-4 里程碑",
+            "value": "M-5",
+            "selectedText": "同名里程碑（M-5）",
+            "options": [
+              {
+                "value": "",
+                "text": "不设置里程碑"
+              },
+              {
+                "value": "M-1",
+                "text": "v1 闲时纯勾选"
+              },
+              {
+                "value": "M-2",
+                "text": "v2 闲时+开始时间双门"
+              },
+              {
+                "value": "M-3",
+                "text": "v4 手动里程碑"
+              },
+              {
+                "value": "M-4",
+                "text": "同名里程碑（M-4）"
+              },
+              {
+                "value": "M-5",
+                "text": "同名里程碑（M-5）"
+              }
+            ],
+            "notes": [
+              "所选里程碑「同名里程碑」与 M-4 同名：后端按名称匹配无法区分，保存/确认前请先在「工程设置 → 里程碑」改名，或改选/清除。"
+            ],
+            "freeText": false,
+            "overviewMilestoneTags": [],
+            "freeInputs": [
+              "工作包标题 *",
+              "date",
+              "标签（逗号分隔）"
+            ]
+          },
+          {
+            "key": "pt-5",
+            "hasSelect": true,
+            "selectLabel": "工作包 #pt-5 里程碑",
+            "value": "M-2",
+            "selectedText": "v2 闲时+开始时间双门",
+            "options": [
+              {
+                "value": "",
+                "text": "不设置里程碑"
+              },
+              {
+                "value": "M-1",
+                "text": "v1 闲时纯勾选"
+              },
+              {
+                "value": "M-2",
+                "text": "v2 闲时+开始时间双门"
+              },
+              {
+                "value": "M-3",
+                "text": "v4 手动里程碑"
+              },
+              {
+                "value": "M-4",
+                "text": "同名里程碑（M-4）"
+              },
+              {
+                "value": "M-5",
+                "text": "同名里程碑（M-5）"
+              }
+            ],
+            "notes": [],
+            "freeText": false,
+            "overviewMilestoneTags": [],
+            "freeInputs": [
+              "工作包标题 *",
+              "date",
+              "标签（逗号分隔）"
+            ]
+          }
+        ]
+      },
+      "confirmPlanCalls": 0
+    },
+    "calls": [
+      {
+        "action": "checkPlanOverlap",
+        "payload": {
+          "action": "checkPlanOverlap",
+          "planId": "PL-6",
+          "tasks": [
+            {
+              "key": "pt-1",
+              "title": "归属 M-1 的工作包（原名唯一匹配）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P1",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v1 闲时纯勾选",
+              "milestoneId": "M-1"
+            },
+            {
+              "key": "pt-2",
+              "title": "未设置里程碑的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v4 手动里程碑",
+              "milestoneId": "M-3"
+            },
+            {
+              "key": "pt-3",
+              "title": "原值失效的工作包（旧名不在里程碑中）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-3",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-4",
+              "title": "原值同名歧义的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-5",
+              "title": "改选目标的工作包（默认无里程碑）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v2 闲时+开始时间双门",
+              "milestoneId": "M-2"
+            }
+          ],
+          "projectId": "P-16"
+        }
+      },
+      {
+        "action": "confirmPlan",
+        "payload": {
+          "action": "confirmPlan",
+          "planId": "PL-6",
+          "tasks": [
+            {
+              "key": "pt-1",
+              "title": "归属 M-1 的工作包（原名唯一匹配）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P1",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v1 闲时纯勾选",
+              "milestoneId": "M-1"
+            },
+            {
+              "key": "pt-2",
+              "title": "未设置里程碑的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v4 手动里程碑",
+              "milestoneId": "M-3"
+            },
+            {
+              "key": "pt-3",
+              "title": "原值失效的工作包（旧名不在里程碑中）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-3",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-4",
+              "title": "原值同名歧义的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-5",
+              "title": "改选目标的工作包（默认无里程碑）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v2 闲时+开始时间双门",
+              "milestoneId": "M-2"
+            }
+          ],
+          "allowOverlap": false,
+          "allowDuplicate": false,
+          "projectId": "P-16"
+        }
+      }
+    ],
+    "created": [
+      {
+        "key": "pt-1",
+        "title": "归属 M-1 的工作包（原名唯一匹配）",
+        "milestoneName": "v1 闲时纯勾选",
+        "milestoneId": "M-1"
+      },
+      {
+        "key": "pt-2",
+        "title": "未设置里程碑的工作包",
+        "milestoneName": "v4 手动里程碑",
+        "milestoneId": "M-3"
+      },
+      {
+        "key": "pt-3",
+        "title": "原值失效的工作包（旧名不在里程碑中）",
+        "milestoneName": null,
+        "milestoneId": null
+      },
+      {
+        "key": "pt-4",
+        "title": "原值同名歧义的工作包",
+        "milestoneName": null,
+        "milestoneId": null
+      },
+      {
+        "key": "pt-5",
+        "title": "改选目标的工作包（默认无里程碑）",
+        "milestoneName": "v2 闲时+开始时间双门",
+        "milestoneId": "M-2"
+      }
+    ],
+    "createdMilestones": [],
+    "after": null,
+    "callsAll": [
+      {
+        "action": "checkPlanOverlap",
+        "payload": {
+          "action": "checkPlanOverlap",
+          "planId": "PL-6",
+          "tasks": [
+            {
+              "key": "pt-1",
+              "title": "归属 M-1 的工作包（原名唯一匹配）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P1",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v1 闲时纯勾选",
+              "milestoneId": "M-1"
+            },
+            {
+              "key": "pt-2",
+              "title": "未设置里程碑的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v4 手动里程碑",
+              "milestoneId": "M-3"
+            },
+            {
+              "key": "pt-3",
+              "title": "原值失效的工作包（旧名不在里程碑中）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-3",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-4",
+              "title": "原值同名歧义的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-5",
+              "title": "改选目标的工作包（默认无里程碑）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v2 闲时+开始时间双门",
+              "milestoneId": "M-2"
+            }
+          ],
+          "projectId": "P-16"
+        }
+      },
+      {
+        "action": "confirmPlan",
+        "payload": {
+          "action": "confirmPlan",
+          "planId": "PL-6",
+          "tasks": [
+            {
+              "key": "pt-1",
+              "title": "归属 M-1 的工作包（原名唯一匹配）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P1",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v1 闲时纯勾选",
+              "milestoneId": "M-1"
+            },
+            {
+              "key": "pt-2",
+              "title": "未设置里程碑的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v4 手动里程碑",
+              "milestoneId": "M-3"
+            },
+            {
+              "key": "pt-3",
+              "title": "原值失效的工作包（旧名不在里程碑中）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-3",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-4",
+              "title": "原值同名歧义的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-5",
+              "title": "改选目标的工作包（默认无里程碑）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": "v2 闲时+开始时间双门",
+              "milestoneId": "M-2"
+            }
+          ],
+          "allowOverlap": false,
+          "allowDuplicate": false,
+          "projectId": "P-16"
+        }
+      }
+    ]
+  },
+  "plan-milestone-empty-1440": {
+    "scenario": "empty",
+    "width": 1416,
+    "height": 861,
+    "milestones": [],
+    "initial": {
+      "editing": true,
+      "buttons": [
+        "＋ 添加工作包",
+        "保存修改",
+        "取消编辑",
+        "完成编辑",
+        "确认并开始",
+        "放弃"
+      ],
+      "emptyNote": "当前工程暂无里程碑可选：各工作包保持「不设置里程碑」即可继续编辑与确认；如需归属，请先到「工程设置 → 里程碑」新增。",
+      "err": "",
+      "overflow": {
+        "docScroll": 1416,
+        "docClient": 1416,
+        "planOverflow": 0
+      },
+      "tasks": [
+        {
+          "key": "pt-1",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-1 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            }
+          ],
+          "notes": [
+            "原值「v1 闲时纯勾选」不是当前工程的里程碑，已失效，不会提交；保存/确认后将清除。可改选现有里程碑或保持「不设置里程碑」。"
+          ],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-2",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-2 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-3",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-3 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            }
+          ],
+          "notes": [
+            "原值「v1 闲时旧名」不是当前工程的里程碑，已失效，不会提交；保存/确认后将清除。可改选现有里程碑或保持「不设置里程碑」。"
+          ],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-4",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-4 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            }
+          ],
+          "notes": [
+            "原值「同名里程碑」不是当前工程的里程碑，已失效，不会提交；保存/确认后将清除。可改选现有里程碑或保持「不设置里程碑」。"
+          ],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-5",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-5 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        }
+      ]
+    },
+    "calls": [
+      {
+        "action": "updatePlan",
+        "payload": {
+          "action": "updatePlan",
+          "planId": "PL-6",
+          "summary": "待确认方案：验证里程碑下拉选择（T-6）。",
+          "tasks": [
+            {
+              "key": "pt-1",
+              "title": "归属 M-1 的工作包（原名唯一匹配）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P1",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-2",
+              "title": "未设置里程碑的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-3",
+              "title": "原值失效的工作包（旧名不在里程碑中）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-3",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-4",
+              "title": "原值同名歧义的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-5",
+              "title": "改选目标的工作包（默认无里程碑）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            }
+          ],
+          "projectId": "P-16"
+        }
+      }
+    ],
+    "saved": {
+      "editing": false,
+      "buttons": [
+        "编辑方案",
+        "确认并开始",
+        "放弃"
+      ],
+      "emptyNote": "",
+      "err": "",
+      "overflow": {
+        "docScroll": 1416,
+        "docClient": 1416,
+        "planOverflow": 0
+      },
+      "tasks": [
+        {
+          "key": "pt-1",
+          "hasSelect": false,
+          "selectLabel": "",
+          "value": "",
+          "selectedText": "",
+          "options": [],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": []
+        },
+        {
+          "key": "pt-2",
+          "hasSelect": false,
+          "selectLabel": "",
+          "value": "",
+          "selectedText": "",
+          "options": [],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": []
+        },
+        {
+          "key": "pt-3",
+          "hasSelect": false,
+          "selectLabel": "",
+          "value": "",
+          "selectedText": "",
+          "options": [],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": []
+        },
+        {
+          "key": "pt-4",
+          "hasSelect": false,
+          "selectLabel": "",
+          "value": "",
+          "selectedText": "",
+          "options": [],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": []
+        },
+        {
+          "key": "pt-5",
+          "hasSelect": false,
+          "selectLabel": "",
+          "value": "",
+          "selectedText": "",
+          "options": [],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": []
+        }
+      ]
+    },
+    "callsAll": [
+      {
+        "action": "updatePlan",
+        "payload": {
+          "action": "updatePlan",
+          "planId": "PL-6",
+          "summary": "待确认方案：验证里程碑下拉选择（T-6）。",
+          "tasks": [
+            {
+              "key": "pt-1",
+              "title": "归属 M-1 的工作包（原名唯一匹配）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P1",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-2",
+              "title": "未设置里程碑的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-3",
+              "title": "原值失效的工作包（旧名不在里程碑中）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-3",
+              "dependsOn": [],
+              "priority": "P2",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-4",
+              "title": "原值同名歧义的工作包",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            },
+            {
+              "key": "pt-5",
+              "title": "改选目标的工作包（默认无里程碑）",
+              "description": "T-6 预览工作包",
+              "acceptanceCriteria": [
+                "里程碑选择正确",
+                "可验证"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P3",
+              "tags": [],
+              "touches": [],
+              "deadline": "2027-01-01",
+              "milestone": null,
+              "milestoneId": null
+            }
+          ],
+          "projectId": "P-16"
+        }
+      }
+    ]
+  },
+  "plan-milestone-no-milestones-edit-1440": {
+    "scenario": "edit",
+    "width": 1416,
+    "height": 861,
+    "milestones": [],
+    "state": {
+      "editing": true,
+      "buttons": [
+        "＋ 添加工作包",
+        "保存修改",
+        "取消编辑",
+        "完成编辑",
+        "确认并开始",
+        "放弃"
+      ],
+      "emptyNote": "当前工程暂无里程碑可选：各工作包保持「不设置里程碑」即可继续编辑与确认；如需归属，请先到「工程设置 → 里程碑」新增。",
+      "err": "",
+      "overflow": {
+        "docScroll": 1416,
+        "docClient": 1416,
+        "planOverflow": 0
+      },
+      "tasks": [
+        {
+          "key": "pt-1",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-1 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            }
+          ],
+          "notes": [
+            "原值「v1 闲时纯勾选」不是当前工程的里程碑，已失效，不会提交；保存/确认后将清除。可改选现有里程碑或保持「不设置里程碑」。"
+          ],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-2",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-2 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-3",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-3 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            }
+          ],
+          "notes": [
+            "原值「v1 闲时旧名」不是当前工程的里程碑，已失效，不会提交；保存/确认后将清除。可改选现有里程碑或保持「不设置里程碑」。"
+          ],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-4",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-4 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            }
+          ],
+          "notes": [
+            "原值「同名里程碑」不是当前工程的里程碑，已失效，不会提交；保存/确认后将清除。可改选现有里程碑或保持「不设置里程碑」。"
+          ],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-5",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-5 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        }
+      ]
+    },
+    "callsAll": []
+  },
+  "plan-milestone-duplicate-1440": {
+    "scenario": "duplicate",
+    "width": 1416,
+    "height": 861,
+    "milestones": [
+      {
+        "id": "M-1",
+        "name": "v1 闲时纯勾选"
+      },
+      {
+        "id": "M-2",
+        "name": "v2 闲时+开始时间双门"
+      },
+      {
+        "id": "M-3",
+        "name": "v4 手动里程碑"
+      },
+      {
+        "id": "M-4",
+        "name": "同名里程碑"
+      },
+      {
+        "id": "M-5",
+        "name": "同名里程碑"
+      }
+    ],
+    "before": {
+      "editing": true,
+      "buttons": [
+        "＋ 添加工作包",
+        "保存修改",
+        "取消编辑",
+        "完成编辑",
+        "确认并开始",
+        "放弃"
+      ],
+      "emptyNote": "",
+      "err": "",
+      "overflow": {
+        "docScroll": 1416,
+        "docClient": 1416,
+        "planOverflow": 0
+      },
+      "tasks": [
+        {
+          "key": "pt-1",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-1 里程碑",
+          "value": "M-1",
+          "selectedText": "v1 闲时纯勾选",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-2",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-2 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-3",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-3 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [
+            "原值「v1 闲时旧名」不是当前工程的里程碑，已失效，不会提交；保存/确认后将清除。可改选现有里程碑或保持「不设置里程碑」。"
+          ],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-4",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-4 里程碑",
+          "value": "M-5",
+          "selectedText": "同名里程碑（M-5）",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [
+            "所选里程碑「同名里程碑」与 M-4 同名：后端按名称匹配无法区分，保存/确认前请先在「工程设置 → 里程碑」改名，或改选/清除。"
+          ],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-5",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-5 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        }
+      ]
+    },
+    "blocked": {
+      "state": {
+        "editing": true,
+        "buttons": [
+          "＋ 添加工作包",
+          "保存修改",
+          "取消编辑",
+          "完成编辑",
+          "确认并开始",
+          "放弃"
+        ],
+        "emptyNote": "",
+        "err": "里程碑无法唯一归属：工作包 #pt-4 所选里程碑「同名里程碑」与 M-4 同名，后端按名称匹配无法唯一确定归属。请先在「工程设置 → 里程碑」为同名里程碑改名，或改选/清除后再保存/确认。",
+        "overflow": {
+          "docScroll": 1416,
+          "docClient": 1416,
+          "planOverflow": 0
+        },
+        "tasks": [
+          {
+            "key": "pt-1",
+            "hasSelect": true,
+            "selectLabel": "工作包 #pt-1 里程碑",
+            "value": "M-1",
+            "selectedText": "v1 闲时纯勾选",
+            "options": [
+              {
+                "value": "",
+                "text": "不设置里程碑"
+              },
+              {
+                "value": "M-1",
+                "text": "v1 闲时纯勾选"
+              },
+              {
+                "value": "M-2",
+                "text": "v2 闲时+开始时间双门"
+              },
+              {
+                "value": "M-3",
+                "text": "v4 手动里程碑"
+              },
+              {
+                "value": "M-4",
+                "text": "同名里程碑（M-4）"
+              },
+              {
+                "value": "M-5",
+                "text": "同名里程碑（M-5）"
+              }
+            ],
+            "notes": [],
+            "freeText": false,
+            "overviewMilestoneTags": [],
+            "freeInputs": [
+              "工作包标题 *",
+              "date",
+              "标签（逗号分隔）"
+            ]
+          },
+          {
+            "key": "pt-2",
+            "hasSelect": true,
+            "selectLabel": "工作包 #pt-2 里程碑",
+            "value": "",
+            "selectedText": "不设置里程碑",
+            "options": [
+              {
+                "value": "",
+                "text": "不设置里程碑"
+              },
+              {
+                "value": "M-1",
+                "text": "v1 闲时纯勾选"
+              },
+              {
+                "value": "M-2",
+                "text": "v2 闲时+开始时间双门"
+              },
+              {
+                "value": "M-3",
+                "text": "v4 手动里程碑"
+              },
+              {
+                "value": "M-4",
+                "text": "同名里程碑（M-4）"
+              },
+              {
+                "value": "M-5",
+                "text": "同名里程碑（M-5）"
+              }
+            ],
+            "notes": [],
+            "freeText": false,
+            "overviewMilestoneTags": [],
+            "freeInputs": [
+              "工作包标题 *",
+              "date",
+              "标签（逗号分隔）"
+            ]
+          },
+          {
+            "key": "pt-3",
+            "hasSelect": true,
+            "selectLabel": "工作包 #pt-3 里程碑",
+            "value": "",
+            "selectedText": "不设置里程碑",
+            "options": [
+              {
+                "value": "",
+                "text": "不设置里程碑"
+              },
+              {
+                "value": "M-1",
+                "text": "v1 闲时纯勾选"
+              },
+              {
+                "value": "M-2",
+                "text": "v2 闲时+开始时间双门"
+              },
+              {
+                "value": "M-3",
+                "text": "v4 手动里程碑"
+              },
+              {
+                "value": "M-4",
+                "text": "同名里程碑（M-4）"
+              },
+              {
+                "value": "M-5",
+                "text": "同名里程碑（M-5）"
+              }
+            ],
+            "notes": [
+              "原值「v1 闲时旧名」不是当前工程的里程碑，已失效，不会提交；保存/确认后将清除。可改选现有里程碑或保持「不设置里程碑」。"
+            ],
+            "freeText": false,
+            "overviewMilestoneTags": [],
+            "freeInputs": [
+              "工作包标题 *",
+              "date",
+              "标签（逗号分隔）"
+            ]
+          },
+          {
+            "key": "pt-4",
+            "hasSelect": true,
+            "selectLabel": "工作包 #pt-4 里程碑",
+            "value": "M-5",
+            "selectedText": "同名里程碑（M-5）",
+            "options": [
+              {
+                "value": "",
+                "text": "不设置里程碑"
+              },
+              {
+                "value": "M-1",
+                "text": "v1 闲时纯勾选"
+              },
+              {
+                "value": "M-2",
+                "text": "v2 闲时+开始时间双门"
+              },
+              {
+                "value": "M-3",
+                "text": "v4 手动里程碑"
+              },
+              {
+                "value": "M-4",
+                "text": "同名里程碑（M-4）"
+              },
+              {
+                "value": "M-5",
+                "text": "同名里程碑（M-5）"
+              }
+            ],
+            "notes": [
+              "所选里程碑「同名里程碑」与 M-4 同名：后端按名称匹配无法区分，保存/确认前请先在「工程设置 → 里程碑」改名，或改选/清除。"
+            ],
+            "freeText": false,
+            "overviewMilestoneTags": [],
+            "freeInputs": [
+              "工作包标题 *",
+              "date",
+              "标签（逗号分隔）"
+            ]
+          },
+          {
+            "key": "pt-5",
+            "hasSelect": true,
+            "selectLabel": "工作包 #pt-5 里程碑",
+            "value": "",
+            "selectedText": "不设置里程碑",
+            "options": [
+              {
+                "value": "",
+                "text": "不设置里程碑"
+              },
+              {
+                "value": "M-1",
+                "text": "v1 闲时纯勾选"
+              },
+              {
+                "value": "M-2",
+                "text": "v2 闲时+开始时间双门"
+              },
+              {
+                "value": "M-3",
+                "text": "v4 手动里程碑"
+              },
+              {
+                "value": "M-4",
+                "text": "同名里程碑（M-4）"
+              },
+              {
+                "value": "M-5",
+                "text": "同名里程碑（M-5）"
+              }
+            ],
+            "notes": [],
+            "freeText": false,
+            "overviewMilestoneTags": [],
+            "freeInputs": [
+              "工作包标题 *",
+              "date",
+              "标签（逗号分隔）"
+            ]
+          }
+        ]
+      },
+      "confirmPlanCalls": 0,
+      "calls": []
+    },
+    "callsAll": []
+  },
+  "plan-milestone-edit-1024": {
+    "scenario": "edit",
+    "width": 1000,
+    "height": 761,
+    "milestones": [
+      {
+        "id": "M-1",
+        "name": "v1 闲时纯勾选"
+      },
+      {
+        "id": "M-2",
+        "name": "v2 闲时+开始时间双门"
+      },
+      {
+        "id": "M-3",
+        "name": "v4 手动里程碑"
+      },
+      {
+        "id": "M-4",
+        "name": "同名里程碑"
+      },
+      {
+        "id": "M-5",
+        "name": "同名里程碑"
+      }
+    ],
+    "state": {
+      "editing": true,
+      "buttons": [
+        "＋ 添加工作包",
+        "保存修改",
+        "取消编辑",
+        "完成编辑",
+        "确认并开始",
+        "放弃"
+      ],
+      "emptyNote": "",
+      "err": "",
+      "overflow": {
+        "docScroll": 1000,
+        "docClient": 1000,
+        "planOverflow": 0
+      },
+      "tasks": [
+        {
+          "key": "pt-1",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-1 里程碑",
+          "value": "M-1",
+          "selectedText": "v1 闲时纯勾选",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-2",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-2 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-3",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-3 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [
+            "原值「v1 闲时旧名」不是当前工程的里程碑，已失效，不会提交；保存/确认后将清除。可改选现有里程碑或保持「不设置里程碑」。"
+          ],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-4",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-4 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [
+            "原值「同名里程碑」对应多个同名里程碑（M-4、M-5），后端按名称匹配无法确定归属；保存/确认前请改选唯一名称的里程碑或保持「不设置里程碑」（将清除该值）。"
+          ],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        },
+        {
+          "key": "pt-5",
+          "hasSelect": true,
+          "selectLabel": "工作包 #pt-5 里程碑",
+          "value": "",
+          "selectedText": "不设置里程碑",
+          "options": [
+            {
+              "value": "",
+              "text": "不设置里程碑"
+            },
+            {
+              "value": "M-1",
+              "text": "v1 闲时纯勾选"
+            },
+            {
+              "value": "M-2",
+              "text": "v2 闲时+开始时间双门"
+            },
+            {
+              "value": "M-3",
+              "text": "v4 手动里程碑"
+            },
+            {
+              "value": "M-4",
+              "text": "同名里程碑（M-4）"
+            },
+            {
+              "value": "M-5",
+              "text": "同名里程碑（M-5）"
+            }
+          ],
+          "notes": [],
+          "freeText": false,
+          "overviewMilestoneTags": [],
+          "freeInputs": [
+            "工作包标题 *",
+            "date",
+            "标签（逗号分隔）"
+          ]
+        }
+      ]
+    },
+    "callsAll": []
+  }
+}

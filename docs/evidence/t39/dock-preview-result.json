@@ -1,0 +1,2311 @@
+{
+  "dock-1920": {
+    "width": 1890,
+    "height": 938,
+    "docScrollWidth": 1890,
+    "docClientWidth": 1890,
+    "bodyScrollWidth": 1890,
+    "dockParam": "top",
+    "plus": false,
+    "lightbox": false,
+    "send": false,
+    "dockHead": "阿衡团队管家空闲原生会话⟩",
+    "dockCloseLabel": "收起管家对话框",
+    "dockRect": {
+      "x": 1470,
+      "y": 206,
+      "width": 420,
+      "height": 732,
+      "top": 206,
+      "bottom": 938
+    },
+    "dockClosed": false,
+    "dockHeadCircles": 1,
+    "alertHeads": [
+      "阿衡提醒进度提示"
+    ],
+    "alertText": "阿衡提醒进度提示T-35「团队化 UI 视觉回归」合并冲突：client/main.jsx 有未合并改动，分支与 worktree 已保留。查看任务知道了",
+    "alertButtons": [
+      "查看任务",
+      "知道了"
+    ],
+    "alertHasEmoji": false,
+    "msgCount": 4,
+    "assistantMsgs": 2,
+    "userMsgs": 2,
+    "assistantAvatars": 2,
+    "assistantRoles": [
+      "阿衡团队管家· 12-28 12:18",
+      "阿衡团队管家· 12-28 12:20"
+    ],
+    "assistantBubbles": 2,
+    "userBubbles": 2,
+    "userBubbleBg": "rgb(32, 36, 45)",
+    "assistantBubbleBg": "rgb(24, 27, 34)",
+    "chatFiles": 2,
+    "chatFileNames": [
+      "R-12-需求补充.md",
+      "账本对齐说明.md"
+    ],
+    "questionCount": 1,
+    "questionHead": "阿衡团队管家阿衡想确认一件事Q-1",
+    "questionIdentity": 1,
+    "questionTitle": "阿衡想确认一件事",
+    "questionOptions": [
+      "优先保证 R-7 层级完整",
+      "优先压缩高度"
+    ],
+    "questionTextarea": true,
+    "questionReplyButton": true,
+    "planPresent": true,
+    "planByline": "由 阿衡 · 团队管家 整理确认前只是草稿",
+    "planHead": "分工方案 PL-10待确认共 3 个工作包",
+    "planReqId": "需求 R-11",
+    "planButtons": [
+      "编辑方案",
+      "确认并开始",
+      "放弃"
+    ],
+    "planActionPosition": "sticky",
+    "planActionBox": {
+      "x": 1500,
+      "y": 1170,
+      "width": 361,
+      "height": 72,
+      "top": 1170,
+      "bottom": 1242
+    },
+    "planBox": {
+      "x": 1485,
+      "y": 1155,
+      "width": 391,
+      "height": 1810,
+      "top": 1155,
+      "bottom": 2965
+    },
+    "planOverviewAvatars": 2,
+    "planBoxTagTexts": [
+      "协作框：绘野 · 界面设计师",
+      "协作框：绘野 · 界面设计师",
+      "协作框：阿构 · 系统工程师"
+    ],
+    "planBoxTagAvatars": 3,
+    "planTaskCount": 3,
+    "planTouches": [
+      "client/styles.js",
+      "client/identity.js",
+      "client/main.jsx",
+      "client/styles.js",
+      "scripts/verify-dock-preview.mjs"
+    ],
+    "planAlignment": true,
+    "planAlignmentText": "开工前账本对齐已有工作T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」 · 协作框 BX-1「DSH多工程AI协作工作台」 · 结论：完成账本模型与 Markdown 同步 · 改动：host/ledger.js、host/engine.js文件归属host/engine.js（engine） → 协作框 BX-1「DSH多工程AI协作工作台」 / 任务 T-27（账本接入会话与验收流程）去重说明可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26 的改动文件 host/engine.js 重叠；请先查看账本确认是否重复 · history:T-26:host/engine.js",
+    "planOverlapBoxes": 1,
+    "planOverlapText": "影响范围重叠（1 项）#pt-1「落地设计令牌与派生身份」与 #pt-2「重做管家对话 Dock 与拆解方案确认卡」均影响 client/styles.js，存在任务影响范围重叠允许重叠（我已确认这些任务/协作框影响同一文件/模块） 可能重复，先看账本（1 项）可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」的改动文件 host/engine.js 重叠已核实非重复，继续确认",
+    "planConfirmText": "确认并开始",
+    "planConfirmDisabledBefore": true,
+    "planConfirmDisabledAfter": false,
+    "planConfirmDisabledNow": false,
+    "planOverlapChecks": 2,
+    "planOverlapChecked": 2,
+    "planDescOpen": 0,
+    "planCriteriaLists": 0,
+    "planToggleAllText": "全部展开",
+    "planScrollWidth": 389,
+    "planClientWidth": 389,
+    "planOverflow": false,
+    "planActionOverflow": false,
+    "planActionInside": true,
+    "attachItems": 2,
+    "attachImages": 1,
+    "attachFiles": 1,
+    "attachNames": [
+      "T-39-验收记录.md"
+    ],
+    "attachImageTitle": "T-39 验收截图.png",
+    "attachRailLabel": "待发送附件",
+    "attachImageSrcPrefix": "blob:",
+    "attachError": 0,
+    "plusBtnIcon": true,
+    "plusMenuText": "",
+    "plusMenuIcon": 0,
+    "plusMenuOpen": false,
+    "lightboxOpen": false,
+    "lightboxSrcPrefix": "",
+    "lightboxAlt": "",
+    "lightboxClose": false,
+    "slotCalls": [
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      }
+    ],
+    "slotNames": [
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools"
+    ],
+    "slotKeys": [
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ]
+    ],
+    "slotSuggestionText": "建议：先看账本对齐，再确认分工",
+    "slotSuggestionButton": true,
+    "slotToolsText": "润色提示词 / 技能",
+    "slotToolButtons": [
+      "润色",
+      "提示词 / 技能"
+    ],
+    "slotSuggestionClicks": 1,
+    "slotToolClicks": 1,
+    "suggestionAboveInput": true,
+    "toolsBelowInput": true,
+    "sendButtonText": "回复管家",
+    "askProgressButtonText": "询问进度",
+    "composerHint": "分工确认与验收必须由你操作",
+    "composerTextPresent": true,
+    "dockInputRect": {
+      "x": 1471,
+      "y": 670,
+      "width": 419,
+      "height": 268,
+      "top": 670,
+      "bottom": 938
+    },
+    "dockRectWidth": 420,
+    "dockScrollTop": 0,
+    "dockScrollHeight": 2724,
+    "dockScrollClientHeight": 415,
+    "composerVisible": true,
+    "planTop": 1155,
+    "msgOverflow": 0,
+    "composerOverflow": false,
+    "rootPresent": true
+  },
+  "dock-1440": {
+    "width": 1410,
+    "height": 858,
+    "docScrollWidth": 1410,
+    "docClientWidth": 1410,
+    "bodyScrollWidth": 1410,
+    "dockParam": "top",
+    "plus": false,
+    "lightbox": false,
+    "send": false,
+    "dockHead": "阿衡团队管家空闲原生会话⟩",
+    "dockCloseLabel": "收起管家对话框",
+    "dockRect": {
+      "x": 990,
+      "y": 206,
+      "width": 420,
+      "height": 652,
+      "top": 206,
+      "bottom": 858
+    },
+    "dockClosed": false,
+    "dockHeadCircles": 1,
+    "alertHeads": [
+      "阿衡提醒进度提示"
+    ],
+    "alertText": "阿衡提醒进度提示T-35「团队化 UI 视觉回归」合并冲突：client/main.jsx 有未合并改动，分支与 worktree 已保留。查看任务知道了",
+    "alertButtons": [
+      "查看任务",
+      "知道了"
+    ],
+    "alertHasEmoji": false,
+    "msgCount": 4,
+    "assistantMsgs": 2,
+    "userMsgs": 2,
+    "assistantAvatars": 2,
+    "assistantRoles": [
+      "阿衡团队管家· 12-28 12:18",
+      "阿衡团队管家· 12-28 12:20"
+    ],
+    "assistantBubbles": 2,
+    "userBubbles": 2,
+    "userBubbleBg": "rgb(32, 36, 45)",
+    "assistantBubbleBg": "rgb(24, 27, 34)",
+    "chatFiles": 2,
+    "chatFileNames": [
+      "R-12-需求补充.md",
+      "账本对齐说明.md"
+    ],
+    "questionCount": 1,
+    "questionHead": "阿衡团队管家阿衡想确认一件事Q-1",
+    "questionIdentity": 1,
+    "questionTitle": "阿衡想确认一件事",
+    "questionOptions": [
+      "优先保证 R-7 层级完整",
+      "优先压缩高度"
+    ],
+    "questionTextarea": true,
+    "questionReplyButton": true,
+    "planPresent": true,
+    "planByline": "由 阿衡 · 团队管家 整理确认前只是草稿",
+    "planHead": "分工方案 PL-10待确认共 3 个工作包",
+    "planReqId": "需求 R-11",
+    "planButtons": [
+      "编辑方案",
+      "确认并开始",
+      "放弃"
+    ],
+    "planActionPosition": "sticky",
+    "planActionBox": {
+      "x": 1020,
+      "y": 1170,
+      "width": 361,
+      "height": 72,
+      "top": 1170,
+      "bottom": 1242
+    },
+    "planBox": {
+      "x": 1005,
+      "y": 1155,
+      "width": 391,
+      "height": 1810,
+      "top": 1155,
+      "bottom": 2965
+    },
+    "planOverviewAvatars": 2,
+    "planBoxTagTexts": [
+      "协作框：绘野 · 界面设计师",
+      "协作框：绘野 · 界面设计师",
+      "协作框：阿构 · 系统工程师"
+    ],
+    "planBoxTagAvatars": 3,
+    "planTaskCount": 3,
+    "planTouches": [
+      "client/styles.js",
+      "client/identity.js",
+      "client/main.jsx",
+      "client/styles.js",
+      "scripts/verify-dock-preview.mjs"
+    ],
+    "planAlignment": true,
+    "planAlignmentText": "开工前账本对齐已有工作T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」 · 协作框 BX-1「DSH多工程AI协作工作台」 · 结论：完成账本模型与 Markdown 同步 · 改动：host/ledger.js、host/engine.js文件归属host/engine.js（engine） → 协作框 BX-1「DSH多工程AI协作工作台」 / 任务 T-27（账本接入会话与验收流程）去重说明可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26 的改动文件 host/engine.js 重叠；请先查看账本确认是否重复 · history:T-26:host/engine.js",
+    "planOverlapBoxes": 1,
+    "planOverlapText": "影响范围重叠（1 项）#pt-1「落地设计令牌与派生身份」与 #pt-2「重做管家对话 Dock 与拆解方案确认卡」均影响 client/styles.js，存在任务影响范围重叠允许重叠（我已确认这些任务/协作框影响同一文件/模块） 可能重复，先看账本（1 项）可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」的改动文件 host/engine.js 重叠已核实非重复，继续确认",
+    "planConfirmText": "确认并开始",
+    "planConfirmDisabledBefore": true,
+    "planConfirmDisabledAfter": false,
+    "planConfirmDisabledNow": false,
+    "planOverlapChecks": 2,
+    "planOverlapChecked": 2,
+    "planDescOpen": 0,
+    "planCriteriaLists": 0,
+    "planToggleAllText": "全部展开",
+    "planScrollWidth": 389,
+    "planClientWidth": 389,
+    "planOverflow": false,
+    "planActionOverflow": false,
+    "planActionInside": true,
+    "attachItems": 2,
+    "attachImages": 1,
+    "attachFiles": 1,
+    "attachNames": [
+      "T-39-验收记录.md"
+    ],
+    "attachImageTitle": "T-39 验收截图.png",
+    "attachRailLabel": "待发送附件",
+    "attachImageSrcPrefix": "blob:",
+    "attachError": 0,
+    "plusBtnIcon": true,
+    "plusMenuText": "",
+    "plusMenuIcon": 0,
+    "plusMenuOpen": false,
+    "lightboxOpen": false,
+    "lightboxSrcPrefix": "",
+    "lightboxAlt": "",
+    "lightboxClose": false,
+    "slotCalls": [
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      }
+    ],
+    "slotNames": [
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools"
+    ],
+    "slotKeys": [
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ]
+    ],
+    "slotSuggestionText": "建议：先看账本对齐，再确认分工",
+    "slotSuggestionButton": true,
+    "slotToolsText": "润色提示词 / 技能",
+    "slotToolButtons": [
+      "润色",
+      "提示词 / 技能"
+    ],
+    "slotSuggestionClicks": 1,
+    "slotToolClicks": 1,
+    "suggestionAboveInput": true,
+    "toolsBelowInput": true,
+    "sendButtonText": "回复管家",
+    "askProgressButtonText": "询问进度",
+    "composerHint": "分工确认与验收必须由你操作",
+    "composerTextPresent": true,
+    "dockInputRect": {
+      "x": 991,
+      "y": 590,
+      "width": 419,
+      "height": 268,
+      "top": 590,
+      "bottom": 858
+    },
+    "dockRectWidth": 420,
+    "dockScrollTop": 0,
+    "dockScrollHeight": 2724,
+    "dockScrollClientHeight": 335,
+    "composerVisible": true,
+    "planTop": 1155,
+    "msgOverflow": 0,
+    "composerOverflow": false,
+    "rootPresent": true
+  },
+  "dock-1024": {
+    "width": 994,
+    "height": 758,
+    "docScrollWidth": 994,
+    "docClientWidth": 994,
+    "bodyScrollWidth": 994,
+    "dockParam": "top",
+    "plus": false,
+    "lightbox": false,
+    "send": false,
+    "dockHead": "阿衡团队管家空闲原生会话⟩",
+    "dockCloseLabel": "收起管家对话框",
+    "dockRect": {
+      "x": 618,
+      "y": 206,
+      "width": 376,
+      "height": 552,
+      "top": 206,
+      "bottom": 758
+    },
+    "dockClosed": false,
+    "dockHeadCircles": 1,
+    "alertHeads": [
+      "阿衡提醒进度提示"
+    ],
+    "alertText": "阿衡提醒进度提示T-35「团队化 UI 视觉回归」合并冲突：client/main.jsx 有未合并改动，分支与 worktree 已保留。查看任务知道了",
+    "alertButtons": [
+      "查看任务",
+      "知道了"
+    ],
+    "alertHasEmoji": false,
+    "msgCount": 4,
+    "assistantMsgs": 2,
+    "userMsgs": 2,
+    "assistantAvatars": 2,
+    "assistantRoles": [
+      "阿衡团队管家· 12-28 12:19",
+      "阿衡团队管家· 12-28 12:21"
+    ],
+    "assistantBubbles": 2,
+    "userBubbles": 2,
+    "userBubbleBg": "rgb(32, 36, 45)",
+    "assistantBubbleBg": "rgb(24, 27, 34)",
+    "chatFiles": 2,
+    "chatFileNames": [
+      "R-12-需求补充.md",
+      "账本对齐说明.md"
+    ],
+    "questionCount": 1,
+    "questionHead": "阿衡团队管家阿衡想确认一件事Q-1",
+    "questionIdentity": 1,
+    "questionTitle": "阿衡想确认一件事",
+    "questionOptions": [
+      "优先保证 R-7 层级完整",
+      "优先压缩高度"
+    ],
+    "questionTextarea": true,
+    "questionReplyButton": true,
+    "planPresent": true,
+    "planByline": "由 阿衡 · 团队管家 整理确认前只是草稿",
+    "planHead": "分工方案 PL-10待确认共 3 个工作包",
+    "planReqId": "需求 R-11",
+    "planButtons": [
+      "编辑方案",
+      "确认并开始",
+      "放弃"
+    ],
+    "planActionPosition": "sticky",
+    "planActionBox": {
+      "x": 648,
+      "y": 1170,
+      "width": 317,
+      "height": 72,
+      "top": 1170,
+      "bottom": 1242
+    },
+    "planBox": {
+      "x": 633,
+      "y": 1155,
+      "width": 347,
+      "height": 1958,
+      "top": 1155,
+      "bottom": 3112
+    },
+    "planOverviewAvatars": 2,
+    "planBoxTagTexts": [
+      "协作框：绘野 · 界面设计师",
+      "协作框：绘野 · 界面设计师",
+      "协作框：阿构 · 系统工程师"
+    ],
+    "planBoxTagAvatars": 3,
+    "planTaskCount": 3,
+    "planTouches": [
+      "client/styles.js",
+      "client/identity.js",
+      "client/main.jsx",
+      "client/styles.js",
+      "scripts/verify-dock-preview.mjs"
+    ],
+    "planAlignment": true,
+    "planAlignmentText": "开工前账本对齐已有工作T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」 · 协作框 BX-1「DSH多工程AI协作工作台」 · 结论：完成账本模型与 Markdown 同步 · 改动：host/ledger.js、host/engine.js文件归属host/engine.js（engine） → 协作框 BX-1「DSH多工程AI协作工作台」 / 任务 T-27（账本接入会话与验收流程）去重说明可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26 的改动文件 host/engine.js 重叠；请先查看账本确认是否重复 · history:T-26:host/engine.js",
+    "planOverlapBoxes": 1,
+    "planOverlapText": "影响范围重叠（1 项）#pt-1「落地设计令牌与派生身份」与 #pt-2「重做管家对话 Dock 与拆解方案确认卡」均影响 client/styles.js，存在任务影响范围重叠允许重叠（我已确认这些任务/协作框影响同一文件/模块） 可能重复，先看账本（1 项）可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」的改动文件 host/engine.js 重叠已核实非重复，继续确认",
+    "planConfirmText": "确认并开始",
+    "planConfirmDisabledBefore": true,
+    "planConfirmDisabledAfter": false,
+    "planConfirmDisabledNow": false,
+    "planOverlapChecks": 2,
+    "planOverlapChecked": 2,
+    "planDescOpen": 0,
+    "planCriteriaLists": 0,
+    "planToggleAllText": "全部展开",
+    "planScrollWidth": 345,
+    "planClientWidth": 345,
+    "planOverflow": false,
+    "planActionOverflow": false,
+    "planActionInside": true,
+    "attachItems": 2,
+    "attachImages": 1,
+    "attachFiles": 1,
+    "attachNames": [
+      "T-39-验收记录.md"
+    ],
+    "attachImageTitle": "T-39 验收截图.png",
+    "attachRailLabel": "待发送附件",
+    "attachImageSrcPrefix": "blob:",
+    "attachError": 0,
+    "plusBtnIcon": true,
+    "plusMenuText": "",
+    "plusMenuIcon": 0,
+    "plusMenuOpen": false,
+    "lightboxOpen": false,
+    "lightboxSrcPrefix": "",
+    "lightboxAlt": "",
+    "lightboxClose": false,
+    "slotCalls": [
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      }
+    ],
+    "slotNames": [
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools"
+    ],
+    "slotKeys": [
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ]
+    ],
+    "slotSuggestionText": "建议：先看账本对齐，再确认分工",
+    "slotSuggestionButton": true,
+    "slotToolsText": "润色提示词 / 技能",
+    "slotToolButtons": [
+      "润色",
+      "提示词 / 技能"
+    ],
+    "slotSuggestionClicks": 1,
+    "slotToolClicks": 1,
+    "suggestionAboveInput": true,
+    "toolsBelowInput": true,
+    "sendButtonText": "回复管家",
+    "askProgressButtonText": "询问进度",
+    "composerHint": "分工确认与验收必须由你操作",
+    "composerTextPresent": true,
+    "dockInputRect": {
+      "x": 619,
+      "y": 490,
+      "width": 375,
+      "height": 268,
+      "top": 490,
+      "bottom": 758
+    },
+    "dockRectWidth": 376,
+    "dockScrollTop": 0,
+    "dockScrollHeight": 2871,
+    "dockScrollClientHeight": 235,
+    "composerVisible": true,
+    "planTop": 1155,
+    "msgOverflow": 0,
+    "composerOverflow": false,
+    "rootPresent": true
+  },
+  "dock-plan-1440": {
+    "width": 1410,
+    "height": 858,
+    "docScrollWidth": 1410,
+    "docClientWidth": 1410,
+    "bodyScrollWidth": 1410,
+    "dockParam": "plan",
+    "plus": false,
+    "lightbox": false,
+    "send": false,
+    "dockHead": "阿衡团队管家空闲原生会话⟩",
+    "dockCloseLabel": "收起管家对话框",
+    "dockRect": {
+      "x": 990,
+      "y": 206,
+      "width": 420,
+      "height": 652,
+      "top": 206,
+      "bottom": 858
+    },
+    "dockClosed": false,
+    "dockHeadCircles": 1,
+    "alertHeads": [
+      "阿衡提醒进度提示"
+    ],
+    "alertText": "阿衡提醒进度提示T-35「团队化 UI 视觉回归」合并冲突：client/main.jsx 有未合并改动，分支与 worktree 已保留。查看任务知道了",
+    "alertButtons": [
+      "查看任务",
+      "知道了"
+    ],
+    "alertHasEmoji": false,
+    "msgCount": 4,
+    "assistantMsgs": 2,
+    "userMsgs": 2,
+    "assistantAvatars": 2,
+    "assistantRoles": [
+      "阿衡团队管家· 12-28 12:19",
+      "阿衡团队管家· 12-28 12:21"
+    ],
+    "assistantBubbles": 2,
+    "userBubbles": 2,
+    "userBubbleBg": "rgb(32, 36, 45)",
+    "assistantBubbleBg": "rgb(24, 27, 34)",
+    "chatFiles": 2,
+    "chatFileNames": [
+      "R-12-需求补充.md",
+      "账本对齐说明.md"
+    ],
+    "questionCount": 1,
+    "questionHead": "阿衡团队管家阿衡想确认一件事Q-1",
+    "questionIdentity": 1,
+    "questionTitle": "阿衡想确认一件事",
+    "questionOptions": [
+      "优先保证 R-7 层级完整",
+      "优先压缩高度"
+    ],
+    "questionTextarea": true,
+    "questionReplyButton": true,
+    "planPresent": true,
+    "planByline": "由 阿衡 · 团队管家 整理确认前只是草稿",
+    "planHead": "分工方案 PL-10待确认共 3 个工作包",
+    "planReqId": "需求 R-11",
+    "planButtons": [
+      "编辑方案",
+      "确认并开始",
+      "放弃"
+    ],
+    "planActionPosition": "sticky",
+    "planActionBox": {
+      "x": 1020,
+      "y": 504,
+      "width": 361,
+      "height": 72,
+      "top": 504,
+      "bottom": 576
+    },
+    "planBox": {
+      "x": 1005,
+      "y": 267,
+      "width": 391,
+      "height": 1810,
+      "top": 267,
+      "bottom": 2077
+    },
+    "planOverviewAvatars": 2,
+    "planBoxTagTexts": [
+      "协作框：绘野 · 界面设计师",
+      "协作框：绘野 · 界面设计师",
+      "协作框：阿构 · 系统工程师"
+    ],
+    "planBoxTagAvatars": 3,
+    "planTaskCount": 3,
+    "planTouches": [
+      "client/styles.js",
+      "client/identity.js",
+      "client/main.jsx",
+      "client/styles.js",
+      "scripts/verify-dock-preview.mjs"
+    ],
+    "planAlignment": true,
+    "planAlignmentText": "开工前账本对齐已有工作T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」 · 协作框 BX-1「DSH多工程AI协作工作台」 · 结论：完成账本模型与 Markdown 同步 · 改动：host/ledger.js、host/engine.js文件归属host/engine.js（engine） → 协作框 BX-1「DSH多工程AI协作工作台」 / 任务 T-27（账本接入会话与验收流程）去重说明可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26 的改动文件 host/engine.js 重叠；请先查看账本确认是否重复 · history:T-26:host/engine.js",
+    "planOverlapBoxes": 1,
+    "planOverlapText": "影响范围重叠（1 项）#pt-1「落地设计令牌与派生身份」与 #pt-2「重做管家对话 Dock 与拆解方案确认卡」均影响 client/styles.js，存在任务影响范围重叠允许重叠（我已确认这些任务/协作框影响同一文件/模块） 可能重复，先看账本（1 项）可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」的改动文件 host/engine.js 重叠已核实非重复，继续确认",
+    "planConfirmText": "确认并开始",
+    "planConfirmDisabledBefore": true,
+    "planConfirmDisabledAfter": false,
+    "planConfirmDisabledNow": false,
+    "planOverlapChecks": 2,
+    "planOverlapChecked": 2,
+    "planDescOpen": 0,
+    "planCriteriaLists": 0,
+    "planToggleAllText": "全部展开",
+    "planScrollWidth": 389,
+    "planClientWidth": 389,
+    "planOverflow": false,
+    "planActionOverflow": false,
+    "planActionInside": true,
+    "attachItems": 2,
+    "attachImages": 1,
+    "attachFiles": 1,
+    "attachNames": [
+      "T-39-验收记录.md"
+    ],
+    "attachImageTitle": "T-39 验收截图.png",
+    "attachRailLabel": "待发送附件",
+    "attachImageSrcPrefix": "blob:",
+    "attachError": 0,
+    "plusBtnIcon": true,
+    "plusMenuText": "",
+    "plusMenuIcon": 0,
+    "plusMenuOpen": false,
+    "lightboxOpen": false,
+    "lightboxSrcPrefix": "",
+    "lightboxAlt": "",
+    "lightboxClose": false,
+    "slotCalls": [
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      }
+    ],
+    "slotNames": [
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools"
+    ],
+    "slotKeys": [
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ]
+    ],
+    "slotSuggestionText": "建议：先看账本对齐，再确认分工",
+    "slotSuggestionButton": true,
+    "slotToolsText": "润色提示词 / 技能",
+    "slotToolButtons": [
+      "润色",
+      "提示词 / 技能"
+    ],
+    "slotSuggestionClicks": 1,
+    "slotToolClicks": 1,
+    "suggestionAboveInput": true,
+    "toolsBelowInput": true,
+    "sendButtonText": "回复管家",
+    "askProgressButtonText": "询问进度",
+    "composerHint": "分工确认与验收必须由你操作",
+    "composerTextPresent": true,
+    "dockInputRect": {
+      "x": 991,
+      "y": 590,
+      "width": 419,
+      "height": 268,
+      "top": 590,
+      "bottom": 858
+    },
+    "dockRectWidth": 420,
+    "dockScrollTop": 888,
+    "dockScrollHeight": 2724,
+    "dockScrollClientHeight": 335,
+    "composerVisible": true,
+    "planTop": 267,
+    "msgOverflow": 0,
+    "composerOverflow": false,
+    "rootPresent": true
+  },
+  "dock-plan-1024": {
+    "width": 994,
+    "height": 758,
+    "docScrollWidth": 994,
+    "docClientWidth": 994,
+    "bodyScrollWidth": 994,
+    "dockParam": "plan",
+    "plus": false,
+    "lightbox": false,
+    "send": false,
+    "dockHead": "阿衡团队管家空闲原生会话⟩",
+    "dockCloseLabel": "收起管家对话框",
+    "dockRect": {
+      "x": 618,
+      "y": 206,
+      "width": 376,
+      "height": 552,
+      "top": 206,
+      "bottom": 758
+    },
+    "dockClosed": false,
+    "dockHeadCircles": 1,
+    "alertHeads": [
+      "阿衡提醒进度提示"
+    ],
+    "alertText": "阿衡提醒进度提示T-35「团队化 UI 视觉回归」合并冲突：client/main.jsx 有未合并改动，分支与 worktree 已保留。查看任务知道了",
+    "alertButtons": [
+      "查看任务",
+      "知道了"
+    ],
+    "alertHasEmoji": false,
+    "msgCount": 4,
+    "assistantMsgs": 2,
+    "userMsgs": 2,
+    "assistantAvatars": 2,
+    "assistantRoles": [
+      "阿衡团队管家· 12-28 12:19",
+      "阿衡团队管家· 12-28 12:21"
+    ],
+    "assistantBubbles": 2,
+    "userBubbles": 2,
+    "userBubbleBg": "rgb(32, 36, 45)",
+    "assistantBubbleBg": "rgb(24, 27, 34)",
+    "chatFiles": 2,
+    "chatFileNames": [
+      "R-12-需求补充.md",
+      "账本对齐说明.md"
+    ],
+    "questionCount": 1,
+    "questionHead": "阿衡团队管家阿衡想确认一件事Q-1",
+    "questionIdentity": 1,
+    "questionTitle": "阿衡想确认一件事",
+    "questionOptions": [
+      "优先保证 R-7 层级完整",
+      "优先压缩高度"
+    ],
+    "questionTextarea": true,
+    "questionReplyButton": true,
+    "planPresent": true,
+    "planByline": "由 阿衡 · 团队管家 整理确认前只是草稿",
+    "planHead": "分工方案 PL-10待确认共 3 个工作包",
+    "planReqId": "需求 R-11",
+    "planButtons": [
+      "编辑方案",
+      "确认并开始",
+      "放弃"
+    ],
+    "planActionPosition": "sticky",
+    "planActionBox": {
+      "x": 648,
+      "y": 404,
+      "width": 317,
+      "height": 72,
+      "top": 404,
+      "bottom": 476
+    },
+    "planBox": {
+      "x": 633,
+      "y": 267,
+      "width": 347,
+      "height": 1958,
+      "top": 267,
+      "bottom": 2224
+    },
+    "planOverviewAvatars": 2,
+    "planBoxTagTexts": [
+      "协作框：绘野 · 界面设计师",
+      "协作框：绘野 · 界面设计师",
+      "协作框：阿构 · 系统工程师"
+    ],
+    "planBoxTagAvatars": 3,
+    "planTaskCount": 3,
+    "planTouches": [
+      "client/styles.js",
+      "client/identity.js",
+      "client/main.jsx",
+      "client/styles.js",
+      "scripts/verify-dock-preview.mjs"
+    ],
+    "planAlignment": true,
+    "planAlignmentText": "开工前账本对齐已有工作T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」 · 协作框 BX-1「DSH多工程AI协作工作台」 · 结论：完成账本模型与 Markdown 同步 · 改动：host/ledger.js、host/engine.js文件归属host/engine.js（engine） → 协作框 BX-1「DSH多工程AI协作工作台」 / 任务 T-27（账本接入会话与验收流程）去重说明可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26 的改动文件 host/engine.js 重叠；请先查看账本确认是否重复 · history:T-26:host/engine.js",
+    "planOverlapBoxes": 1,
+    "planOverlapText": "影响范围重叠（1 项）#pt-1「落地设计令牌与派生身份」与 #pt-2「重做管家对话 Dock 与拆解方案确认卡」均影响 client/styles.js，存在任务影响范围重叠允许重叠（我已确认这些任务/协作框影响同一文件/模块） 可能重复，先看账本（1 项）可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」的改动文件 host/engine.js 重叠已核实非重复，继续确认",
+    "planConfirmText": "确认并开始",
+    "planConfirmDisabledBefore": true,
+    "planConfirmDisabledAfter": false,
+    "planConfirmDisabledNow": false,
+    "planOverlapChecks": 2,
+    "planOverlapChecked": 2,
+    "planDescOpen": 0,
+    "planCriteriaLists": 0,
+    "planToggleAllText": "全部展开",
+    "planScrollWidth": 345,
+    "planClientWidth": 345,
+    "planOverflow": false,
+    "planActionOverflow": false,
+    "planActionInside": true,
+    "attachItems": 2,
+    "attachImages": 1,
+    "attachFiles": 1,
+    "attachNames": [
+      "T-39-验收记录.md"
+    ],
+    "attachImageTitle": "T-39 验收截图.png",
+    "attachRailLabel": "待发送附件",
+    "attachImageSrcPrefix": "blob:",
+    "attachError": 0,
+    "plusBtnIcon": true,
+    "plusMenuText": "",
+    "plusMenuIcon": 0,
+    "plusMenuOpen": false,
+    "lightboxOpen": false,
+    "lightboxSrcPrefix": "",
+    "lightboxAlt": "",
+    "lightboxClose": false,
+    "slotCalls": [
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      }
+    ],
+    "slotNames": [
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools"
+    ],
+    "slotKeys": [
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ]
+    ],
+    "slotSuggestionText": "建议：先看账本对齐，再确认分工",
+    "slotSuggestionButton": true,
+    "slotToolsText": "润色提示词 / 技能",
+    "slotToolButtons": [
+      "润色",
+      "提示词 / 技能"
+    ],
+    "slotSuggestionClicks": 1,
+    "slotToolClicks": 1,
+    "suggestionAboveInput": true,
+    "toolsBelowInput": true,
+    "sendButtonText": "回复管家",
+    "askProgressButtonText": "询问进度",
+    "composerHint": "分工确认与验收必须由你操作",
+    "composerTextPresent": true,
+    "dockInputRect": {
+      "x": 619,
+      "y": 490,
+      "width": 375,
+      "height": 268,
+      "top": 490,
+      "bottom": 758
+    },
+    "dockRectWidth": 376,
+    "dockScrollTop": 888,
+    "dockScrollHeight": 2871,
+    "dockScrollClientHeight": 235,
+    "composerVisible": true,
+    "planTop": 267,
+    "msgOverflow": 0,
+    "composerOverflow": false,
+    "rootPresent": true
+  },
+  "dock-plus-1440": {
+    "width": 1410,
+    "height": 858,
+    "docScrollWidth": 1410,
+    "docClientWidth": 1410,
+    "bodyScrollWidth": 1410,
+    "dockParam": "top",
+    "plus": true,
+    "lightbox": false,
+    "send": false,
+    "dockHead": "阿衡团队管家空闲原生会话⟩",
+    "dockCloseLabel": "收起管家对话框",
+    "dockRect": {
+      "x": 990,
+      "y": 206,
+      "width": 420,
+      "height": 652,
+      "top": 206,
+      "bottom": 858
+    },
+    "dockClosed": false,
+    "dockHeadCircles": 1,
+    "alertHeads": [
+      "阿衡提醒进度提示"
+    ],
+    "alertText": "阿衡提醒进度提示T-35「团队化 UI 视觉回归」合并冲突：client/main.jsx 有未合并改动，分支与 worktree 已保留。查看任务知道了",
+    "alertButtons": [
+      "查看任务",
+      "知道了"
+    ],
+    "alertHasEmoji": false,
+    "msgCount": 4,
+    "assistantMsgs": 2,
+    "userMsgs": 2,
+    "assistantAvatars": 2,
+    "assistantRoles": [
+      "阿衡团队管家· 12-28 12:19",
+      "阿衡团队管家· 12-28 12:21"
+    ],
+    "assistantBubbles": 2,
+    "userBubbles": 2,
+    "userBubbleBg": "rgb(32, 36, 45)",
+    "assistantBubbleBg": "rgb(24, 27, 34)",
+    "chatFiles": 2,
+    "chatFileNames": [
+      "R-12-需求补充.md",
+      "账本对齐说明.md"
+    ],
+    "questionCount": 1,
+    "questionHead": "阿衡团队管家阿衡想确认一件事Q-1",
+    "questionIdentity": 1,
+    "questionTitle": "阿衡想确认一件事",
+    "questionOptions": [
+      "优先保证 R-7 层级完整",
+      "优先压缩高度"
+    ],
+    "questionTextarea": true,
+    "questionReplyButton": true,
+    "planPresent": true,
+    "planByline": "由 阿衡 · 团队管家 整理确认前只是草稿",
+    "planHead": "分工方案 PL-10待确认共 3 个工作包",
+    "planReqId": "需求 R-11",
+    "planButtons": [
+      "编辑方案",
+      "确认并开始",
+      "放弃"
+    ],
+    "planActionPosition": "sticky",
+    "planActionBox": {
+      "x": 1020,
+      "y": 1170,
+      "width": 361,
+      "height": 72,
+      "top": 1170,
+      "bottom": 1242
+    },
+    "planBox": {
+      "x": 1005,
+      "y": 1155,
+      "width": 391,
+      "height": 1810,
+      "top": 1155,
+      "bottom": 2965
+    },
+    "planOverviewAvatars": 2,
+    "planBoxTagTexts": [
+      "协作框：绘野 · 界面设计师",
+      "协作框：绘野 · 界面设计师",
+      "协作框：阿构 · 系统工程师"
+    ],
+    "planBoxTagAvatars": 3,
+    "planTaskCount": 3,
+    "planTouches": [
+      "client/styles.js",
+      "client/identity.js",
+      "client/main.jsx",
+      "client/styles.js",
+      "scripts/verify-dock-preview.mjs"
+    ],
+    "planAlignment": true,
+    "planAlignmentText": "开工前账本对齐已有工作T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」 · 协作框 BX-1「DSH多工程AI协作工作台」 · 结论：完成账本模型与 Markdown 同步 · 改动：host/ledger.js、host/engine.js文件归属host/engine.js（engine） → 协作框 BX-1「DSH多工程AI协作工作台」 / 任务 T-27（账本接入会话与验收流程）去重说明可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26 的改动文件 host/engine.js 重叠；请先查看账本确认是否重复 · history:T-26:host/engine.js",
+    "planOverlapBoxes": 1,
+    "planOverlapText": "影响范围重叠（1 项）#pt-1「落地设计令牌与派生身份」与 #pt-2「重做管家对话 Dock 与拆解方案确认卡」均影响 client/styles.js，存在任务影响范围重叠允许重叠（我已确认这些任务/协作框影响同一文件/模块） 可能重复，先看账本（1 项）可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」的改动文件 host/engine.js 重叠已核实非重复，继续确认",
+    "planConfirmText": "确认并开始",
+    "planConfirmDisabledBefore": true,
+    "planConfirmDisabledAfter": false,
+    "planConfirmDisabledNow": false,
+    "planOverlapChecks": 2,
+    "planOverlapChecked": 2,
+    "planDescOpen": 0,
+    "planCriteriaLists": 0,
+    "planToggleAllText": "全部展开",
+    "planScrollWidth": 389,
+    "planClientWidth": 389,
+    "planOverflow": false,
+    "planActionOverflow": false,
+    "planActionInside": true,
+    "attachItems": 2,
+    "attachImages": 1,
+    "attachFiles": 1,
+    "attachNames": [
+      "T-39-验收记录.md"
+    ],
+    "attachImageTitle": "T-39 验收截图.png",
+    "attachRailLabel": "待发送附件",
+    "attachImageSrcPrefix": "blob:",
+    "attachError": 0,
+    "plusBtnIcon": true,
+    "plusMenuText": "文件",
+    "plusMenuIcon": 1,
+    "plusMenuOpen": true,
+    "lightboxOpen": false,
+    "lightboxSrcPrefix": "",
+    "lightboxAlt": "",
+    "lightboxClose": false,
+    "slotCalls": [
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      }
+    ],
+    "slotNames": [
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools"
+    ],
+    "slotKeys": [
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ]
+    ],
+    "slotSuggestionText": "建议：先看账本对齐，再确认分工",
+    "slotSuggestionButton": true,
+    "slotToolsText": "润色提示词 / 技能",
+    "slotToolButtons": [
+      "润色",
+      "提示词 / 技能"
+    ],
+    "slotSuggestionClicks": 1,
+    "slotToolClicks": 1,
+    "suggestionAboveInput": true,
+    "toolsBelowInput": true,
+    "sendButtonText": "回复管家",
+    "askProgressButtonText": "询问进度",
+    "composerHint": "分工确认与验收必须由你操作",
+    "composerTextPresent": true,
+    "dockInputRect": {
+      "x": 991,
+      "y": 590,
+      "width": 419,
+      "height": 268,
+      "top": 590,
+      "bottom": 858
+    },
+    "dockRectWidth": 420,
+    "dockScrollTop": 0,
+    "dockScrollHeight": 2724,
+    "dockScrollClientHeight": 335,
+    "composerVisible": true,
+    "planTop": 1155,
+    "msgOverflow": 0,
+    "composerOverflow": false,
+    "rootPresent": true
+  },
+  "dock-lightbox-1440": {
+    "width": 1410,
+    "height": 858,
+    "docScrollWidth": 1410,
+    "docClientWidth": 1410,
+    "bodyScrollWidth": 1410,
+    "dockParam": "top",
+    "plus": false,
+    "lightbox": true,
+    "send": false,
+    "dockHead": "阿衡团队管家空闲原生会话⟩",
+    "dockCloseLabel": "收起管家对话框",
+    "dockRect": {
+      "x": 990,
+      "y": 206,
+      "width": 420,
+      "height": 652,
+      "top": 206,
+      "bottom": 858
+    },
+    "dockClosed": false,
+    "dockHeadCircles": 1,
+    "alertHeads": [
+      "阿衡提醒进度提示"
+    ],
+    "alertText": "阿衡提醒进度提示T-35「团队化 UI 视觉回归」合并冲突：client/main.jsx 有未合并改动，分支与 worktree 已保留。查看任务知道了",
+    "alertButtons": [
+      "查看任务",
+      "知道了"
+    ],
+    "alertHasEmoji": false,
+    "msgCount": 4,
+    "assistantMsgs": 2,
+    "userMsgs": 2,
+    "assistantAvatars": 2,
+    "assistantRoles": [
+      "阿衡团队管家· 12-28 12:19",
+      "阿衡团队管家· 12-28 12:21"
+    ],
+    "assistantBubbles": 2,
+    "userBubbles": 2,
+    "userBubbleBg": "rgb(32, 36, 45)",
+    "assistantBubbleBg": "rgb(24, 27, 34)",
+    "chatFiles": 2,
+    "chatFileNames": [
+      "R-12-需求补充.md",
+      "账本对齐说明.md"
+    ],
+    "questionCount": 1,
+    "questionHead": "阿衡团队管家阿衡想确认一件事Q-1",
+    "questionIdentity": 1,
+    "questionTitle": "阿衡想确认一件事",
+    "questionOptions": [
+      "优先保证 R-7 层级完整",
+      "优先压缩高度"
+    ],
+    "questionTextarea": true,
+    "questionReplyButton": true,
+    "planPresent": true,
+    "planByline": "由 阿衡 · 团队管家 整理确认前只是草稿",
+    "planHead": "分工方案 PL-10待确认共 3 个工作包",
+    "planReqId": "需求 R-11",
+    "planButtons": [
+      "编辑方案",
+      "确认并开始",
+      "放弃"
+    ],
+    "planActionPosition": "sticky",
+    "planActionBox": {
+      "x": 1020,
+      "y": 1170,
+      "width": 361,
+      "height": 72,
+      "top": 1170,
+      "bottom": 1242
+    },
+    "planBox": {
+      "x": 1005,
+      "y": 1155,
+      "width": 391,
+      "height": 1810,
+      "top": 1155,
+      "bottom": 2965
+    },
+    "planOverviewAvatars": 2,
+    "planBoxTagTexts": [
+      "协作框：绘野 · 界面设计师",
+      "协作框：绘野 · 界面设计师",
+      "协作框：阿构 · 系统工程师"
+    ],
+    "planBoxTagAvatars": 3,
+    "planTaskCount": 3,
+    "planTouches": [
+      "client/styles.js",
+      "client/identity.js",
+      "client/main.jsx",
+      "client/styles.js",
+      "scripts/verify-dock-preview.mjs"
+    ],
+    "planAlignment": true,
+    "planAlignmentText": "开工前账本对齐已有工作T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」 · 协作框 BX-1「DSH多工程AI协作工作台」 · 结论：完成账本模型与 Markdown 同步 · 改动：host/ledger.js、host/engine.js文件归属host/engine.js（engine） → 协作框 BX-1「DSH多工程AI协作工作台」 / 任务 T-27（账本接入会话与验收流程）去重说明可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26 的改动文件 host/engine.js 重叠；请先查看账本确认是否重复 · history:T-26:host/engine.js",
+    "planOverlapBoxes": 1,
+    "planOverlapText": "影响范围重叠（1 项）#pt-1「落地设计令牌与派生身份」与 #pt-2「重做管家对话 Dock 与拆解方案确认卡」均影响 client/styles.js，存在任务影响范围重叠允许重叠（我已确认这些任务/协作框影响同一文件/模块） 可能重复，先看账本（1 项）可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」的改动文件 host/engine.js 重叠已核实非重复，继续确认",
+    "planConfirmText": "确认并开始",
+    "planConfirmDisabledBefore": true,
+    "planConfirmDisabledAfter": false,
+    "planConfirmDisabledNow": false,
+    "planOverlapChecks": 2,
+    "planOverlapChecked": 2,
+    "planDescOpen": 0,
+    "planCriteriaLists": 0,
+    "planToggleAllText": "全部展开",
+    "planScrollWidth": 389,
+    "planClientWidth": 389,
+    "planOverflow": false,
+    "planActionOverflow": false,
+    "planActionInside": true,
+    "attachItems": 2,
+    "attachImages": 1,
+    "attachFiles": 1,
+    "attachNames": [
+      "T-39-验收记录.md"
+    ],
+    "attachImageTitle": "T-39 验收截图.png",
+    "attachRailLabel": "待发送附件",
+    "attachImageSrcPrefix": "blob:",
+    "attachError": 0,
+    "plusBtnIcon": true,
+    "plusMenuText": "",
+    "plusMenuIcon": 0,
+    "plusMenuOpen": false,
+    "lightboxOpen": true,
+    "lightboxSrcPrefix": "blob:",
+    "lightboxAlt": "T-39 验收截图.png",
+    "lightboxClose": true,
+    "slotCalls": [
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      }
+    ],
+    "slotNames": [
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools"
+    ],
+    "slotKeys": [
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ]
+    ],
+    "slotSuggestionText": "建议：先看账本对齐，再确认分工",
+    "slotSuggestionButton": true,
+    "slotToolsText": "润色提示词 / 技能",
+    "slotToolButtons": [
+      "润色",
+      "提示词 / 技能"
+    ],
+    "slotSuggestionClicks": 1,
+    "slotToolClicks": 1,
+    "suggestionAboveInput": true,
+    "toolsBelowInput": true,
+    "sendButtonText": "回复管家",
+    "askProgressButtonText": "询问进度",
+    "composerHint": "分工确认与验收必须由你操作",
+    "composerTextPresent": true,
+    "dockInputRect": {
+      "x": 991,
+      "y": 590,
+      "width": 419,
+      "height": 268,
+      "top": 590,
+      "bottom": 858
+    },
+    "dockRectWidth": 420,
+    "dockScrollTop": 0,
+    "dockScrollHeight": 2724,
+    "dockScrollClientHeight": 335,
+    "composerVisible": true,
+    "planTop": 1155,
+    "msgOverflow": 0,
+    "composerOverflow": false,
+    "rootPresent": true
+  },
+  "dock-send": {
+    "width": 1410,
+    "height": 858,
+    "docScrollWidth": 1410,
+    "docClientWidth": 1410,
+    "bodyScrollWidth": 1410,
+    "dockParam": "top",
+    "plus": false,
+    "lightbox": false,
+    "send": true,
+    "dockHead": "阿衡团队管家空闲原生会话⟩",
+    "dockCloseLabel": "收起管家对话框",
+    "dockRect": {
+      "x": 990,
+      "y": 206,
+      "width": 420,
+      "height": 652,
+      "top": 206,
+      "bottom": 858
+    },
+    "dockClosed": false,
+    "dockHeadCircles": 1,
+    "alertHeads": [
+      "阿衡提醒进度提示"
+    ],
+    "alertText": "阿衡提醒进度提示T-35「团队化 UI 视觉回归」合并冲突：client/main.jsx 有未合并改动，分支与 worktree 已保留。查看任务知道了",
+    "alertButtons": [
+      "查看任务",
+      "知道了"
+    ],
+    "alertHasEmoji": false,
+    "msgCount": 4,
+    "assistantMsgs": 2,
+    "userMsgs": 2,
+    "assistantAvatars": 2,
+    "assistantRoles": [
+      "阿衡团队管家· 12-28 12:19",
+      "阿衡团队管家· 12-28 12:21"
+    ],
+    "assistantBubbles": 2,
+    "userBubbles": 2,
+    "userBubbleBg": "rgb(32, 36, 45)",
+    "assistantBubbleBg": "rgb(24, 27, 34)",
+    "chatFiles": 2,
+    "chatFileNames": [
+      "R-12-需求补充.md",
+      "账本对齐说明.md"
+    ],
+    "questionCount": 1,
+    "questionHead": "阿衡团队管家阿衡想确认一件事Q-1",
+    "questionIdentity": 1,
+    "questionTitle": "阿衡想确认一件事",
+    "questionOptions": [
+      "优先保证 R-7 层级完整",
+      "优先压缩高度"
+    ],
+    "questionTextarea": true,
+    "questionReplyButton": true,
+    "planPresent": true,
+    "planByline": "由 阿衡 · 团队管家 整理确认前只是草稿",
+    "planHead": "分工方案 PL-10待确认共 3 个工作包",
+    "planReqId": "需求 R-11",
+    "planButtons": [
+      "编辑方案",
+      "确认并开始",
+      "放弃"
+    ],
+    "planActionPosition": "sticky",
+    "planActionBox": {
+      "x": 1020,
+      "y": 1170,
+      "width": 361,
+      "height": 72,
+      "top": 1170,
+      "bottom": 1242
+    },
+    "planBox": {
+      "x": 1005,
+      "y": 1155,
+      "width": 391,
+      "height": 1810,
+      "top": 1155,
+      "bottom": 2965
+    },
+    "planOverviewAvatars": 2,
+    "planBoxTagTexts": [
+      "协作框：绘野 · 界面设计师",
+      "协作框：绘野 · 界面设计师",
+      "协作框：阿构 · 系统工程师"
+    ],
+    "planBoxTagAvatars": 3,
+    "planTaskCount": 3,
+    "planTouches": [
+      "client/styles.js",
+      "client/identity.js",
+      "client/main.jsx",
+      "client/styles.js",
+      "scripts/verify-dock-preview.mjs"
+    ],
+    "planAlignment": true,
+    "planAlignmentText": "开工前账本对齐已有工作T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」 · 协作框 BX-1「DSH多工程AI协作工作台」 · 结论：完成账本模型与 Markdown 同步 · 改动：host/ledger.js、host/engine.js文件归属host/engine.js（engine） → 协作框 BX-1「DSH多工程AI协作工作台」 / 任务 T-27（账本接入会话与验收流程）去重说明可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26 的改动文件 host/engine.js 重叠；请先查看账本确认是否重复 · history:T-26:host/engine.js",
+    "planOverlapBoxes": 1,
+    "planOverlapText": "影响范围重叠（1 项）#pt-1「落地设计令牌与派生身份」与 #pt-2「重做管家对话 Dock 与拆解方案确认卡」均影响 client/styles.js，存在任务影响范围重叠允许重叠（我已确认这些任务/协作框影响同一文件/模块） 可能重复，先看账本（1 项）可能重复，先看账本：#pt-2「重做管家对话 Dock 与拆解方案确认卡」影响 host/engine.js，与历史已合入任务 T-26「实现协作框交接账本的数据模型、持久化与仓库文档同步」的改动文件 host/engine.js 重叠已核实非重复，继续确认",
+    "planConfirmText": "确认并开始",
+    "planConfirmDisabledBefore": true,
+    "planConfirmDisabledAfter": false,
+    "planConfirmDisabledNow": false,
+    "planOverlapChecks": 2,
+    "planOverlapChecked": 2,
+    "planDescOpen": 0,
+    "planCriteriaLists": 0,
+    "planToggleAllText": "全部展开",
+    "planScrollWidth": 389,
+    "planClientWidth": 389,
+    "planOverflow": false,
+    "planActionOverflow": false,
+    "planActionInside": true,
+    "attachItems": 2,
+    "attachImages": 1,
+    "attachFiles": 1,
+    "attachNames": [
+      "T-39-验收记录.md"
+    ],
+    "attachImageTitle": "T-39 验收截图.png",
+    "attachRailLabel": "待发送附件",
+    "attachImageSrcPrefix": "blob:",
+    "attachError": 0,
+    "plusBtnIcon": true,
+    "plusMenuText": "",
+    "plusMenuIcon": 0,
+    "plusMenuOpen": false,
+    "lightboxOpen": false,
+    "lightboxSrcPrefix": "",
+    "lightboxAlt": "",
+    "lightboxClose": false,
+    "slotCalls": [
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.suggestions",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      },
+      {
+        "name": "collab.stewardComposer.tools",
+        "keys": [
+          "sessionId",
+          "inputActions",
+          "useInput",
+          "api"
+        ]
+      }
+    ],
+    "slotNames": [
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools",
+      "collab.stewardComposer.suggestions",
+      "collab.stewardComposer.tools"
+    ],
+    "slotKeys": [
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ],
+      [
+        "sessionId",
+        "inputActions",
+        "useInput",
+        "api"
+      ]
+    ],
+    "slotSuggestionText": "建议：先看账本对齐，再确认分工",
+    "slotSuggestionButton": true,
+    "slotToolsText": "润色提示词 / 技能",
+    "slotToolButtons": [
+      "润色",
+      "提示词 / 技能"
+    ],
+    "slotSuggestionClicks": 1,
+    "slotToolClicks": 1,
+    "suggestionAboveInput": true,
+    "toolsBelowInput": true,
+    "sendButtonText": "回复管家",
+    "askProgressButtonText": "询问进度",
+    "composerHint": "分工确认与验收必须由你操作",
+    "composerTextPresent": true,
+    "dockInputRect": {
+      "x": 991,
+      "y": 590,
+      "width": 419,
+      "height": 268,
+      "top": 590,
+      "bottom": 858
+    },
+    "dockRectWidth": 420,
+    "dockScrollTop": 0,
+    "dockScrollHeight": 2724,
+    "dockScrollClientHeight": 335,
+    "composerVisible": true,
+    "planTop": 1155,
+    "msgOverflow": 0,
+    "composerOverflow": false,
+    "rootPresent": true,
+    "sendCall": {
+      "action": "submitRequirement",
+      "projectId": "P-3",
+      "text": "补充验收截图与记录，请按 R-11 继续推进。",
+      "attachments": [
+        {
+          "receiptId": "rcpt-1",
+          "kind": "image",
+          "name": "T-39 验收截图.png",
+          "bytes": 14724,
+          "imageRef": {
+            "attachmentId": "img-1",
+            "name": "T-39 验收截图.png"
+          }
+        },
+        {
+          "receiptId": "rcpt-2",
+          "kind": "file",
+          "name": "T-39-验收记录.md",
+          "bytes": 60,
+          "fileRef": {
+            "attachmentId": "file-2",
+            "name": "T-39-验收记录.md"
+          }
+        }
+      ]
+    },
+    "sendTextAfter": "",
+    "attachItemsAfterSend": 0,
+    "railAfterSend": false,
+    "toastAfterSend": "需求 R-12 已提交给管家"
+  }
+}

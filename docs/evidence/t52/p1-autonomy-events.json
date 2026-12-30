@@ -1,0 +1,822 @@
+{
+  "tasks": [
+    {
+      "id": "T-1",
+      "title": "R19 历史工作包",
+      "status": "done",
+      "autoAccepted": false,
+      "events": []
+    },
+    {
+      "id": "T-2",
+      "title": "R19 时间门工作包",
+      "status": "done",
+      "autoAccepted": true,
+      "events": [
+        {
+          "id": "P-13-E26",
+          "taskId": "T-2",
+          "type": "task_dispatched",
+          "actor": "steward",
+          "fromStatus": "ready",
+          "toStatus": "running",
+          "message": "派发任务到协作框「真实自主协作框」",
+          "payload": {
+            "boxId": "BX-1",
+            "boxName": "真实自主协作框",
+            "sessionId": "session-5936e46d-d1d7-4588-ae3f-0dc9ea04cb11",
+            "attempt": 1,
+            "retry": false,
+            "retryCount": 0,
+            "reworkRound": 0,
+            "branch": "",
+            "worktreePath": "",
+            "auto": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "task=T-2 属于里程碑「R19-M-Auto」，开始时间 2026-12-28T12:49 已到；依赖满足且协作框可用，自动派发",
+              "taskId": "T-2"
+            }
+          },
+          "createdAt": "2026-12-28T04:49:00.026Z"
+        },
+        {
+          "id": "P-13-E28",
+          "taskId": "T-2",
+          "type": "acceptance_started",
+          "actor": "system",
+          "fromStatus": null,
+          "toStatus": null,
+          "message": "自主模式自动开始验收（里程碑「R19-M-Auto」已到开始时间）",
+          "payload": {
+            "auto": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "task=T-2 属于里程碑「R19-M-Auto」，开始时间 2026-12-28T12:49 已到；自动验收",
+              "taskId": "T-2"
+            }
+          },
+          "createdAt": "2026-12-28T04:49:02.312Z"
+        },
+        {
+          "id": "P-13-E29",
+          "taskId": "T-2",
+          "type": "task_accepted",
+          "actor": "system",
+          "fromStatus": "review",
+          "toStatus": "done",
+          "message": "自主模式自动验收通过（里程碑「R19-M-Auto」已到开始时间）",
+          "payload": {
+            "comment": "自主模式自动验收（里程碑「R19-M-Auto」已到开始时间）",
+            "merged": false,
+            "commit": "",
+            "auto": true,
+            "autoAcceptedAt": "2026-12-28T04:49:02.312Z",
+            "autoByAutonomy": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "task=T-2 属于里程碑「R19-M-Auto」，开始时间 2026-12-28T12:49 已到；自动验收",
+              "taskId": "T-2"
+            }
+          },
+          "createdAt": "2026-12-28T04:49:02.312Z"
+        }
+      ]
+    },
+    {
+      "id": "T-3",
+      "title": "R19 自主审批工作包",
+      "status": "done",
+      "autoAccepted": true,
+      "events": [
+        {
+          "id": "P-13-E19",
+          "taskId": "T-3",
+          "type": "task_created",
+          "actor": "system",
+          "fromStatus": null,
+          "toStatus": "todo",
+          "message": "自主模式自动确认拆解方案 PL-1，创建任务",
+          "payload": {
+            "planId": "PL-1",
+            "touches": [
+              "host/shared.js"
+            ],
+            "auto": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "plan=PL-1 所有任务均属于已到开始时间的自主里程碑; plan=PL-1 自动确认",
+              "planId": "PL-1"
+            }
+          },
+          "createdAt": "2026-12-28T04:49:00.026Z"
+        },
+        {
+          "id": "P-13-E24",
+          "taskId": "T-3",
+          "type": "gate2_confirmed",
+          "actor": "system",
+          "fromStatus": null,
+          "toStatus": null,
+          "message": "自主模式自动确认开工（里程碑「R19-M-Auto」已到开始时间）",
+          "payload": {
+            "auto": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "gate2 自动通过：里程碑「R19-M-Auto」开始时间 2026-12-28T12:49 已到",
+              "taskId": "T-3"
+            },
+            "allowOverlap": true,
+            "allowDuplicate": true,
+            "overlapInternal": 0,
+            "overlapExternal": 1
+          },
+          "createdAt": "2026-12-28T04:49:00.026Z"
+        },
+        {
+          "id": "P-13-E30",
+          "taskId": "T-3",
+          "type": "task_dispatched",
+          "actor": "steward",
+          "fromStatus": "ready",
+          "toStatus": "running",
+          "message": "派发任务到协作框「真实自主协作框」",
+          "payload": {
+            "boxId": "BX-1",
+            "boxName": "真实自主协作框",
+            "sessionId": "session-5936e46d-d1d7-4588-ae3f-0dc9ea04cb11",
+            "attempt": 1,
+            "retry": false,
+            "retryCount": 0,
+            "reworkRound": 0,
+            "branch": "",
+            "worktreePath": "",
+            "auto": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "task=T-3 属于里程碑「R19-M-Auto」，开始时间 2026-12-28T12:49 已到；依赖满足且协作框可用，自动派发",
+              "taskId": "T-3"
+            }
+          },
+          "createdAt": "2026-12-28T04:49:02.319Z"
+        },
+        {
+          "id": "P-13-E31",
+          "taskId": "T-3",
+          "type": "autonomy_approval_allowed",
+          "actor": "system",
+          "fromStatus": null,
+          "toStatus": null,
+          "message": "自主模式自动放行协作框会话审批：pwsh（里程碑「R19-M-Auto」已到开始时间）",
+          "payload": {
+            "auto": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "task=T-3 属于里程碑「R19-M-Auto」，开始时间 2026-12-28T12:49 已到；审批自动放行（等价用户点允许）",
+              "taskId": "T-3"
+            },
+            "approval": {
+              "sessionId": "session-5936e46d-d1d7-4588-ae3f-0dc9ea04cb11",
+              "boxId": "BX-1",
+              "toolName": "pwsh",
+              "callId": "call_00_fSIl5bOzyvp5Bq1vO6Op9856",
+              "reason": "escalate sandbox to danger-full-access: R19 自主审批放行真实验证：写入工程外临时文件",
+              "requestId": ""
+            },
+            "auditId": "AU-8"
+          },
+          "createdAt": "2026-12-28T04:49:04.193Z"
+        },
+        {
+          "id": "P-13-E33",
+          "taskId": "T-3",
+          "type": "acceptance_started",
+          "actor": "system",
+          "fromStatus": null,
+          "toStatus": null,
+          "message": "自主模式自动开始验收（里程碑「R19-M-Auto」已到开始时间）",
+          "payload": {
+            "auto": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "task=T-3 属于里程碑「R19-M-Auto」，开始时间 2026-12-28T12:49 已到；自动验收",
+              "taskId": "T-3"
+            }
+          },
+          "createdAt": "2026-12-28T04:49:06.856Z"
+        },
+        {
+          "id": "P-13-E34",
+          "taskId": "T-3",
+          "type": "task_accepted",
+          "actor": "system",
+          "fromStatus": "review",
+          "toStatus": "done",
+          "message": "自主模式自动验收通过（里程碑「R19-M-Auto」已到开始时间）",
+          "payload": {
+            "comment": "自主模式自动验收（里程碑「R19-M-Auto」已到开始时间）",
+            "merged": false,
+            "commit": "",
+            "auto": true,
+            "autoAcceptedAt": "2026-12-28T04:49:06.856Z",
+            "autoByAutonomy": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "task=T-3 属于里程碑「R19-M-Auto」，开始时间 2026-12-28T12:49 已到；自动验收",
+              "taskId": "T-3"
+            }
+          },
+          "createdAt": "2026-12-28T04:49:06.856Z"
+        }
+      ]
+    },
+    {
+      "id": "T-4",
+      "title": "R19 自动回复工作包",
+      "status": "done",
+      "autoAccepted": true,
+      "events": [
+        {
+          "id": "P-13-E20",
+          "taskId": "T-4",
+          "type": "task_created",
+          "actor": "system",
+          "fromStatus": null,
+          "toStatus": "todo",
+          "message": "自主模式自动确认拆解方案 PL-1，创建任务",
+          "payload": {
+            "planId": "PL-1",
+            "touches": [
+              "host/answer.js"
+            ],
+            "auto": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "plan=PL-1 所有任务均属于已到开始时间的自主里程碑; plan=PL-1 自动确认",
+              "planId": "PL-1"
+            }
+          },
+          "createdAt": "2026-12-28T04:49:00.026Z"
+        },
+        {
+          "id": "P-13-E36",
+          "taskId": "T-4",
+          "type": "gate2_confirmed",
+          "actor": "system",
+          "fromStatus": null,
+          "toStatus": null,
+          "message": "自主模式自动确认开工（里程碑「R19-M-Auto」已到开始时间）",
+          "payload": {
+            "auto": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "gate2 自动通过：里程碑「R19-M-Auto」开始时间 2026-12-28T12:49 已到",
+              "taskId": "T-4"
+            },
+            "allowOverlap": true,
+            "allowDuplicate": true,
+            "overlapInternal": 0,
+            "overlapExternal": 0
+          },
+          "createdAt": "2026-12-28T04:49:06.863Z"
+        },
+        {
+          "id": "P-13-E37",
+          "taskId": "T-4",
+          "type": "task_dispatched",
+          "actor": "steward",
+          "fromStatus": "ready",
+          "toStatus": "running",
+          "message": "派发任务到协作框「真实自主协作框」",
+          "payload": {
+            "boxId": "BX-1",
+            "boxName": "真实自主协作框",
+            "sessionId": "session-5936e46d-d1d7-4588-ae3f-0dc9ea04cb11",
+            "attempt": 1,
+            "retry": false,
+            "retryCount": 0,
+            "reworkRound": 0,
+            "branch": "",
+            "worktreePath": "",
+            "auto": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "task=T-4 属于里程碑「R19-M-Auto」，开始时间 2026-12-28T12:49 已到；依赖满足且协作框可用，自动派发",
+              "taskId": "T-4"
+            }
+          },
+          "createdAt": "2026-12-28T04:49:06.863Z"
+        },
+        {
+          "id": "P-13-E39",
+          "taskId": "T-4",
+          "type": "task_unblocked",
+          "actor": "system",
+          "fromStatus": "blocked",
+          "toStatus": "ready",
+          "message": "自主模式自动裁决协作框问题（第 1 次）：自主模式自动裁决：请依据当前已授权分工、任务验收口径与现有方案自行决定并继续；如无法确定，请在回报中说明无法自动解决的具体阻塞点。",
+          "payload": {
+            "questionId": "Q-1",
+            "answer": "自主模式自动裁决：请依据当前已授权分工、任务验收口径与现有方案自行决定并继续；如无法确定，请在回报中说明无法自动解决的具体阻塞点。",
+            "auto": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "task=T-4 属于里程碑「R19-M-Auto」，开始时间 2026-12-28T12:49 已到；协作框 needs_input 自动裁决; question=Q-1",
+              "taskId": "T-4"
+            }
+          },
+          "createdAt": "2026-12-28T04:49:08.615Z"
+        },
+        {
+          "id": "P-13-E41",
+          "taskId": "T-4",
+          "type": "task_dispatched",
+          "actor": "steward",
+          "fromStatus": "ready",
+          "toStatus": "running",
+          "message": "返工第 0 轮派发到协作框「真实自主协作框」",
+          "payload": {
+            "boxId": "BX-1",
+            "boxName": "真实自主协作框",
+            "sessionId": "session-5936e46d-d1d7-4588-ae3f-0dc9ea04cb11",
+            "attempt": 2,
+            "retry": false,
+            "retryCount": 0,
+            "reworkRound": 0,
+            "branch": "",
+            "worktreePath": "",
+            "auto": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "task=T-4 属于里程碑「R19-M-Auto」，开始时间 2026-12-28T12:49 已到；依赖满足且协作框可用，自动派发",
+              "taskId": "T-4"
+            }
+          },
+          "createdAt": "2026-12-28T04:49:08.615Z"
+        },
+        {
+          "id": "P-13-E42",
+          "taskId": "T-4",
+          "type": "rework_dispatched",
+          "actor": "steward",
+          "fromStatus": null,
+          "toStatus": null,
+          "message": "自主模式携带自动裁决重新派发（第 1 次）：自主模式自动裁决：请依据当前已授权分工、任务验收口径与现有方案自行决定并继续；如无法确定，请在回报中说明无法自动解决的具体阻塞点。",
+          "payload": {
+            "round": 0,
+            "feedback": "自主模式自动裁决：请依据当前已授权分工、任务验收口径与现有方案自行决定并继续；如无法确定，请在回报中说明无法自动解决的具体阻塞点。",
+            "auto": true
+          },
+          "createdAt": "2026-12-28T04:49:08.615Z"
+        },
+        {
+          "id": "P-13-E44",
+          "taskId": "T-4",
+          "type": "acceptance_started",
+          "actor": "system",
+          "fromStatus": null,
+          "toStatus": null,
+          "message": "自主模式自动开始验收（里程碑「R19-M-Auto」已到开始时间）",
+          "payload": {
+            "auto": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "task=T-4 属于里程碑「R19-M-Auto」，开始时间 2026-12-28T12:49 已到；自动验收",
+              "taskId": "T-4"
+            }
+          },
+          "createdAt": "2026-12-28T04:49:12.738Z"
+        },
+        {
+          "id": "P-13-E45",
+          "taskId": "T-4",
+          "type": "task_accepted",
+          "actor": "system",
+          "fromStatus": "review",
+          "toStatus": "done",
+          "message": "自主模式自动验收通过（里程碑「R19-M-Auto」已到开始时间）",
+          "payload": {
+            "comment": "自主模式自动验收（里程碑「R19-M-Auto」已到开始时间）",
+            "merged": false,
+            "commit": "",
+            "auto": true,
+            "autoAcceptedAt": "2026-12-28T04:49:12.738Z",
+            "autoByAutonomy": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "task=T-4 属于里程碑「R19-M-Auto」，开始时间 2026-12-28T12:49 已到；自动验收",
+              "taskId": "T-4"
+            }
+          },
+          "createdAt": "2026-12-28T04:49:12.738Z"
+        }
+      ]
+    },
+    {
+      "id": "T-5",
+      "title": "R19 清空开始时间停止自主任务",
+      "status": "done",
+      "autoAccepted": false,
+      "events": [
+        {
+          "id": "P-13-E48",
+          "taskId": "T-5",
+          "type": "gate2_confirmed",
+          "actor": "system",
+          "fromStatus": null,
+          "toStatus": null,
+          "message": "自主模式自动确认开工（里程碑「R19-M-Auto」已到开始时间）",
+          "payload": {
+            "auto": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "gate2 自动通过：里程碑「R19-M-Auto」开始时间 2026-12-28T12:49 已到",
+              "taskId": "T-5"
+            },
+            "allowOverlap": true,
+            "allowDuplicate": true,
+            "overlapInternal": 0,
+            "overlapExternal": 0
+          },
+          "createdAt": "2026-12-28T04:49:19.415Z"
+        },
+        {
+          "id": "P-13-E49",
+          "taskId": "T-5",
+          "type": "task_dispatched",
+          "actor": "steward",
+          "fromStatus": "ready",
+          "toStatus": "running",
+          "message": "派发任务到协作框「真实自主协作框」",
+          "payload": {
+            "boxId": "BX-1",
+            "boxName": "真实自主协作框",
+            "sessionId": "session-5936e46d-d1d7-4588-ae3f-0dc9ea04cb11",
+            "attempt": 1,
+            "retry": false,
+            "retryCount": 0,
+            "reworkRound": 0,
+            "branch": "",
+            "worktreePath": "",
+            "auto": true,
+            "autonomy": {
+              "auto": true,
+              "autonomous": true,
+              "milestoneId": "M-1",
+              "milestoneName": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49",
+              "milestones": [
+                {
+                  "id": "M-1",
+                  "name": "R19-M-Auto",
+                  "startAt": "2026-12-28T12:49"
+                }
+              ],
+              "basis": "task=T-5 属于里程碑「R19-M-Auto」，开始时间 2026-12-28T12:49 已到；依赖满足且协作框可用，自动派发",
+              "taskId": "T-5"
+            }
+          },
+          "createdAt": "2026-12-28T04:49:19.415Z"
+        }
+      ]
+    },
+    {
+      "id": "T-6",
+      "title": "R19 清空后范围外任务",
+      "status": "ready",
+      "autoAccepted": false,
+      "events": []
+    }
+  ],
+  "overlapEvents": [
+    {
+      "id": "P-13-PE21",
+      "projectId": "P-13",
+      "requirementId": "R-1",
+      "type": "plan_confirmed",
+      "actor": "system",
+      "message": "自主模式自动确认拆解方案 PL-1，创建 2 条任务（允许重叠=true，已核实重复继续=true）",
+      "payload": {
+        "planId": "PL-1",
+        "startConfirmMode": "task",
+        "overlapInternal": 0,
+        "overlapExternal": 1,
+        "allowOverlap": true,
+        "allowDuplicate": true,
+        "auto": true,
+        "autonomy": {
+          "auto": true,
+          "autonomous": true,
+          "milestoneId": "M-1",
+          "milestoneName": "R19-M-Auto",
+          "startAt": "2026-12-28T12:49",
+          "milestones": [
+            {
+              "id": "M-1",
+              "name": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49"
+            }
+          ],
+          "basis": "plan=PL-1 所有任务均属于已到开始时间的自主里程碑; plan=PL-1 自动确认",
+          "planId": "PL-1"
+        }
+      },
+      "createdAt": "2026-12-28T04:49:00.026Z"
+    },
+    {
+      "id": "P-13-PE22",
+      "projectId": "P-13",
+      "requirementId": "R-1",
+      "type": "overlap_acknowledged",
+      "actor": "system",
+      "message": "方案 PL-1 自主模式自动确认时自动放行重叠：内部影响范围 0 项、历史/账本可能重复 1 项（允许重叠=true，已核实重复继续=true）",
+      "payload": {
+        "planId": "PL-1",
+        "allowOverlap": true,
+        "allowDuplicate": true,
+        "internal": [],
+        "external": [
+          {
+            "touch": "host/shared.js",
+            "task": {
+              "kind": "plan",
+              "key": "pt-1",
+              "label": "#pt-1",
+              "title": "R19 自主审批工作包",
+              "boxId": "BX-1",
+              "boxName": "真实自主协作框"
+            },
+            "kind": "history",
+            "reference": {
+              "taskId": "T-1",
+              "title": "R19 历史工作包",
+              "boxId": "BX-1",
+              "boxName": "真实自主协作框",
+              "file": "host/shared.js"
+            },
+            "message": "可能重复，先看账本：#pt-1「R19 自主审批工作包」影响 host/shared.js，与历史已合入任务 T-1「R19 历史工作包」（BX-1「真实自主协作框」）的改动文件 host/shared.js 重叠"
+          }
+        ],
+        "auto": true,
+        "autonomy": {
+          "auto": true,
+          "autonomous": true,
+          "milestoneId": "M-1",
+          "milestoneName": "R19-M-Auto",
+          "startAt": "2026-12-28T12:49",
+          "milestones": [
+            {
+              "id": "M-1",
+              "name": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49"
+            }
+          ],
+          "basis": "plan=PL-1 所有任务均属于已到开始时间的自主里程碑; plan=PL-1 自动确认",
+          "planId": "PL-1"
+        }
+      },
+      "createdAt": "2026-12-28T04:49:00.026Z"
+    },
+    {
+      "id": "P-13-PE25",
+      "projectId": "P-13",
+      "requirementId": "R-1",
+      "type": "overlap_acknowledged",
+      "actor": "system",
+      "message": "任务 T-3 自主模式自动确认开工时自动放行重叠：内部影响范围 0 项、历史/账本可能重复 1 项（允许重叠=true，已核实重复继续=true）",
+      "payload": {
+        "taskId": "T-3",
+        "allowOverlap": true,
+        "allowDuplicate": true,
+        "internal": [],
+        "external": [
+          {
+            "touch": "host/shared.js",
+            "task": {
+              "kind": "task",
+              "key": "T-3",
+              "label": "T-3",
+              "title": "R19 自主审批工作包",
+              "boxId": "BX-1",
+              "boxName": "真实自主协作框"
+            },
+            "kind": "history",
+            "reference": {
+              "taskId": "T-1",
+              "title": "R19 历史工作包",
+              "boxId": "BX-1",
+              "boxName": "真实自主协作框",
+              "file": "host/shared.js"
+            },
+            "message": "可能重复，先看账本：T-3「R19 自主审批工作包」影响 host/shared.js，与历史已合入任务 T-1「R19 历史工作包」（BX-1「真实自主协作框」）的改动文件 host/shared.js 重叠"
+          }
+        ],
+        "auto": true,
+        "autonomy": {
+          "auto": true,
+          "autonomous": true,
+          "milestoneId": "M-1",
+          "milestoneName": "R19-M-Auto",
+          "startAt": "2026-12-28T12:49",
+          "milestones": [
+            {
+              "id": "M-1",
+              "name": "R19-M-Auto",
+              "startAt": "2026-12-28T12:49"
+            }
+          ],
+          "basis": "gate2 自动通过：里程碑「R19-M-Auto」开始时间 2026-12-28T12:49 已到",
+          "taskId": "T-3"
+        }
+      },
+      "createdAt": "2026-12-28T04:49:00.026Z"
+    }
+  ]
+}

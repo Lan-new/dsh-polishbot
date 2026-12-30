@@ -1,0 +1,12 @@
+﻿T-7 回归预览汇总（组件级 headless 预览）
+
+identity: 结果：8 项全部通过（组件级预览，非运行中 DSH 工作台）
+box-identity: 结果：9/9 通过；截图：identity-roster-initial-1440.png, identity-bind-modal-preset-1440.png, identity-bind-modal-upload-1440.png, identity-roster-after-create-preset-1440.png, identity-roster-after-create-upload-1440.png, identity-edit-sync-board-1440.png, identity-roster-after-edit-upload-1440.png, identity-roster-after-clear-1440.png
+autonomy-ui: 结果：12/12 通过；截图：autonomy-board-1440.png, autonomy-task-detail-1440.png, autonomy-time-1440.png, autonomy-time-1024.png, autonomy-time-760.png, autonomy-stop-clear-1440.png, autonomy-modal-1440.png
+offpeak-ui: 结果：10/10 通过；截图：offpeak-board-peak-1440.png, offpeak-task-paused-1440.png, offpeak-time-off-1440.png, offpeak-time-peak-1440.png, offpeak-time-peak-1024.png, offpeak-time-peak-760.png, offpeak-modal-1440.png, offpeak-disable-1440.png
+milestone-time: 结果：15/15 通过；截图：time-default-1440.png, time-expanded-1440.png, time-collapsed-1440.png, time-done-expanded-1440.png, time-overdue-filter-1440.png, time-expanded-1024.png, time-expanded-760.png, time-interactions-1440.png
+board: 结果：13/13 通过；截图：board-1920.png, board-1440.png, board-1280.png, board-1024.png, board-time-1440.png, board-time-1024.png, board-more-1440.png, board-auto-1440.png, overlay-900.png
+settings: 结果：13/13 通过；截图：settings-rules-1440.png, settings-team-1440.png, settings-rules-1024.png, settings-team-760.png, settings-vcs-1440.png, settings-ops-1440.png, settings-auto-on-1440.png, settings-confirm-1440.png, settings-danger-confirm-1440.png
+dock: 结果：16/16 通过；截图：dock-1920.png, dock-1440.png, dock-1024.png, dock-plan-1440.png, dock-plan-1024.png, dock-plus-1440.png, dock-lightbox-1440.png
+design-system: 结果：5 项全部通过（组件级预览，非运行中 DSH 工作台）
+plan-ui: T-19 UI preview regression: ALL PASS (component-level preview)

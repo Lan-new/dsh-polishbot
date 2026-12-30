@@ -1,0 +1,186 @@
+{
+  "capturedAt": "2026-12-30T04:15:57.769Z",
+  "note": "Read-only probes against P-15 inner product repo; no state/config was modified, no external GitHub write was attempted. gh is not installed on this host at capture time.",
+  "repo": {
+    "path": "D:/DSH work/DSH 多智能体协同工作台/dsh-collab-workbench",
+    "isGitRepo": true,
+    "head": "4b2ec030c1ae2390ec75033cb73ff3c39da0047f",
+    "branch": "main",
+    "remotes": "",
+    "ghInstalled": false
+  },
+  "probes": [
+    {
+      "label": "未配置 GitHub 绑定（repoPath 为空）→ not_configured",
+      "result": {
+        "ok": false,
+        "status": "not_configured",
+        "code": "not_configured",
+        "ready": false,
+        "message": "尚未配置 GitHub 发布绑定（请设置发布仓库路径与 owner/repo 或仓库 URL）",
+        "checks": {
+          "ghInstalled": false,
+          "ghAuthenticated": false,
+          "account": "",
+          "authSource": "",
+          "tokenSource": "",
+          "repoAccessible": false,
+          "viewerPermission": "",
+          "canPush": false,
+          "canCreatePr": false,
+          "remoteConfigured": false,
+          "remoteReachable": false,
+          "remoteEmpty": false,
+          "baselineBranchExists": false,
+          "localBaselineSha": "",
+          "remoteBaselineSha": "",
+          "diverged": false,
+          "headShort": "",
+          "remoteUrl": ""
+        },
+        "binding": {
+          "repoPath": "",
+          "owner": "",
+          "repo": "",
+          "repoUrl": "",
+          "remote": "origin",
+          "baselineBranch": "main",
+          "createPr": true,
+          "originUrl": "",
+          "executorBoxId": "BX-3"
+        },
+        "errors": [
+          "未配置 GitHub 发布仓库路径（repoPath）",
+          "尚未配置 GitHub 发布绑定（请设置发布仓库路径与 owner/repo 或仓库 URL）"
+        ],
+        "warnings": [],
+        "checkedAt": "2026-12-30T04:15:58.050Z"
+      }
+    },
+    {
+      "label": "P-15 内层仓库路径 + 示例 owner/repo（仅探测不保存）→ 实测 gh 未安装",
+      "result": {
+        "ok": false,
+        "status": "gh_missing",
+        "code": "gh_missing",
+        "ready": false,
+        "message": "未检测到 GitHub CLI（gh）；请先安装 gh 并在 host 登录（gh auth login），或由 host 提供环境变量凭据",
+        "checks": {
+          "ghInstalled": false,
+          "ghAuthenticated": false,
+          "account": "",
+          "authSource": "",
+          "tokenSource": "",
+          "repoAccessible": false,
+          "viewerPermission": "",
+          "canPush": false,
+          "canCreatePr": false,
+          "remoteConfigured": false,
+          "remoteReachable": false,
+          "remoteEmpty": false,
+          "baselineBranchExists": false,
+          "localBaselineSha": "4b2ec030c1ae2390ec75033cb73ff3c39da0047f",
+          "remoteBaselineSha": "",
+          "diverged": false,
+          "headShort": "4b2ec03",
+          "remoteUrl": ""
+        },
+        "binding": {
+          "repoPath": "D:\\DSH work\\DSH 多智能体协同工作台\\dsh-collab-workbench",
+          "owner": "example-owner",
+          "repo": "dsh-collab-workbench",
+          "repoUrl": "",
+          "remote": "origin",
+          "baselineBranch": "main",
+          "createPr": true,
+          "originUrl": "",
+          "executorBoxId": "BX-3"
+        },
+        "errors": [
+          "未检测到 GitHub CLI（gh）；请先安装 gh 并在 host 登录（gh auth login），或由 host 提供环境变量凭据",
+          "发布仓库未配置远端；请配置 origin（或指定 remote）指向目标 GitHub 仓库"
+        ],
+        "warnings": [],
+        "checkedAt": "2026-12-30T04:15:58.408Z"
+      }
+    }
+  ],
+  "preview": {
+    "sourceCommit": "4b2ec030c1ae2390ec75033cb73ff3c39da0047f",
+    "sourceTree": "07e78818bcd2c29e81a3e6d40b9acf8f73e72e04",
+    "sourceBranch": "main",
+    "baseRef": "HEAD~1",
+    "baseCommit": "8ef128f1bba0896fd8ae0df72394f762efe2d12b",
+    "baseKind": "explicit",
+    "branchName": "publish/4b2ec030-13b42e",
+    "manifestHash": "bba4b729a63e1ca707d3fd86e949eaec88a35f3eab418cfaa639c12cf72e53df",
+    "taskIds": [
+      "T-12"
+    ],
+    "requirementIds": [
+      "R-15"
+    ],
+    "commitMessage": "feat(publish): 发布已验收成果（T-12）\n\n需求：R-15\n任务：\n- T-12: 将 R-15 两项前端改进集成到 DSH 实际运行代码并实机复核",
+    "diffstat": {
+      "filesChanged": 5,
+      "additions": 154,
+      "deletions": 0,
+      "binaryFiles": 2
+    },
+    "files": [
+      {
+        "path": "docs/evidence/t12/build-check.json",
+        "status": "A",
+        "additions": 36,
+        "deletions": 0,
+        "binary": false,
+        "size": 1255
+      },
+      {
+        "path": "docs/evidence/t12/main-tests-output.txt",
+        "status": "A",
+        "additions": 0,
+        "deletions": 0,
+        "binary": true,
+        "size": 43438
+      },
+      {
+        "path": "docs/evidence/t12/served-client-check.json",
+        "status": "A",
+        "additions": 30,
+        "deletions": 0,
+        "binary": false,
+        "size": 1147
+      },
+      {
+        "path": "docs/evidence/t12/tests-output.txt",
+        "status": "A",
+        "additions": 0,
+        "deletions": 0,
+        "binary": true,
+        "size": 43458
+      },
+      {
+        "path": "docs/T12-R15-集成生效记录.md",
+        "status": "A",
+        "additions": 88,
+        "deletions": 0,
+        "binary": false,
+        "size": 7822
+      }
+    ],
+    "risks": [],
+    "blocked": false,
+    "canConfirm": true,
+    "warnings": [],
+    "guardrails": {
+      "writeCapable": false,
+      "externalWritesAllowed": false,
+      "executorBoxId": "BX-3",
+      "newBranchOnly": true,
+      "forcePushAllowed": false,
+      "branchDeletionAllowed": false,
+      "directBaselinePushAllowed": false
+    }
+  }
+}

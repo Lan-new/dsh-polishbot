@@ -1,0 +1,285 @@
+T-20 R-9 只读现场摘录（采集于 2026-12-26，未修改任何状态）
+
+## 1. 插件状态中的 R-9 需求记录
+{
+  "id": "R-9",
+  "title": "修复管家看不到文件的bug",
+  "text": "修复管家看不到文件的bug",
+  "status": "confirmed",
+  "planId": "PL-7",
+  "prUrl": "",
+  "prStatus": "",
+  "createdAt": "2026-12-26T03:07:00.678Z",
+  "updatedAt": "2026-12-26T03:09:53.641Z"
+}
+
+## 2. R-9 管家提问 Q-8（节选）与用户回答
+question:
+R-9 看了截图：管家收到 42KB 的 .md 附件后，只能拿到文件名、大小和保存路径，没有可调用的文件读取工具，正文也不会自动进入会话，所以只能让你手工粘贴 W1 段落。为把修复拆成可验收的任务，请确认 3 点：
+  
+  1）管家要能看的附件类型（可多选、按优先级）：只支持文本类（.md/.txt/代码/JSON/CSV 等），还是图片也要能看懂内容（如截图里的文字），PDF、Word/Excel 是否也要？
+  2）期望效果：在管家对话框随消息发附件后，无需手工粘贴，管家就能读到内容并据此回答/拆解（例如直接读出 42KB 路线图中的 W1）；文本文件要支持多大（至少 42KB，是否要支持几 MB 或分段读取）？图片是否要求能理解内容而不是仅显示？
+  3）范围：只修任务板「与管家对话」里的附件，还是协作框会话/其他入口的附件也要同样可读？
+answer:
+文本 + 图片 + PDF/Word 等办公文档都要支持
+
+## 3. R-9 管家会话 user/message 实际 content blocks（只读自 session.v4.jsonl.zstd）
+session: session-dad1892d-131e-4330-9d24-3fd8f3094aa1  seq:
+293
+  image block:
+{"type":"image","attachment":{"attachmentId":"sha256:e3aa498157e149028e3dd373f807f98f2e9bffcf552effa17887a14481034078","mediaType":"image/png","width":540,"height":1072,"bytes":133444,"name":"image.png"}}
+  text block (head):
+"【AI 协作工作台 · 新需求】\n需求编号：R-9\n工程：DSH插件构建（工作目录：D:\\DSH work\\plugin creat）\n用户需求：\n修复管家看不到文件的bug\n随消息附件（1 个）：image.png（图片，130KB）\n\n当前工程协作框：\n- BX-1「DSH多工程AI协作工作台」｜已授权｜职责：DSH多工程AI协作工作台创建及维护｜负责范围：.\n- BX-2「提示词优化」｜已授权｜职责：对话框需求润色功能的搭建、维护｜负责范围：.\n- BX-3「对话框提示词」｜已授权｜职责：对话框提示词、技能选择菜单的搭建及维护｜负责范围：.\n\n规则：\n- 只能把任务建议给“已授权”且“职责/范围已填写”的协作框；没有合适协作框时，用 collab_ask_user 提问或用 collab_request_authorization 请求授权，不要猜测，也不要自行指定未授权协作框。\n- 信息不足时先用 collab_ask_user 向用户澄清；信息足够时调用 collab_propose_plan 提交拆解清单（不要只把清单写在正文里）。\n- 拆解要求：每条任务给出 title、description、至少 1 条可验证的 acceptanceCriteria、boxId、dependencies（依赖的前置任务在本清单中的序号，从 1 开始）、priority（P0–P3）、tags、deadline（可空，YYYY-MM-DD）、milestone（可空）。\n- 用户确认拆解前不会创建任务；确认后系统按依赖、优先级、截止时间与协作框空闲自动派发。\n- 你不能修改任务状态为完成、不能修改协作框授权与分工；用户验收由用户在任务板完成。"
+
+## 4. R-9 图片附件在 DSH 附件库中的落盘核对
+path: C:\Users\Admin（无密码）\.dsh\attachments\v1\objects\e3\e3aa498157e149028e3dd373f807f98f2e9bffcf552effa17887a14481034078
+exists: true, bytes: 133444
+文件附件路径规则（attachment-local file-store.ts:75-82）：<DSH_HOME>/attachments/v1/files/<sha前2>/<sha>/<name>（file-objects/<sha前2>/<sha> 为对象）
+
+## 5. DSH 源码关键注入点（行号基于 D:\dsh-0.2.2-rc.5）
+--- packages/llm/llm/src/content.ts:144-160
+144: /**
+145:  * Stable model-facing handle for one durable file reference: the address of
+146:  * the verbatim stored copy and the instruction to read it on demand. This is
+147:  * the only representation a provider ever receives for a file.
+148:  * @param ref - durable verbatim file reference.
+149:  * @param readonlyPath - execution-world path of the stored copy, when resolvable.
+150:  * @returns deterministic handle text naming the file, its size, and its address.
+151:  */
+152: export function fileHandleText(ref: FileAttachmentRef, readonlyPath: string | undefined): string {
+153:   const digest = String(ref.attachmentId).slice('sha256:'.length, 'sha256:'.length + 8)
+154:   const identity = `File ${quoted(ref.name)} (${ref.bytes} bytes, sha256:${digest})`
+155:   if (readonlyPath === undefined) {
+156:     return `[${identity} was uploaded, but the current execution environment cannot access a readable path. Report that limitation if its contents are needed; do not claim to have read it.]`
+157:   }
+158:   return `[${identity}: verbatim read-only copy saved at ${quoted(readonlyPath)}. Read that path with your file tools when its contents are needed; copy it to a writable location before modifying it. When delegating file work, include this saved path in the delegation prompt; only subagents sharing this execution environment can read it.]`
+159: }
+160: 
+
+--- packages/llm/llm/src/content.ts:335-347
+335: /** Replace every image occurrence for a text-only model. */
+336: function replaceImagesForTextModel(blocks: readonly ContentBlock[]): ContentBlock[] {
+337:   let next: ContentBlock[] | undefined
+338:   for (const [index, block] of blocks.entries()) {
+339:     if (block.type === 'image') {
+340:       next ??= blocks.slice(0, index)
+341:       next.push({ type: 'text', text: textOnlyImageText(block.attachment) })
+342:       continue
+343:     }
+344:     next?.push(block)
+345:   }
+346:   return next ?? blocks as ContentBlock[]
+347: }
+
+--- packages/llm/llm/src/index.ts:1115-1124
+1115:       // Files are never dispatched natively: every route receives handle text.
+1116:       let projectedMessages: readonly RequestMessage[] = resolvedOptions.messages
+1117:       if (projectedMessages.some(message => contentHasFile(message.content))) {
+1118:         projectedMessages = projectFilesToText(projectedMessages, ref => this.fileReadPath(ref))
+1119:       }
+1120:       if (modelInfo.inputModalities !== undefined
+1121:         && !modelInfo.inputModalities.includes('image')
+1122:         && projectedMessages.some(message => contentHasImage(message.content))) {
+1123:         projectedMessages = projectImagesForTextModel(projectedMessages)
+1124:       }
+
+--- packages/client/file-upload/src/index.ts:112-120
+112:   @Remote('upload')
+113:   async upload(agent: Agent, request: EncodedFileUploadRequest, signal: AbortSignal): Promise<FileUploadValue> {
+114:     signal.throwIfAborted()
+115:     const file = await this.store(agent, async () => this.ctx.attachments.admitEncodedFile({
+116:       data: request.data,
+117:       ...(request.name === undefined ? {} : { name: request.name }),
+118:     }))
+119:     return { receiptId: this.stage(agent, { type: 'file', attachment: file }), file }
+120:   }
+
+--- packages/attachment/attachment-local/src/index.ts:236-250
+236:   override async saveFile(input: SaveFileAttachment): Promise<FileAttachmentRef> {
+237:     return saveFileVerbatim(this.root, input)
+238:   }
+239: 
+240:   override async saveFileStream(input: SaveFileStreamAttachment): Promise<FileAttachmentRef> {
+241:     return saveFileStreamVerbatim(this.root, input)
+242:   }
+243: 
+244:   override readFileStream(ref: FileAttachmentRef, signal?: AbortSignal): AsyncIterable<Uint8Array> {
+245:     return readFileStreamVerbatim(this.root, ref, signal)
+246:   }
+247: 
+248:   override fileHostPath(ref: FileAttachmentRef): string {
+249:     return storedFilePath(this.root, ref)
+250:   }
+
+--- packages/document/office-kit/src/index.ts:185-200
+185:   async convert(request: OfficeKitRequest, signal?: AbortSignal): Promise<OfficeKitResult> {
+186:     const { kind: _kind, ...result } = await this.queue.read({ ...request, operation: { kind: 'pdf' } }, signal)
+187:     return result
+188:   }
+189: 
+190:   /**
+191:    * Render selected pages, slides, or worksheet areas of one document as PNG images. Requests share the admission
+192:    * queue, concurrency, source-byte reservation, and cache with previews, and run at foreground priority.
+193:    * @param request - authorized metadata, deferred bounded source read, selection, and complete-result limits.
+194:    * @param signal - caller cancellation; provider disposal also stops active work.
+195:    * @returns caller-owned images in document order whose count, per-image size, and total bytes satisfy the limits.
+196:    * @throws {OfficeKitError} `invalid-request` for a selection the engine rejects, `output-too-large` when the
+197:    * selection exceeds a limit, and the other conversion codes; cancellation rejects with its reason.
+198:    */
+199:   async renderImages(request: OfficeImagesRequest, signal?: AbortSignal): Promise<OfficeImagesResult> {
+200:     const { extension, source, pages, sheet, range, dpi, maxImages, maxPixels, maxDimension, maxBytes } = request
+
+--- packages/document/office-kit/src/index.ts:212-226
+212:   /**
+213:    * Convert one document to another format at foreground priority, sharing admission, concurrency, and cache with
+214:    * previews, and save the result in the provider's output store.
+215:    * @param request - authorized metadata, deferred bounded source read, target format, and output owner and name.
+216:    * @param signal - caller cancellation; provider disposal also stops active work.
+217:    * @returns the saved file's absolute Host path and size; the file is deleted after `outputRetentionMs`, when older
+218:    * outputs need `maxOutputStoreBytes`, when the Session whose id is `output.owner` is disposed, or when the provider is disposed.
+219:    * @throws {OfficeKitError} `invalid-request` for a format or sheet the engine rejects and the other conversion
+220:    * codes; cancellation rejects with its reason.
+221:    */
+222:   async convertTo(request: OfficeConversionRequest, signal?: AbortSignal): Promise<OfficeFileResult> {
+223:     const { extension, source, format, sheet, output } = request
+224:     return this.saveFile(output, await this.queue.read({ extension, priority: 'foreground', source,
+225:       operation: { kind: 'convert', format, ...(sheet === undefined ? {} : { sheet }) } }, signal), signal)
+226:   }
+
+--- plugin host/engine.js:102-135
+102: function parseAttachments(value) {
+103:   const display = []
+104:   const receipts = []
+105:   const list = Array.isArray(value) ? value.slice(0, 100) : []
+106:   for (const raw of list) {
+107:     if (!raw || typeof raw !== 'object') continue
+108:     const receiptId = cleanString(raw.receiptId).slice(0, 200)
+109:     if (!receiptId) continue
+110:     const imageRefRaw = raw.imageRef && typeof raw.imageRef === 'object' ? raw.imageRef : null
+111:     const isImage = raw.kind === 'image' && imageRefRaw && typeof imageRefRaw.attachmentId === 'string' && imageRefRaw.attachmentId
+112:     const bytes = Number.isFinite(Number(raw.bytes)) ? Math.max(0, Math.floor(Number(raw.bytes))) : 0
+113:     const item = { kind: isImage ? 'image' : 'file', name: cleanString(raw.name) || (isImage ? '图片' : '文件'), bytes }
+114:     if (isImage) {
+115:       item.mediaType = typeof imageRefRaw.mediaType === 'string' ? imageRefRaw.mediaType : ''
+116:       item.width = Number(imageRefRaw.width) || 0
+117:       item.height = Number(imageRefRaw.height) || 0
+118:       const orig = imageRefRaw.originalDimensions
+119:       item.imageRef = {
+120:         attachmentId: imageRefRaw.attachmentId,
+121:         mediaType: item.mediaType,
+122:         bytes: Number(imageRefRaw.bytes) || bytes,
+123:         width: item.width,
+124:         height: item.height,
+125:         ...(typeof imageRefRaw.name === 'string' && imageRefRaw.name ? { name: imageRefRaw.name } : {}),
+126:         ...(orig && Number.isFinite(Number(orig.width)) && Number.isFinite(Number(orig.height))
+127:           ? { originalDimensions: { width: Number(orig.width), height: Number(orig.height) } }
+128:           : {}),
+129:       }
+130:     }
+131:     display.push(item)
+132:     receipts.push({ receiptId, kind: item.kind })
+133:   }
+134:   return { display, receipts }
+135: }
+
+--- plugin host/engine.js:326-334
+326: export function buildRequirementPrompt({ project, requirement, pendingPlan, openQuestions, attachments = [] }) {
+327:   const lines = []
+328:   lines.push('【AI 协作工作台 · 新需求】')
+329:   lines.push(`需求编号：${requirement.id}`)
+330:   lines.push(`工程：${project.name}（工作目录：${project.workspaceDir}）`)
+331:   lines.push('用户需求：')
+332:   lines.push(requirement.text || (attachments.length ? '（用户未输入文字，仅发送了附件）' : ''))
+333:   if (attachments.length) lines.push(`随消息附件（${attachments.length} 个）：${describeAttachments(attachments)}`)
+334:   lines.push('')
+
+--- plugin host/engine.js:1299-1305
+1299:   async _promptSteward(project, prompt, { requirementId = null, attachments = [] } = {}) {
+1300:     if (!this.deps.dispatch) return { ok: false, error: '宿主未提供会话投递能力' }
+1301:     try {
+1302:       const res = await this.deps.dispatch({ projectId: project.id, sessionId: project.stewardSessionId, prompt, role: 'steward', requirementId, attachments: Array.isArray(attachments) ? attachments : [] })
+1303:       project.lastStewardError = ''
+1304:       project.lastStewardPromptAt = this._iso()
+1305:       return { ok: true, expertName: res?.expertName || '' }
+
+--- plugin host/index.js:157-181
+157:   async function dispatch({ projectId, sessionId, prompt, attachments = [] }) {
+158:     const project = engine.getProject(projectId)
+159:     const box = project.boxes.find(b => b.sessionId === sessionId && !b.unboundAt)
+160:     if (box) await ensureBoxExpert(project, box)
+161:     const requestId = crypto.randomUUID()
+162:     // Native ordering: uploaded attachments first (receipts resolve to files or images at
+163:     // prompt admission), then the text part. Receipts stay one-shot and are never persisted.
+164:     const content = []
+165:     for (const item of Array.isArray(attachments) ? attachments : []) {
+166:       const receiptId = typeof item === 'string' ? item : (item && typeof item.receiptId === 'string' ? item.receiptId : '')
+167:       if (receiptId) content.push({ type: 'file', receiptId })
+168:     }
+169:     content.push({ type: 'text', text: prompt })
+170:     await ctx.sessionController.prompt({
+171:       sessionId,
+172:       requestId,
+173:       mode: 'queue',
+174:       content,
+175:     }, AbortSignal.timeout(120000))
+176:     let expertName = ''
+177:     try {
+178:       expertName = await currentExpertName(project, sessionId)
+179:     } catch { /* ignore */ }
+180:     return { ok: true, expertName }
+181:   }
+
+--- plugin host/index.js:400-432
+400:   function setupAgent(agent) {
+401:     if (!engine.loaded) return
+402:     const sessionId = agent.id
+403:     if (agentScopes.has(sessionId)) return
+404:     const binding = engine.findBindingBySession(sessionId)
+405:     if (!binding) return
+406:     const scope = { agent, projectId: binding.project.id, role: binding.role, boxId: binding.box?.id || null, disposers: [], sectionDisposer: null, writeDisposer: null }
+407:     try {
+408:       if (binding.role === 'steward') {
+409:         scope.disposers.push(agent.ctx.tools.register(toolProposePlan))
+410:         scope.disposers.push(agent.ctx.tools.register(toolBoardOverview))
+411:         scope.disposers.push(agent.ctx.tools.register(toolAskUser))
+412:         scope.disposers.push(agent.ctx.tools.register(toolRequestAuthorization))
+413:         if (binding.project.config.steward.canWriteProjectFiles) {
+414:           scope.writeDisposer = agent.ctx.tools.register(toolWriteProjectFile)
+415:         }
+416:         scope.sectionDisposer = agent.ctx.systemPrompt.section({
+417:           name: 'collab-workbench:steward-persona',
+418:           order: 2500,
+419:           interpolate: false,
+420:           text: () => engine.stewardPersonaText(binding.project.id),
+421:         })
+422:         try {
+423:           const preset = binding.project.config.steward.permissionPreset
+424:           if (preset) ctx.get('permissionPresets')?.set(agent.session, preset)
+425:         } catch (error) { warn('应用管家权限预设失败', error) }
+426:         try {
+427:           const { provider, model } = binding.project.config.steward
+428:           if (provider && model) agent.model.select({ provider, model })
+429:         } catch (error) { warn('应用管家模型失败', error) }
+430:       } else {
+431:         scope.disposers.push(agent.ctx.tools.register(toolReportTask))
+432:         try {
+
+--- plugin cordis.patch.yml:9-26
+9:     - id: preset-collab-steward
+10:       name: '@deepseek-ai/dsh-agent-preset'
+11:       config:
+12:         id: collab-steward
+13:         name: 协作管家
+14:         description: AI 协作工作台的项目管家：澄清需求、拆解任务、跟踪进度；默认不直接写工程文件。
+15:         order: 30
+16:         plugins:
+17:           - id: persona
+18:             name: '@deepseek-ai/dsh-persona'
+19:             config:
+20:               prefix: |
+21:                 你是「AI 协作工作台」的工程管家（Project Steward）。你服务于一个工程，负责理解需求、拆解任务、跟踪进度、协调验收。
+22:                 你只能通过协作工作台提供的工具行事，不能直接修改任务状态为“已完成”，不能修改协作框的授权与分工。
+23:                 在拆解任务时，只能选择用户已授权且分工明确的协作框；没有合适的协作框时必须向用户提问或请求授权。
+24:                 回答使用简体中文，简洁、具体、可执行。
+25:           - id: time-context
+26:             name: '@deepseek-ai/dsh-time-context'

@@ -1,0 +1,52 @@
+{
+  "sessionId": "session-5936e46d-d1d7-4588-ae3f-0dc9ea04cb11",
+  "eventTypes": {
+    "session": 1,
+    "permission/preset": 1,
+    "sandbox/mode": 1,
+    "approval/policy": 1,
+    "agent/inbox/spliced": 9,
+    "turn/start": 4,
+    "step/start": 9,
+    "system/message": 1,
+    "user/message": 7,
+    "request/header": 1,
+    "request/context": 1,
+    "session/title": 2,
+    "session/title-llm-request": 1,
+    "session-log-deepseek/delivery-accepted": 10,
+    "assistant/message": 8,
+    "tool/call": 5,
+    "tool/result": 5,
+    "step/end": 8,
+    "turn/end": 3,
+    "approval/asked": 1,
+    "approval/decided": 1,
+    "job/registered": 1,
+    "job/settled": 1
+  },
+  "approvalsAsked": [
+    {
+      "type": "approval/asked",
+      "seq": 51,
+      "time": 1798433344192,
+      "data": {
+        "id": "1df3fd17-de13-4004-b8a9-d8814bf2e565",
+        "toolName": "pwsh",
+        "callId": "call_00_fSIl5bOzyvp5Bq1vO6Op9856",
+        "reason": "escalate sandbox to danger-full-access: R19 自主审批放行真实验证：写入工程外临时文件"
+      }
+    }
+  ],
+  "approvalsDecided": [
+    {
+      "type": "approval/decided",
+      "seq": 52,
+      "time": 1798433344234,
+      "data": {
+        "id": "1df3fd17-de13-4004-b8a9-d8814bf2e565",
+        "outcome": "allowed-once"
+      }
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "task": "T-52",
+  "generatedAt": "2026-12-28T04:47:31.636Z",
+  "base": "http://127.0.0.1:3080",
+  "checks": [
+    {
+      "name": "real DSH plugin loaded with T-50 fields (HMR reload verified)",
+      "ok": true,
+      "detail": "P-3 milestones=13"
+    },
+    {
+      "name": "real box bound & authorized",
+      "ok": true,
+      "detail": "boxSession=session-5936e46d-d1d7-4588-ae3f-0dc9ea04cb11"
+    },
+    {
+      "name": "history task accepted with changedFiles host/shared.js (overlap source)",
+      "ok": true,
+      "detail": "changedFiles=[\"host/shared.js\"]"
+    },
+    {
+      "name": "real steward proposed pending 2-task plan before start",
+      "ok": true,
+      "detail": "plan=PL-1"
+    },
+    {
+      "name": "before startAt: gate-passed task under milestone is ready but not dispatched",
+      "ok": true,
+      "detail": "status=ready holdReason=等待里程碑「R19-M-Auto」开始时间（2026-12-28T13:47）到达后再派发"
+    },
+    {
+      "name": "before startAt: pending plan not auto-confirmed and no plan tasks created",
+      "ok": true,
+      "detail": "planStatus=pending"
+    },
+    {
+      "name": "milestone startAt scheduled to near future",
+      "ok": true,
+      "detail": "startAt=2026-12-28T12:49"
+    },
+    {
+      "name": "auto plan confirm with overlap auto-allow + trail (no user action)",
+      "ok": true,
+      "detail": "external=1"
+    },
+    {
+      "name": "auto gate2 for plan task1 with overlap auto-allow",
+      "ok": true,
+      "detail": "task=T-3 gate2=true"
+    },
+    {
+      "name": "real DSH box tool approval occurred and decided allowed-once",
+      "ok": true,
+      "detail": "asked=1 decided=[{\"id\":\"1df3fd17-de13-4004-b8a9-d8814bf2e565\",\"outcome\":\"allowed-once\"}]"
+    },
+    {
+      "name": "real approval auto-allowed by plugin autonomy (audit + no manual click)",
+      "ok": true,
+      "detail": "audit=[{\"toolName\":\"pwsh\",\"callId\":\"call_00_fSIl5bOzyvp5Bq1vO6Op9856\",\"milestoneId\":\"M-1\"}]"
+    },
+    {
+      "name": "real box pwsh escalation command actually wrote outside file",
+      "ok": true,
+      "detail": "file=C:\\Users\\ADMIN~1\\AppData\\Local\\Temp\\r19-approval-1798433253238.txt"
+    },
+    {
+      "name": "task1 auto-accepted (autonomy) and done",
+      "ok": true,
+      "detail": "status=done autoAccepted=true"
+    },
+    {
+      "name": "real box needs_input auto-answered and re-dispatched",
+      "ok": true,
+      "detail": "autoAnswers=1 audit=1"
+    },
+    {
+      "name": "task2 auto-accepted after needs_input auto reply",
+      "ok": true,
+      "detail": "status=done autoAccepted=true"
+    },
+    {
+      "name": "time-gated task auto-dispatched after startAt and auto-accepted",
+      "ok": true,
+      "detail": "status=done autoAccepted=true"
+    },
+    {
+      "name": "requirement done after all autonomous tasks",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "plan_confirmed/gate2/dispatch/accept/overlap audit actions all present",
+      "ok": true,
+      "detail": "actions=[\"plan_confirmed\",\"overlap_acknowledged\",\"gate2_confirmed\",\"task_dispatched\",\"task_accepted\",\"approval_allowed\",\"box_question_auto_answered\"]"
+    },
+    {
+      "name": "all autonomy audit entries carry auto/at/milestone/basis",
+      "ok": true,
+      "detail": "entries=14"
+    },
+    {
+      "name": "clear startAt → disabled; earlier auto actions retained",
+      "ok": true,
+      "detail": "status=disabled audit=16 (prior=14)"
+    },
+    {
+      "name": "after clearing startAt, report done stays review (subsequent auto acceptance stopped)",
+      "ok": true,
+      "detail": "status=review autoAccepted=false audit=16"
+    },
+    {
+      "name": "after clear startAt out-of-scope task keeps manual gate2 (no auto advance)",
+      "ok": true,
+      "detail": "status=ready gate2=false audit=16"
+    },
+    {
+      "name": "P2 real verify failure: autonomous acceptance blocked (verify_failed), not done/faked",
+      "ok": true,
+      "detail": "status=blocked blockReason=verify_failed"
+    },
+    {
+      "name": "P2 real verify failure: alert + task_accept_failed audit present",
+      "ok": true,
+      "detail": "alerts=1 audit=[\"task_dispatched\",\"task_accept_failed\"]"
+    }
+  ],
+  "cleanup": {
+    "P-13": "deleted via collab deleteProject (active test tasks cancelled first if any)",
+    "P-14": "deleted via collab deleteProject (active test tasks cancelled first if any)",
+    "worktree:P-14": "removed",
+    "C:\\Users\\ADMIN~1\\AppData\\Local\\Temp\\dsh-t52-p1-EeTkSk": "removed",
+    "C:\\Users\\ADMIN~1\\AppData\\Local\\Temp\\dsh-t52-p2-8rOkZS": "removed",
+    "C:\\Users\\ADMIN~1\\AppData\\Local\\Temp\\r19-approval-1798433253238.txt": "removed",
+    "remainingTestProjects": [],
+    "tempDirsRemaining": [],
+    "testSessionsNote": "DSH native sessions created for this verification remain in ~/.dsh/sessions as isolated temp-cwd test sessions (not bound to any formal workbench project after deleteProject).",
+    "cleanOk": true
+  },
+  "projects": [
+    {
+      "id": "P-13",
+      "name": "R19-自主E2E-1798433253238",
+      "workspace": "C:\\Users\\ADMIN~1\\AppData\\Local\\Temp\\dsh-t52-p1-EeTkSk",
+      "purpose": "success/approval/needs_input/clear-stop"
+    },
+    {
+      "id": "P-14",
+      "name": "R19-校验失败E2E-1798433253238",
+      "workspace": "C:\\Users\\ADMIN~1\\AppData\\Local\\Temp\\dsh-t52-p2-8rOkZS",
+      "purpose": "real verify failure must block"
+    }
+  ],
+  "sessions": [
+    {
+      "role": "steward",
+      "sessionId": "session-bcd48c79-8c7a-444a-aeaf-93d38ff36472",
+      "projectId": "P-13"
+    },
+    {
+      "role": "box",
+      "sessionId": "session-5936e46d-d1d7-4588-ae3f-0dc9ea04cb11",
+      "projectId": "P-13",
+      "preset": "standard"
+    },
+    {
+      "role": "steward",
+      "sessionId": "session-e983b3e5-bdd8-48c7-ab2e-eb3d23f09bb4",
+      "projectId": "P-14"
+    },
+    {
+      "role": "box",
+      "sessionId": "session-735a7b88-5d90-4521-9fe7-a24e9a7936f0",
+      "projectId": "P-14",
+      "preset": "standard"
+    }
+  ],
+  "auditSummary": {},
+  "evidence": {
+    "p1": {
+      "projectId": "P-13",
+      "milestoneId": "M-1",
+      "planId": "PL-1",
+      "requirementId": "R-1",
+      "taskIds": [
+        "T-3",
+        "T-4",
+        "T-2"
+      ],
+      "approval": {
+        "asked": 1,
+        "decided": [
+          {
+            "id": "1df3fd17-de13-4004-b8a9-d8814bf2e565",
+            "outcome": "allowed-once"
+          }
+        ]
+      },
+      "auditCount": 16,
+      "auditActions": [
+        "plan_confirmed",
+        "overlap_acknowledged",
+        "gate2_confirmed",
+        "task_dispatched",
+        "task_accepted",
+        "approval_allowed",
+        "box_question_auto_answered"
+      ],
+      "snapshots": [
+        "p1-active-snapshot.json",
+        "p1-cleared-snapshot.json",
+        "box-session-evidence.json"
+      ]
+    },
+    "p2": {
+      "projectId": "P-14",
+      "failMilestoneId": "M-1",
+      "failTaskId": "T-1",
+      "status": "blocked",
+      "blockReason": "verify_failed",
+      "auditActions": [
+        "task_dispatched",
+        "task_accept_failed"
+      ],
+      "snapshots": [
+        "p2-snapshot-evidence.json"
+      ]
+    }
+  },
+  "autonomy": {
+    "projectId": "P-13",
+    "milestoneId": "M-1",
+    "startAt": "2026-12-28T12:49",
+    "startAtEpoch": 1798433340000,
+    "requirementId": "R-1",
+    "planId": "PL-1"
+  },
+  "ok": true,
+  "finishedAt": "2026-12-28T04:49:45.523Z"
+}

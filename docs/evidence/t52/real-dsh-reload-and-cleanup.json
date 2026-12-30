@@ -1,0 +1,37 @@
+{
+  "capturedAt": "2026-12-28T04:51:23.233Z",
+  "base": "127.0.0.1:3080",
+  "projects": [
+    {
+      "id": "P-2",
+      "name": "方案AI审核系统"
+    },
+    {
+      "id": "P-3",
+      "name": "DSH插件构建"
+    },
+    {
+      "id": "P-4",
+      "name": "高企课题结题资料审核系统"
+    },
+    {
+      "id": "P-5",
+      "name": "智养通"
+    }
+  ],
+  "p3HasT50Fields": true,
+  "p3Milestones": 13,
+  "p3Tasks": 52,
+  "profilePatchRestoredNoT52Comment": true,
+  "worktreesOnlyFormal": [
+    "P-2"
+  ],
+  "tempTestPathRemaining": [],
+  "hMRReload": {
+    "method": "profile cordis.patch.yml content change → DSH HMR reconcileProfile (no process restart)",
+    "profilePatchRestored": true,
+    "pluginFieldsAfterRestore": true
+  },
+  "testSessionsNote": "isolated temp-cwd DSH sessions remain under ~/.dsh/sessions; no formal project binding",
+  "refreshedAt": "2026-12-28T04:51:27.691Z"
+}

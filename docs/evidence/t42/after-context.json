@@ -1,0 +1,103 @@
+{
+  "phase": "after",
+  "generatedAt": "2026-12-26T07:07:03.660Z",
+  "fixture": {
+    "boxes": 4,
+    "tasks": 4,
+    "doneReports": 2,
+    "pendingPlans": 1,
+    "targetTaskId": "T-2",
+    "targetBoxId": "BX-2",
+    "pendingPlanId": "PL-2",
+    "reportsRich": true,
+    "ledgerEntries": 15
+  },
+  "board": {
+    "default": {
+      "chars": 3584,
+      "bytes": 4486,
+      "tasksHaveFullLastReport": false,
+      "taskCount": 4,
+      "pendingPlanKeys": [
+        "id",
+        "requirementId",
+        "summary",
+        "taskCount",
+        "tasks",
+        "overlapCounts",
+        "alignmentSummary"
+      ]
+    },
+    "full": {
+      "chars": 24083,
+      "bytes": 31703,
+      "tasksHaveFullLastReport": true,
+      "pendingPlanKeys": [
+        "id",
+        "requirementId",
+        "summary",
+        "tasks",
+        "overlapCheck",
+        "alignment"
+      ]
+    },
+    "singleTask": {
+      "chars": 387,
+      "bytes": 403,
+      "keys": [
+        "projectId",
+        "task"
+      ]
+    },
+    "defaultTasks": {
+      "chars": 1710,
+      "bytes": 2256
+    },
+    "defaultPendingPlans": {
+      "chars": 608,
+      "bytes": 754
+    },
+    "fullTasks": {
+      "chars": 2360,
+      "bytes": 3150
+    },
+    "fullPendingPlans": {
+      "chars": 20627,
+      "bytes": 27337
+    }
+  },
+  "dispatchPrompt": {
+    "chars": 2409,
+    "bytes": 5388,
+    "lines": 57
+  },
+  "requirementPrompt": {
+    "chars": 1256,
+    "bytes": 2785,
+    "lines": 22
+  },
+  "plan": {
+    "snapshotPendingPlan": {
+      "chars": 20741,
+      "bytes": 27451
+    },
+    "alignment": {
+      "chars": 13945,
+      "bytes": 17989
+    },
+    "overlapCheck": {
+      "chars": 5526,
+      "bytes": 7464
+    },
+    "pendingTasks": {
+      "chars": 1016,
+      "bytes": 1640
+    }
+  },
+  "samples": {
+    "boardDefaultHead": "{\"project\":{\"name\":\"方案 AI 审核系统\",\"workspaceDir\":\"C:\\\\Users\\\\ADMIN~1\\\\AppData\\\\Local\\\\Temp\\\\cw-test-26tZ1w\\\\project\",\"vcsEnabled\":false},\"boxes\":[{\"id\":\"BX-1\",\"name\":\"A\",\"responsibilities\":\"A相关开发\",\"scopePaths\":[\"src\"],\"authorized\":true,\"status\":\"idle\",\"currentTaskId\":null,\"queue\":[],\"paused\":false,\"unbound\":false},{\"id\":\"BX-2\",\"name\":\"B\",\"responsibilities\":\"B相关开发\",\"scopePaths\":[\"src\"],\"authorized\":true,\"status\":\"running\",\"currentTaskId\":\"T-2\",\"queue\":[],\"paused\":false,\"unbound\":false},{\"id\":\"BX-3\",\"name\":\"C\",\"responsibilities\":\"C相关开发\",\"scopePaths\":[\"src\"],\"authorized\":true,\"status\":\"idle\",\"currentTaskId\":null,\"queue\":[\"T-3\"],\"paused\":false,\"unbound\":false},{\"id\":\"BX-4\",\"name\":\"D\",\"responsibili",
+    "boardTaskHead": "{\"projectId\":\"P-1\",\"task\":{\"id\":\"T-2\",\"title\":\"服务接口层工作包\",\"status\":\"running\",\"boxId\":\"BX-2\",\"priority\":\"P1\",\"deadline\":\"2027-01-05T00:00:00.000Z\",\"milestoneId\":\"M-1\",\"dependencies\":[\"T-1\"],\"touches\":[\"host/api.js\",\"host/feature.js\"],\"reworkRound\":0,\"retryCount\":0,\"holdReason\":\"\",\"blockReason\":\"\",\"question\":\"\",\"lastReport\":{\"summary\":\"\",\"changedFiles\":[],\"artifacts\":[],\"decisions\":[]}}}",
+    "dispatchHead": "【AI 协作工作台 · 任务派发】\n任务编号：T-2\n本次派发序号（attempt）：1\n工作包标题：服务接口层工作包\n所属工程：方案 AI 审核系统（C:\\Users\\ADMIN~1\\AppData\\Local\\Temp\\cw-test-26tZ1w\\project）\n协作框：B（BX-2）\n优先级：P1\n\n依赖与必要上下文：\n前置依赖：\n- T-1「基础数据层工作包」（done）\n  - 回报结论：基础数据层：完成核心实现并通过自检。覆盖边界输入、错误处理、日志、兼容性与回归验证，确保现有调用方不受影响；详细变更见改动文件与产物。基础数据层：完成核心实现并通过自检。覆盖边界输入、错误处理、日志、兼容性与回归验证，确保现有调用方不受影响；详细变更见改动文件与产物。\n  - 改动文件：host/base.js、host/shared.js、host/schema.js、host/api.js、host/feature.js、host/ui.js\n  - 关键决策：基础数据层 采用统一错误格式；保持现有对外接口兼容；复用共享 helper；不引入新运行时依赖\n  - 接口变更：新增稳定接口层导出；补充结果对象字段\n\n同需求其他任务：\n- T-1「基础数据层工作包」（协作框：BX-1「A」）状态：done\n- T-3「前端集成工作包」（协作框：BX-3「C」）状态：todo\n- T-4「回归与文档工作包」（协作框：BX-4「D」）状态：done\n\n相关账本摘要（与任务 touches 相关）：\n- 已完成任务：T-1「基础数据层工作包」 — 协作框 BX-1「A」，结论：基础数据层",
+    "requirementHead": "【AI 协作工作台 · 新需求】\n需求编号：R-2\n工程：方案 AI 审核系统（工作目录：C:\\Users\\ADMIN~1\\AppData\\Local\\Temp\\cw-test-26tZ1w\\project）\n用户需求：\nR-2 跨协作框接口升级：请按协作框分工编排工作包\n\n当前工程协作框：\n- BX-1「A」｜已授权｜职责：A相关开发｜负责范围：src\n- BX-2「B」｜已授权｜职责：B相关开发｜负责范围：src\n- BX-3「C」｜已授权｜职责：C相关开发｜负责范围：src\n- BX-4「D」｜已授权｜职责：D相关开发｜负责范围：src\n\n规则：\n- 附件读取：需要附件内容时调用 collab_read_attachment（优先传 attachmentId；也可传当前会话内唯一文件名 name）。文本/代码可用 startLine/maxChars 分段；PDF/PPT 用 page；Excel 用 sheet/range；图片已随消息作为多模态输入提供，如需图片文字可传 mode=\"ocr\"。大文件请按页/分段读取后再回答，不要要求用户手工粘贴；读取失败时把工具返回的原因与建议如实告诉用户，不要编造未读到的内容，也不要读取当前会话之外的附件。\n- 分工/编排：你只决定由哪些协作框负责什么、谁先谁后与交接；每框原则上只给一个完整工作包（同框两件独立大事可拆两包）。工作包写清目标、范围、必要约束、结果层验收口径、touches 与依赖，不写实现子步骤（内部实现由协作框自行规划）；标签/里程碑/截止日/优先级等非必要字段可省（priority 默认 P1，dependenc"
+  }
+}

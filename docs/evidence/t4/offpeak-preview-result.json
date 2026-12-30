@@ -1,0 +1,1632 @@
+{
+  "offpeak-board-peak-1440": {
+    "scenario": "board",
+    "phase": "peak",
+    "width": 1416,
+    "height": 861,
+    "calls": [],
+    "fixtures": {
+      "offPeakWindow": {
+        "timezone": "Asia/Shanghai",
+        "utcOffsetMinutes": 480,
+        "start": "00:30",
+        "end": "08:30",
+        "startHour": 0,
+        "startMinute": 30,
+        "endHour": 8,
+        "endMinute": 30,
+        "label": "闲时（DeepSeek 半价时段）",
+        "note": "北京时间（UTC+8）00:30–08:30，左闭右开；以 DeepSeek 官方现行半价时段为准，集中配置便于调整",
+        "active": false,
+        "phase": "peak",
+        "localDate": "2026-12-29",
+        "localTime": "14:30",
+        "windowStartMs": 1798503439514,
+        "windowEndMs": 1798510639514,
+        "nextOffPeakStartMs": 1798514239514,
+        "nextOffPeakEndMs": 1798517839514,
+        "nextOffPeakStartAt": "2026-12-29T03:47:19.514Z",
+        "nextOffPeakEndAt": "2026-12-29T11:47:19.514Z"
+      },
+      "resumeAt": "2026-12-29T03:47:19.514Z"
+    },
+    "board": {
+      "cards": {
+        "T-3": {
+          "status": "ready",
+          "text": "言溪对话设计师P0T-3闲时双门的就绪任务截止 2027-01-03◆ v2 闲时+开始时间双门计划开始（闲时）暂不可派发：等待里程碑「v2 闲时+开始时间双门」开始时间到达后再派发",
+          "autonomyTag": "计划开始（闲时）",
+          "warnings": [
+            "暂不可派发：等待里程碑「v2 闲时+开始时间双门」开始时间到达后再派发"
+          ],
+          "tags": [
+            "◆ v2 闲时+开始时间双门",
+            "计划开始（闲时）"
+          ]
+        },
+        "T-2": {
+          "status": "ready",
+          "text": "知微提示词调律师P1T-2闲时范围内的就绪任务截止 2027-01-01◆ v1 闲时纯勾选等待闲时暂不可派发：等待闲时时段（北京时间 00:30–08:30，当前 14:30 为峰值时段）后再派发",
+          "autonomyTag": "等待闲时",
+          "warnings": [
+            "暂不可派发：等待闲时时段（北京时间 00:30–08:30，当前 14:30 为峰值时段）后再派发"
+          ],
+          "tags": [
+            "◆ v1 闲时纯勾选",
+            "等待闲时"
+          ]
+        },
+        "T-4": {
+          "status": "todo",
+          "text": "阿构系统工程师P2T-4自定义开始时间的手动任务截止 2027-01-02◆ v3 手动自定义开始时间自主中自动 1",
+          "autonomyTag": "自主中",
+          "warnings": [],
+          "tags": [
+            "◆ v3 手动自定义开始时间",
+            "自主中",
+            "自动 1"
+          ]
+        },
+        "T-5": {
+          "status": "todo",
+          "text": "绘野界面设计师P3T-5无开始时间的手动任务截止 2027-01-04◆ v4 手动里程碑",
+          "autonomyTag": "",
+          "warnings": [],
+          "tags": [
+            "◆ v4 手动里程碑"
+          ]
+        },
+        "T-1": {
+          "status": "paused",
+          "text": "阿构系统工程师P1T-1闲时运行中的任务（峰值自动暂停）截止 2026-12-31◆ v1 闲时纯勾选峰值暂停自动 2峰值暂停：保留原 attempt/分支/worktree/进度，等待下一闲时 12-29 11:47自动恢复；可手动取消任务",
+          "autonomyTag": "峰值暂停",
+          "warnings": [
+            "峰值暂停：保留原 attempt/分支/worktree/进度，等待下一闲时 12-29 11:47自动恢复；可手动取消任务"
+          ],
+          "tags": [
+            "◆ v1 闲时纯勾选",
+            "峰值暂停",
+            "自动 2"
+          ]
+        },
+        "T-6": {
+          "status": "review",
+          "text": "知微提示词调律师P1T-6闲时范围内的待验收任务截止 2026-12-30◆ v1 闲时纯勾选等待闲时待验收：等待用户验收",
+          "autonomyTag": "等待闲时",
+          "warnings": [
+            "待验收：等待用户验收"
+          ],
+          "tags": [
+            "◆ v1 闲时纯勾选",
+            "等待闲时"
+          ]
+        }
+      },
+      "panelText": "自主里程碑1 个自主进行中计划开始 2到点且未停止（或闲时窗口内）时，系统自动确认分工/开工/验收、自动回答并放行审批与重叠提示。自动操作记录 4 展开 闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前峰值下一闲时 12-29 11:47（闲时说明以 BX-1 T-3 契约为准；官方时段调整后随宿主配置更新）等待闲时（峰值暂停）◆ v1 闲时纯勾选闲时 北京时间（UTC+8）00:30–08:30当前峰值：峰值已自动停止，等待下一闲时 12-29 11:47自动恢复；闲时 北京时间（UTC+8）00:30–08:30；已暂停 1 个任务编辑闲时停止自主关闭闲时计划开始（闲时）◆ v2 闲时+开始时间双门闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30到开始时间 2027-01-01 10:30 且处于闲时后才自动开始；闲时 北京时间（UTC+8）00:30–08:30；当前峰值编辑闲时停止自主关闭闲时清除开始自主进行中◆ v3 手动自定义开始时间开始 2026-12-28 09:00已到开始时间且未停止：自动确认分工/开工/验收、自动回答、自动放行审批与重叠提示编辑开始停止自主清除开始",
+      "windowLine": "闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前峰值下一闲时 12-29 11:47（闲时说明以 BX-1 T-3 契约为准；官方时段调整后随宿主配置更新）",
+      "phase": "peak",
+      "msRows": [
+        {
+          "text": "等待闲时（峰值暂停）◆ v1 闲时纯勾选闲时 北京时间（UTC+8）00:30–08:30当前峰值：峰值已自动停止，等待下一闲时 12-29 11:47自动恢复；闲时 北京时间（UTC+8）00:30–08:30；已暂停 1 个任务编辑闲时停止自主关闭闲时",
+          "offpeak": "true",
+          "chip": "等待闲时（峰值暂停）",
+          "actions": [
+            "编辑闲时",
+            "停止自主",
+            "关闭闲时"
+          ]
+        },
+        {
+          "text": "计划开始（闲时）◆ v2 闲时+开始时间双门闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30到开始时间 2027-01-01 10:30 且处于闲时后才自动开始；闲时 北京时间（UTC+8）00:30–08:30；当前峰值编辑闲时停止自主关闭闲时清除开始",
+          "offpeak": "true",
+          "chip": "计划开始（闲时）",
+          "actions": [
+            "编辑闲时",
+            "停止自主",
+            "关闭闲时",
+            "清除开始"
+          ]
+        },
+        {
+          "text": "自主进行中◆ v3 手动自定义开始时间开始 2026-12-28 09:00已到开始时间且未停止：自动确认分工/开工/验收、自动回答、自动放行审批与重叠提示编辑开始停止自主清除开始",
+          "offpeak": "false",
+          "chip": "自主进行中",
+          "actions": [
+            "编辑开始",
+            "停止自主",
+            "清除开始"
+          ]
+        }
+      ],
+      "stats": [
+        "进度0/6",
+        "待验收1",
+        "阻塞0",
+        "暂停1",
+        "自动验收关"
+      ],
+      "planNote": ""
+    },
+    "audit": [
+      {
+        "action": "gate2_confirmed",
+        "text": "自动自动确认开工T-412-29 05:41 · ◆ v3 手动自定义开始时间已到开始时间：自动确认开工"
+      },
+      {
+        "action": "task_paused_off_peak",
+        "text": "自动峰值自动暂停T-1闲时12-29 04:29 · ◆ v1 闲时纯勾选峰值时段自动暂停（北京时间 14:30，闲时 00:30–08:30）；保留进度不变原因：peak_hour"
+      },
+      {
+        "action": "task_resumed_off_peak",
+        "text": "自动下一闲时自动恢复T-1闲时12-29 03:17 · ◆ v1 闲时纯勾选下一闲时自动恢复（保留原 attempt=1）"
+      },
+      {
+        "action": "plan_confirmed",
+        "text": "自动自动确认分工方案PL-80闲时12-29 02:05 · ◆ v1 闲时纯勾选闲时时段（北京时间 00:30–08:30）：自动确认 PL-80（重叠自动放行）"
+      }
+    ]
+  },
+  "offpeak-task-paused-1440": {
+    "scenario": "detail",
+    "phase": "peak",
+    "width": 1416,
+    "height": 861,
+    "calls": [],
+    "fixtures": {
+      "offPeakWindow": {
+        "timezone": "Asia/Shanghai",
+        "utcOffsetMinutes": 480,
+        "start": "00:30",
+        "end": "08:30",
+        "startHour": 0,
+        "startMinute": 30,
+        "endHour": 8,
+        "endMinute": 30,
+        "label": "闲时（DeepSeek 半价时段）",
+        "note": "北京时间（UTC+8）00:30–08:30，左闭右开；以 DeepSeek 官方现行半价时段为准，集中配置便于调整",
+        "active": false,
+        "phase": "peak",
+        "localDate": "2026-12-29",
+        "localTime": "14:30",
+        "windowStartMs": 1798503442089,
+        "windowEndMs": 1798510642089,
+        "nextOffPeakStartMs": 1798514242089,
+        "nextOffPeakEndMs": 1798517842089,
+        "nextOffPeakStartAt": "2026-12-29T03:47:22.089Z",
+        "nextOffPeakEndAt": "2026-12-29T11:47:22.089Z"
+      },
+      "resumeAt": "2026-12-29T03:47:22.089Z"
+    },
+    "detail": {
+      "text": "T-1 · 闲时运行中的任务（峰值自动暂停）✕暂停P1 阿构系统工程师管家已授权峰值暂停（闲时调度）：下一闲时 12-29 11:47 自动恢复；闲时 北京时间（UTC+8）00:30–08:30。保留原 attempt/分支/worktree/进度，不重新派发或重复完成；可手动取消任务。已暂停 0 次自动恢复记录保留。 自主与自动操作峰值暂停◆ v1 闲时纯勾选 · 闲时 北京时间（UTC+8）00:30–08:30自动操作记录 2 条（点击展开审计） 自动峰值自动暂停T-1闲时12-29 04:29 · ◆ v1 闲时纯勾选峰值时段自动暂停（北京时间 14:30，闲时 00:30–08:30）；保留进度不变原因：peak_hour 自动下一闲时自动恢复T-1闲时12-29 03:17 · ◆ v1 闲时纯勾选下一闲时自动恢复（保留原 attempt=1）峰值已自动暂停：保留原 attempt/分支/worktree/进度，等待下一闲时自动恢复；取消勾选闲时或停止自主后不会按闲时恢复，可手动取消任务。取消任务任务信息描述M-1 闲时任务验收标准可验证前置依赖（无）后继任务（无）截止 / 里程碑2026-12-31 ｜ ◆ v1 闲时纯勾选标签（无）来源需求手动创建分支 / worktree（尚未创建）PR（无）时间创建 12-26 09:17 ｜ 更新 12-28 09:17队列位置—打开协作框会话打开管家会话产物（0）暂无产物。协作框回报时可在 artifacts 中附上文件路径或链接。事件时间线（0）编辑任务关闭",
+      "pausedBanner": "峰值暂停（闲时调度）：下一闲时 12-29 11:47 自动恢复；闲时 北京时间（UTC+8）00:30–08:30。保留原 attempt/分支/worktree/进度，不重新派发或重复完成；可手动取消任务。已暂停 0 次自动恢复记录保留。",
+      "chip": "峰值暂停",
+      "autoSection": "自主与自动操作峰值暂停◆ v1 闲时纯勾选 · 闲时 北京时间（UTC+8）00:30–08:30自动操作记录 2 条（点击展开审计） 自动峰值自动暂停T-1闲时12-29 04:29 · ◆ v1 闲时纯勾选峰值时段自动暂停（北京时间 14:30，闲时 00:30–08:30）；保留进度不变原因：peak_hour 自动下一闲时自动恢复T-1闲时12-29 03:17 · ◆ v1 闲时纯勾选下一闲时自动恢复（保留原 attempt=1）峰值已自动暂停：保留原 attempt/分支/worktree/进度，等待下一闲时自动恢复；取消勾选闲时或停止自主后不会按闲时恢复，可手动取消任务。",
+      "buttons": [
+        "✕",
+        "取消任务",
+        "打开协作框会话",
+        "打开管家会话",
+        "编辑任务",
+        "关闭"
+      ],
+      "audit": [
+        "自动峰值自动暂停T-1闲时12-29 04:29 · ◆ v1 闲时纯勾选峰值时段自动暂停（北京时间 14:30，闲时 00:30–08:30）；保留进度不变原因：peak_hour",
+        "自动下一闲时自动恢复T-1闲时12-29 03:17 · ◆ v1 闲时纯勾选下一闲时自动恢复（保留原 attempt=1）"
+      ]
+    }
+  },
+  "offpeak-time-off-1440": {
+    "scenario": "time",
+    "phase": "off_peak",
+    "width": 1416,
+    "height": 861,
+    "calls": [],
+    "fixtures": {
+      "offPeakWindow": {
+        "timezone": "Asia/Shanghai",
+        "utcOffsetMinutes": 480,
+        "start": "00:30",
+        "end": "08:30",
+        "startHour": 0,
+        "startMinute": 30,
+        "endHour": 8,
+        "endMinute": 30,
+        "label": "闲时（DeepSeek 半价时段）",
+        "note": "北京时间（UTC+8）00:30–08:30，左闭右开；以 DeepSeek 官方现行半价时段为准，集中配置便于调整",
+        "active": true,
+        "phase": "off_peak",
+        "localDate": "2026-12-29",
+        "localTime": "02:15",
+        "windowStartMs": 1798503445039,
+        "windowEndMs": 1798510645039,
+        "nextOffPeakStartMs": 1798514245039,
+        "nextOffPeakEndMs": 1798517845039,
+        "nextOffPeakStartAt": "2026-12-29T01:18:25.039Z",
+        "nextOffPeakEndAt": "2026-12-29T02:17:25.039Z"
+      },
+      "resumeAt": "2026-12-29T03:47:25.039Z"
+    },
+    "headers": [
+      {
+        "section": "M-1",
+        "status": "active",
+        "offpeak": "true",
+        "title": "◆ v1 闲时纯勾选",
+        "chip": "闲时运行中",
+        "start": "闲时 北京时间（UTC+8）00:30–08:30",
+        "actions": [
+          "编辑闲时",
+          "停止自主",
+          "关闭闲时"
+        ],
+        "groups": [
+          {
+            "key": "active",
+            "label": "进行中",
+            "count": 2,
+            "rows": [
+              {
+                "id": "T-6",
+                "status": "review",
+                "text": "知微提示词调律师T-6P1闲时范围内的待验收任务待验收临近 2026-12-30"
+              },
+              {
+                "id": "T-1",
+                "status": "running",
+                "text": "阿构系统工程师T-1P1闲时运行中的任务（峰值自动暂停）执行中临近 2026-12-31"
+              }
+            ]
+          },
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-2",
+                "status": "ready",
+                "text": "知微提示词调律师T-2P1闲时范围内的就绪任务就绪临近 2027-01-01"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-2",
+        "status": "scheduled",
+        "offpeak": "true",
+        "title": "◆ v2 闲时+开始时间双门",
+        "chip": "计划开始（闲时）",
+        "start": "闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "关闭闲时",
+          "清除开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-3",
+                "status": "ready",
+                "text": "言溪对话设计师T-3P0闲时双门的就绪任务就绪临近 2027-01-03"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-3",
+        "status": "active",
+        "offpeak": "false",
+        "title": "◆ v3 手动自定义开始时间",
+        "chip": "自主进行中",
+        "start": "开始 2026-12-28 09:00",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "清除开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-4",
+                "status": "todo",
+                "text": "阿构系统工程师T-4P2自定义开始时间的手动任务待办临近 2027-01-02"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-4",
+        "status": "disabled",
+        "offpeak": "false",
+        "title": "◆ v4 手动里程碑",
+        "chip": "",
+        "start": "",
+        "actions": [
+          "设置开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-5",
+                "status": "todo",
+                "text": "绘野界面设计师T-5P3无开始时间的手动任务待办临近 2027-01-04"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      }
+    ],
+    "overflow": {
+      "docScroll": 1416,
+      "docClient": 1416,
+      "viewOverflow": 0
+    },
+    "panelText": "自主里程碑2 个自主进行中计划开始 1到点且未停止（或闲时窗口内）时，系统自动确认分工/开工/验收、自动回答并放行审批与重叠提示。自动操作记录 4 展开 闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前闲时闲时结束 12-29 10:17（闲时说明以 BX-1 T-3 契约为准；官方时段调整后随宿主配置更新）闲时运行中◆ v1 闲时纯勾选闲时 北京时间（UTC+8）00:30–08:30闲时窗口 北京时间（UTC+8）00:30–08:30 · 当前闲时：自动确认/开工/验收/回答/审批与重叠放行编辑闲时停止自主关闭闲时计划开始（闲时）◆ v2 闲时+开始时间双门闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30到开始时间 2027-01-01 10:30 且处于闲时后才自动开始；闲时 北京时间（UTC+8）00:30–08:30；当前闲时编辑闲时停止自主关闭闲时清除开始自主进行中◆ v3 手动自定义开始时间开始 2026-12-28 09:00已到开始时间且未停止：自动确认分工/开工/验收、自动回答、自动放行审批与重叠提示编辑开始停止自主清除开始",
+    "windowLine": "闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前闲时闲时结束 12-29 10:17（闲时说明以 BX-1 T-3 契约为准；官方时段调整后随宿主配置更新）"
+  },
+  "offpeak-time-peak-1440": {
+    "scenario": "time",
+    "phase": "peak",
+    "width": 1416,
+    "height": 861,
+    "calls": [],
+    "fixtures": {
+      "offPeakWindow": {
+        "timezone": "Asia/Shanghai",
+        "utcOffsetMinutes": 480,
+        "start": "00:30",
+        "end": "08:30",
+        "startHour": 0,
+        "startMinute": 30,
+        "endHour": 8,
+        "endMinute": 30,
+        "label": "闲时（DeepSeek 半价时段）",
+        "note": "北京时间（UTC+8）00:30–08:30，左闭右开；以 DeepSeek 官方现行半价时段为准，集中配置便于调整",
+        "active": false,
+        "phase": "peak",
+        "localDate": "2026-12-29",
+        "localTime": "14:30",
+        "windowStartMs": 1798503447845,
+        "windowEndMs": 1798510647845,
+        "nextOffPeakStartMs": 1798514247845,
+        "nextOffPeakEndMs": 1798517847845,
+        "nextOffPeakStartAt": "2026-12-29T03:47:27.845Z",
+        "nextOffPeakEndAt": "2026-12-29T11:47:27.845Z"
+      },
+      "resumeAt": "2026-12-29T03:47:27.845Z"
+    },
+    "headers": [
+      {
+        "section": "M-1",
+        "status": "scheduled",
+        "offpeak": "true",
+        "title": "◆ v1 闲时纯勾选",
+        "chip": "等待闲时（峰值暂停）",
+        "start": "闲时 北京时间（UTC+8）00:30–08:30",
+        "actions": [
+          "编辑闲时",
+          "停止自主",
+          "关闭闲时"
+        ],
+        "groups": [
+          {
+            "key": "active",
+            "label": "进行中",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-6",
+                "status": "review",
+                "text": "知微提示词调律师T-6P1闲时范围内的待验收任务待验收临近 2026-12-30"
+              }
+            ]
+          },
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-2",
+                "status": "ready",
+                "text": "知微提示词调律师T-2P1闲时范围内的就绪任务就绪临近 2027-01-01"
+              }
+            ]
+          },
+          {
+            "key": "paused",
+            "label": "暂停",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-1",
+                "status": "paused",
+                "text": "阿构系统工程师T-1P1闲时运行中的任务（峰值自动暂停）暂停临近 2026-12-31"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-2",
+        "status": "scheduled",
+        "offpeak": "true",
+        "title": "◆ v2 闲时+开始时间双门",
+        "chip": "计划开始（闲时）",
+        "start": "闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "关闭闲时",
+          "清除开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-3",
+                "status": "ready",
+                "text": "言溪对话设计师T-3P0闲时双门的就绪任务就绪临近 2027-01-03"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-3",
+        "status": "active",
+        "offpeak": "false",
+        "title": "◆ v3 手动自定义开始时间",
+        "chip": "自主进行中",
+        "start": "开始 2026-12-28 09:00",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "清除开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-4",
+                "status": "todo",
+                "text": "阿构系统工程师T-4P2自定义开始时间的手动任务待办临近 2027-01-02"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-4",
+        "status": "disabled",
+        "offpeak": "false",
+        "title": "◆ v4 手动里程碑",
+        "chip": "",
+        "start": "",
+        "actions": [
+          "设置开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-5",
+                "status": "todo",
+                "text": "绘野界面设计师T-5P3无开始时间的手动任务待办临近 2027-01-04"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      }
+    ],
+    "overflow": {
+      "docScroll": 1416,
+      "docClient": 1416,
+      "viewOverflow": 0
+    },
+    "panelText": "自主里程碑1 个自主进行中计划开始 2到点且未停止（或闲时窗口内）时，系统自动确认分工/开工/验收、自动回答并放行审批与重叠提示。自动操作记录 4 展开 闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前峰值下一闲时 12-29 11:47（闲时说明以 BX-1 T-3 契约为准；官方时段调整后随宿主配置更新）等待闲时（峰值暂停）◆ v1 闲时纯勾选闲时 北京时间（UTC+8）00:30–08:30当前峰值：峰值已自动停止，等待下一闲时 12-29 11:47自动恢复；闲时 北京时间（UTC+8）00:30–08:30；已暂停 1 个任务编辑闲时停止自主关闭闲时计划开始（闲时）◆ v2 闲时+开始时间双门闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30到开始时间 2027-01-01 10:30 且处于闲时后才自动开始；闲时 北京时间（UTC+8）00:30–08:30；当前峰值编辑闲时停止自主关闭闲时清除开始自主进行中◆ v3 手动自定义开始时间开始 2026-12-28 09:00已到开始时间且未停止：自动确认分工/开工/验收、自动回答、自动放行审批与重叠提示编辑开始停止自主清除开始",
+    "windowLine": "闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前峰值下一闲时 12-29 11:47（闲时说明以 BX-1 T-3 契约为准；官方时段调整后随宿主配置更新）"
+  },
+  "offpeak-time-peak-1024": {
+    "scenario": "time",
+    "phase": "peak",
+    "width": 1000,
+    "height": 761,
+    "calls": [],
+    "fixtures": {
+      "offPeakWindow": {
+        "timezone": "Asia/Shanghai",
+        "utcOffsetMinutes": 480,
+        "start": "00:30",
+        "end": "08:30",
+        "startHour": 0,
+        "startMinute": 30,
+        "endHour": 8,
+        "endMinute": 30,
+        "label": "闲时（DeepSeek 半价时段）",
+        "note": "北京时间（UTC+8）00:30–08:30，左闭右开；以 DeepSeek 官方现行半价时段为准，集中配置便于调整",
+        "active": false,
+        "phase": "peak",
+        "localDate": "2026-12-29",
+        "localTime": "14:30",
+        "windowStartMs": 1798503456926,
+        "windowEndMs": 1798510656926,
+        "nextOffPeakStartMs": 1798514256926,
+        "nextOffPeakEndMs": 1798517856926,
+        "nextOffPeakStartAt": "2026-12-29T03:47:36.926Z",
+        "nextOffPeakEndAt": "2026-12-29T11:47:36.926Z"
+      },
+      "resumeAt": "2026-12-29T03:47:36.926Z"
+    },
+    "headers": [
+      {
+        "section": "M-1",
+        "status": "scheduled",
+        "offpeak": "true",
+        "title": "◆ v1 闲时纯勾选",
+        "chip": "等待闲时（峰值暂停）",
+        "start": "闲时 北京时间（UTC+8）00:30–08:30",
+        "actions": [
+          "编辑闲时",
+          "停止自主",
+          "关闭闲时"
+        ],
+        "groups": [
+          {
+            "key": "active",
+            "label": "进行中",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-6",
+                "status": "review",
+                "text": "知微提示词调律师T-6P1闲时范围内的待验收任务待验收临近 2026-12-30"
+              }
+            ]
+          },
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-2",
+                "status": "ready",
+                "text": "知微提示词调律师T-2P1闲时范围内的就绪任务就绪临近 2027-01-01"
+              }
+            ]
+          },
+          {
+            "key": "paused",
+            "label": "暂停",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-1",
+                "status": "paused",
+                "text": "阿构系统工程师T-1P1闲时运行中的任务（峰值自动暂停）暂停临近 2026-12-31"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-2",
+        "status": "scheduled",
+        "offpeak": "true",
+        "title": "◆ v2 闲时+开始时间双门",
+        "chip": "计划开始（闲时）",
+        "start": "闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "关闭闲时",
+          "清除开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-3",
+                "status": "ready",
+                "text": "言溪对话设计师T-3P0闲时双门的就绪任务就绪临近 2027-01-03"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-3",
+        "status": "active",
+        "offpeak": "false",
+        "title": "◆ v3 手动自定义开始时间",
+        "chip": "自主进行中",
+        "start": "开始 2026-12-28 09:00",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "清除开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-4",
+                "status": "todo",
+                "text": "阿构系统工程师T-4P2自定义开始时间的手动任务待办临近 2027-01-02"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-4",
+        "status": "disabled",
+        "offpeak": "false",
+        "title": "◆ v4 手动里程碑",
+        "chip": "",
+        "start": "",
+        "actions": [
+          "设置开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-5",
+                "status": "todo",
+                "text": "绘野界面设计师T-5P3无开始时间的手动任务待办临近 2027-01-04"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      }
+    ],
+    "overflow": {
+      "docScroll": 1000,
+      "docClient": 1000,
+      "viewOverflow": 0
+    },
+    "panelText": "自主里程碑1 个自主进行中计划开始 2到点且未停止（或闲时窗口内）时，系统自动确认分工/开工/验收、自动回答并放行审批与重叠提示。自动操作记录 4 展开 闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前峰值下一闲时 12-29 11:47（闲时说明以 BX-1 T-3 契约为准；官方时段调整后随宿主配置更新）等待闲时（峰值暂停）◆ v1 闲时纯勾选闲时 北京时间（UTC+8）00:30–08:30当前峰值：峰值已自动停止，等待下一闲时 12-29 11:47自动恢复；闲时 北京时间（UTC+8）00:30–08:30；已暂停 1 个任务编辑闲时停止自主关闭闲时计划开始（闲时）◆ v2 闲时+开始时间双门闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30到开始时间 2027-01-01 10:30 且处于闲时后才自动开始；闲时 北京时间（UTC+8）00:30–08:30；当前峰值编辑闲时停止自主关闭闲时清除开始自主进行中◆ v3 手动自定义开始时间开始 2026-12-28 09:00已到开始时间且未停止：自动确认分工/开工/验收、自动回答、自动放行审批与重叠提示编辑开始停止自主清除开始",
+    "windowLine": "闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前峰值下一闲时 12-29 11:47（闲时说明以 BX-1 T-3 契约为准；官方时段调整后随宿主配置更新）"
+  },
+  "offpeak-time-peak-760": {
+    "scenario": "time",
+    "phase": "peak",
+    "width": 736,
+    "height": 761,
+    "calls": [],
+    "fixtures": {
+      "offPeakWindow": {
+        "timezone": "Asia/Shanghai",
+        "utcOffsetMinutes": 480,
+        "start": "00:30",
+        "end": "08:30",
+        "startHour": 0,
+        "startMinute": 30,
+        "endHour": 8,
+        "endMinute": 30,
+        "label": "闲时（DeepSeek 半价时段）",
+        "note": "北京时间（UTC+8）00:30–08:30，左闭右开；以 DeepSeek 官方现行半价时段为准，集中配置便于调整",
+        "active": false,
+        "phase": "peak",
+        "localDate": "2026-12-29",
+        "localTime": "14:30",
+        "windowStartMs": 1798503459782,
+        "windowEndMs": 1798510659782,
+        "nextOffPeakStartMs": 1798514259782,
+        "nextOffPeakEndMs": 1798517859782,
+        "nextOffPeakStartAt": "2026-12-29T03:47:39.782Z",
+        "nextOffPeakEndAt": "2026-12-29T11:47:39.782Z"
+      },
+      "resumeAt": "2026-12-29T03:47:39.782Z"
+    },
+    "headers": [
+      {
+        "section": "M-1",
+        "status": "scheduled",
+        "offpeak": "true",
+        "title": "◆ v1 闲时纯勾选",
+        "chip": "等待闲时（峰值暂停）",
+        "start": "闲时 北京时间（UTC+8）00:30–08:30",
+        "actions": [
+          "编辑闲时",
+          "停止自主",
+          "关闭闲时"
+        ],
+        "groups": [
+          {
+            "key": "active",
+            "label": "进行中",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-6",
+                "status": "review",
+                "text": "知微提示词调律师T-6P1闲时范围内的待验收任务待验收临近 2026-12-30"
+              }
+            ]
+          },
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-2",
+                "status": "ready",
+                "text": "知微提示词调律师T-2P1闲时范围内的就绪任务就绪临近 2027-01-01"
+              }
+            ]
+          },
+          {
+            "key": "paused",
+            "label": "暂停",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-1",
+                "status": "paused",
+                "text": "阿构系统工程师T-1P1闲时运行中的任务（峰值自动暂停）暂停临近 2026-12-31"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-2",
+        "status": "scheduled",
+        "offpeak": "true",
+        "title": "◆ v2 闲时+开始时间双门",
+        "chip": "计划开始（闲时）",
+        "start": "闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "关闭闲时",
+          "清除开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-3",
+                "status": "ready",
+                "text": "言溪对话设计师T-3P0闲时双门的就绪任务就绪临近 2027-01-03"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-3",
+        "status": "active",
+        "offpeak": "false",
+        "title": "◆ v3 手动自定义开始时间",
+        "chip": "自主进行中",
+        "start": "开始 2026-12-28 09:00",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "清除开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-4",
+                "status": "todo",
+                "text": "阿构系统工程师T-4P2自定义开始时间的手动任务待办临近 2027-01-02"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-4",
+        "status": "disabled",
+        "offpeak": "false",
+        "title": "◆ v4 手动里程碑",
+        "chip": "",
+        "start": "",
+        "actions": [
+          "设置开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-5",
+                "status": "todo",
+                "text": "绘野界面设计师T-5P3无开始时间的手动任务待办临近 2027-01-04"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      }
+    ],
+    "overflow": {
+      "docScroll": 736,
+      "docClient": 736,
+      "viewOverflow": 0
+    },
+    "panelText": "自主里程碑1 个自主进行中计划开始 2到点且未停止（或闲时窗口内）时，系统自动确认分工/开工/验收、自动回答并放行审批与重叠提示。自动操作记录 4 展开 闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前峰值下一闲时 12-29 11:47（闲时说明以 BX-1 T-3 契约为准；官方时段调整后随宿主配置更新）等待闲时（峰值暂停）◆ v1 闲时纯勾选闲时 北京时间（UTC+8）00:30–08:30当前峰值：峰值已自动停止，等待下一闲时 12-29 11:47自动恢复；闲时 北京时间（UTC+8）00:30–08:30；已暂停 1 个任务编辑闲时停止自主关闭闲时计划开始（闲时）◆ v2 闲时+开始时间双门闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30到开始时间 2027-01-01 10:30 且处于闲时后才自动开始；闲时 北京时间（UTC+8）00:30–08:30；当前峰值编辑闲时停止自主关闭闲时清除开始自主进行中◆ v3 手动自定义开始时间开始 2026-12-28 09:00已到开始时间且未停止：自动确认分工/开工/验收、自动回答、自动放行审批与重叠提示编辑开始停止自主清除开始",
+    "windowLine": "闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前峰值下一闲时 12-29 11:47（闲时说明以 BX-1 T-3 契约为准；官方时段调整后随宿主配置更新）"
+  },
+  "offpeak-modal-1440": {
+    "scenario": "modal",
+    "phase": "peak",
+    "width": 1416,
+    "height": 861,
+    "calls": [
+      {
+        "action": "saveMilestone",
+        "payload": {
+          "action": "saveMilestone",
+          "projectId": "P-15",
+          "id": "M-4",
+          "name": "v4 手动里程碑",
+          "description": "未勾选闲时且无开始时间",
+          "dueDate": "2027-01-18",
+          "startAt": null,
+          "offPeak": true
+        }
+      },
+      {
+        "action": "saveMilestone",
+        "payload": {
+          "action": "saveMilestone",
+          "projectId": "P-15",
+          "id": "M-4",
+          "name": "v4 手动里程碑",
+          "description": "未勾选闲时且无开始时间",
+          "dueDate": "2027-01-18",
+          "startAt": null,
+          "offPeak": false
+        }
+      },
+      {
+        "action": "saveMilestone",
+        "payload": {
+          "action": "saveMilestone",
+          "projectId": "P-15",
+          "id": "M-4",
+          "name": "v4 手动里程碑",
+          "description": "未勾选闲时且无开始时间",
+          "dueDate": "2027-01-18",
+          "startAt": null,
+          "offPeak": false
+        }
+      }
+    ],
+    "fixtures": {
+      "offPeakWindow": {
+        "timezone": "Asia/Shanghai",
+        "utcOffsetMinutes": 480,
+        "start": "00:30",
+        "end": "08:30",
+        "startHour": 0,
+        "startMinute": 30,
+        "endHour": 8,
+        "endMinute": 30,
+        "label": "闲时（DeepSeek 半价时段）",
+        "note": "北京时间（UTC+8）00:30–08:30，左闭右开；以 DeepSeek 官方现行半价时段为准，集中配置便于调整",
+        "active": false,
+        "phase": "peak",
+        "localDate": "2026-12-29",
+        "localTime": "14:30",
+        "windowStartMs": 1798503462859,
+        "windowEndMs": 1798510662859,
+        "nextOffPeakStartMs": 1798514262859,
+        "nextOffPeakEndMs": 1798517862859,
+        "nextOffPeakStartAt": "2026-12-29T03:47:42.859Z",
+        "nextOffPeakEndAt": "2026-12-29T11:47:42.859Z"
+      },
+      "resumeAt": "2026-12-29T03:47:42.859Z"
+    },
+    "m4Before": {
+      "title": "编辑里程碑✕",
+      "checkboxChecked": false,
+      "checkboxLabel": "闲时（DeepSeek 半价时段）",
+      "windowText": "北京时间（UTC+8）00:30–08:30",
+      "windowLine": "当前峰值下一闲时 12-29 11:47左闭右开：00:30 含、08:30 不含；以 DeepSeek 官方现行半价时段为准",
+      "statusText": "",
+      "chip": "",
+      "startValue": "",
+      "stopButton": false,
+      "error": "",
+      "text": "编辑里程碑✕名称 *说明未勾选闲时且无开始时间截止日期开始时间（可选 · 本地时区）本地墙上时间，分钟精度。未到开始时间不派发该里程碑任务；到点且未停止时进入全面自主：自动确认分工（重叠自动放行）、自动开工、自动验收、自动回答管家/协作框问题并自动放行命令/工具审批。清空开始时间 = 移除该时间门；「停止自主」保留开始时间/闲时设置但停止后续自动推进，回到人工确认；已发生的自动操作与记录不撤销。闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前峰值下一闲时 12-29 11:47左闭右开：00:30 含、08:30 不含；以 DeepSeek 官方现行半价时段为准勾选并保存后：闲时（DeepSeek 半价时段）（北京时间（UTC+8）00:30–08:30）内自动开始/恢复；峰值时段自动暂停并等待下一闲时。可直接勾选（无需开始时间），也可与上方开始时间组合为双门（需已到开始时间且在闲时）。取消勾选并保存后不再按闲时调度；未勾选时保持原手动/自定义自主时间规则。保存失败或开始时间异常时会在此处显示可读错误/「开始时间无效」状态；修改闲时会清除既有停止标记（T-3 契约），相同值保存保留停止标记。取消保存"
+    },
+    "m4Checked": {
+      "title": "编辑里程碑✕",
+      "checkboxChecked": true,
+      "checkboxLabel": "闲时（DeepSeek 半价时段）",
+      "windowText": "北京时间（UTC+8）00:30–08:30",
+      "windowLine": "当前峰值下一闲时 12-29 11:47左闭右开：00:30 含、08:30 不含；以 DeepSeek 官方现行半价时段为准",
+      "statusText": "",
+      "chip": "",
+      "startValue": "",
+      "stopButton": false,
+      "error": "",
+      "text": "编辑里程碑✕名称 *说明未勾选闲时且无开始时间截止日期开始时间（可选 · 本地时区）本地墙上时间，分钟精度。未到开始时间不派发该里程碑任务；到点且未停止时进入全面自主：自动确认分工（重叠自动放行）、自动开工、自动验收、自动回答管家/协作框问题并自动放行命令/工具审批。清空开始时间 = 移除该时间门；「停止自主」保留开始时间/闲时设置但停止后续自动推进，回到人工确认；已发生的自动操作与记录不撤销。闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前峰值下一闲时 12-29 11:47左闭右开：00:30 含、08:30 不含；以 DeepSeek 官方现行半价时段为准勾选并保存后：闲时（DeepSeek 半价时段）（北京时间（UTC+8）00:30–08:30）内自动开始/恢复；峰值时段自动暂停并等待下一闲时。可直接勾选（无需开始时间），也可与上方开始时间组合为双门（需已到开始时间且在闲时）。取消勾选并保存后不再按闲时调度；未勾选时保持原手动/自定义自主时间规则。保存失败或开始时间异常时会在此处显示可读错误/「开始时间无效」状态；修改闲时会清除既有停止标记（T-3 契约），相同值保存保留停止标记。取消保存"
+    },
+    "m4RowAfter": "M-4v4 手动里程碑未勾选闲时且无开始时间2027-01-18等待闲时（峰值暂停）闲时 北京时间（UTC+8）00:30–08:30编辑删除",
+    "m4Reopened": {
+      "title": "编辑里程碑✕",
+      "checkboxChecked": true,
+      "checkboxLabel": "闲时（DeepSeek 半价时段）",
+      "windowText": "北京时间（UTC+8）00:30–08:30",
+      "windowLine": "当前峰值下一闲时 12-29 11:47左闭右开：00:30 含、08:30 不含；以 DeepSeek 官方现行半价时段为准",
+      "statusText": "等待闲时（峰值暂停）闲时 北京时间（UTC+8）00:30–08:30 · 改时间/闲时勾选或清除后需保存生效停止自主",
+      "chip": "等待闲时（峰值暂停）",
+      "startValue": "",
+      "stopButton": true,
+      "error": "",
+      "text": "编辑里程碑✕名称 *说明未勾选闲时且无开始时间截止日期开始时间（可选 · 本地时区）本地墙上时间，分钟精度。未到开始时间不派发该里程碑任务；到点且未停止时进入全面自主：自动确认分工（重叠自动放行）、自动开工、自动验收、自动回答管家/协作框问题并自动放行命令/工具审批。清空开始时间 = 移除该时间门；「停止自主」保留开始时间/闲时设置但停止后续自动推进，回到人工确认；已发生的自动操作与记录不撤销。闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前峰值下一闲时 12-29 11:47左闭右开：00:30 含、08:30 不含；以 DeepSeek 官方现行半价时段为准勾选并保存后：闲时（DeepSeek 半价时段）（北京时间（UTC+8）00:30–08:30）内自动开始/恢复；峰值时段自动暂停并等待下一闲时。可直接勾选（无需开始时间），也可与上方开始时间组合为双门（需已到开始时间且在闲时）。取消勾选并保存后不再按闲时调度；未勾选时保持原手动/自定义自主时间规则。等待闲时（峰值暂停）闲时 北京时间（UTC+8）00:30–08:30 · 改时间/闲时勾选或清除后需保存生效停止自主保存失败或开始时间异常时会在此处显示可读错误/「开始时间无效」状态；修改闲时会清除既有停止标记（T-3 契约），相同值保存保留停止标记。取消保存"
+    },
+    "m4Unchecked": {
+      "title": "编辑里程碑✕",
+      "checkboxChecked": false,
+      "checkboxLabel": "闲时（DeepSeek 半价时段）",
+      "windowText": "北京时间（UTC+8）00:30–08:30",
+      "windowLine": "当前峰值下一闲时 12-29 11:47左闭右开：00:30 含、08:30 不含；以 DeepSeek 官方现行半价时段为准",
+      "statusText": "等待闲时（峰值暂停）闲时 北京时间（UTC+8）00:30–08:30 · 改时间/闲时勾选或清除后需保存生效停止自主",
+      "chip": "等待闲时（峰值暂停）",
+      "startValue": "",
+      "stopButton": true,
+      "error": "",
+      "text": "编辑里程碑✕名称 *说明未勾选闲时且无开始时间截止日期开始时间（可选 · 本地时区）本地墙上时间，分钟精度。未到开始时间不派发该里程碑任务；到点且未停止时进入全面自主：自动确认分工（重叠自动放行）、自动开工、自动验收、自动回答管家/协作框问题并自动放行命令/工具审批。清空开始时间 = 移除该时间门；「停止自主」保留开始时间/闲时设置但停止后续自动推进，回到人工确认；已发生的自动操作与记录不撤销。闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前峰值下一闲时 12-29 11:47左闭右开：00:30 含、08:30 不含；以 DeepSeek 官方现行半价时段为准勾选并保存后：闲时（DeepSeek 半价时段）（北京时间（UTC+8）00:30–08:30）内自动开始/恢复；峰值时段自动暂停并等待下一闲时。可直接勾选（无需开始时间），也可与上方开始时间组合为双门（需已到开始时间且在闲时）。取消勾选并保存后不再按闲时调度；未勾选时保持原手动/自定义自主时间规则。等待闲时（峰值暂停）闲时 北京时间（UTC+8）00:30–08:30 · 改时间/闲时勾选或清除后需保存生效停止自主保存失败或开始时间异常时会在此处显示可读错误/「开始时间无效」状态；修改闲时会清除既有停止标记（T-3 契约），相同值保存保留停止标记。取消保存"
+    },
+    "m4SaveError": {
+      "open": true,
+      "error": "模拟保存失败：无法写入里程碑（请稍后重试）",
+      "checkboxChecked": false
+    },
+    "m4ReopenedUnchecked": {
+      "title": "编辑里程碑✕",
+      "checkboxChecked": false,
+      "checkboxLabel": "闲时（DeepSeek 半价时段）",
+      "windowText": "北京时间（UTC+8）00:30–08:30",
+      "windowLine": "当前峰值下一闲时 12-29 11:47左闭右开：00:30 含、08:30 不含；以 DeepSeek 官方现行半价时段为准",
+      "statusText": "",
+      "chip": "",
+      "startValue": "",
+      "stopButton": false,
+      "error": "",
+      "text": "编辑里程碑✕名称 *说明未勾选闲时且无开始时间截止日期开始时间（可选 · 本地时区）本地墙上时间，分钟精度。未到开始时间不派发该里程碑任务；到点且未停止时进入全面自主：自动确认分工（重叠自动放行）、自动开工、自动验收、自动回答管家/协作框问题并自动放行命令/工具审批。清空开始时间 = 移除该时间门；「停止自主」保留开始时间/闲时设置但停止后续自动推进，回到人工确认；已发生的自动操作与记录不撤销。闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前峰值下一闲时 12-29 11:47左闭右开：00:30 含、08:30 不含；以 DeepSeek 官方现行半价时段为准勾选并保存后：闲时（DeepSeek 半价时段）（北京时间（UTC+8）00:30–08:30）内自动开始/恢复；峰值时段自动暂停并等待下一闲时。可直接勾选（无需开始时间），也可与上方开始时间组合为双门（需已到开始时间且在闲时）。取消勾选并保存后不再按闲时调度；未勾选时保持原手动/自定义自主时间规则。保存失败或开始时间异常时会在此处显示可读错误/「开始时间无效」状态；修改闲时会清除既有停止标记（T-3 契约），相同值保存保留停止标记。取消保存"
+    },
+    "m1Modal": {
+      "title": "编辑里程碑✕",
+      "checkboxChecked": true,
+      "checkboxLabel": "闲时（DeepSeek 半价时段）",
+      "windowText": "北京时间（UTC+8）00:30–08:30",
+      "windowLine": "当前峰值下一闲时 12-29 11:47左闭右开：00:30 含、08:30 不含；以 DeepSeek 官方现行半价时段为准",
+      "statusText": "等待闲时（峰值暂停）闲时 北京时间（UTC+8）00:30–08:30 · 改时间/闲时勾选或清除后需保存生效停止自主",
+      "chip": "等待闲时（峰值暂停）",
+      "startValue": "",
+      "stopButton": true,
+      "error": "",
+      "text": "编辑里程碑✕名称 *说明仅勾选闲时，无开始时间截止日期开始时间（可选 · 本地时区）本地墙上时间，分钟精度。未到开始时间不派发该里程碑任务；到点且未停止时进入全面自主：自动确认分工（重叠自动放行）、自动开工、自动验收、自动回答管家/协作框问题并自动放行命令/工具审批。清空开始时间 = 移除该时间门；「停止自主」保留开始时间/闲时设置但停止后续自动推进，回到人工确认；已发生的自动操作与记录不撤销。闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前峰值下一闲时 12-29 11:47左闭右开：00:30 含、08:30 不含；以 DeepSeek 官方现行半价时段为准勾选并保存后：闲时（DeepSeek 半价时段）（北京时间（UTC+8）00:30–08:30）内自动开始/恢复；峰值时段自动暂停并等待下一闲时。可直接勾选（无需开始时间），也可与上方开始时间组合为双门（需已到开始时间且在闲时）。取消勾选并保存后不再按闲时调度；未勾选时保持原手动/自定义自主时间规则。等待闲时（峰值暂停）闲时 北京时间（UTC+8）00:30–08:30 · 改时间/闲时勾选或清除后需保存生效停止自主保存失败或开始时间异常时会在此处显示可读错误/「开始时间无效」状态；修改闲时会清除既有停止标记（T-3 契约），相同值保存保留停止标记。取消保存"
+    }
+  },
+  "offpeak-disable-1440": {
+    "scenario": "disable",
+    "phase": "off_peak",
+    "width": 1416,
+    "height": 861,
+    "calls": [
+      {
+        "action": "saveMilestone",
+        "payload": {
+          "action": "saveMilestone",
+          "id": "M-1",
+          "name": "v1 闲时纯勾选",
+          "description": "仅勾选闲时，无开始时间",
+          "dueDate": "2027-01-05",
+          "startAt": null,
+          "offPeak": false,
+          "projectId": "P-15"
+        }
+      }
+    ],
+    "fixtures": {
+      "offPeakWindow": {
+        "timezone": "Asia/Shanghai",
+        "utcOffsetMinutes": 480,
+        "start": "00:30",
+        "end": "08:30",
+        "startHour": 0,
+        "startMinute": 30,
+        "endHour": 8,
+        "endMinute": 30,
+        "label": "闲时（DeepSeek 半价时段）",
+        "note": "北京时间（UTC+8）00:30–08:30，左闭右开；以 DeepSeek 官方现行半价时段为准，集中配置便于调整",
+        "active": true,
+        "phase": "off_peak",
+        "localDate": "2026-12-29",
+        "localTime": "02:15",
+        "windowStartMs": 1798503465777,
+        "windowEndMs": 1798510665777,
+        "nextOffPeakStartMs": 1798514265777,
+        "nextOffPeakEndMs": 1798517865777,
+        "nextOffPeakStartAt": "2026-12-29T01:18:45.777Z",
+        "nextOffPeakEndAt": "2026-12-29T02:17:45.777Z"
+      },
+      "resumeAt": "2026-12-29T03:47:45.777Z"
+    },
+    "before": [
+      {
+        "section": "M-1",
+        "status": "active",
+        "offpeak": "true",
+        "title": "◆ v1 闲时纯勾选",
+        "chip": "闲时运行中",
+        "start": "闲时 北京时间（UTC+8）00:30–08:30",
+        "actions": [
+          "编辑闲时",
+          "停止自主",
+          "关闭闲时"
+        ],
+        "groups": [
+          {
+            "key": "active",
+            "label": "进行中",
+            "count": 2,
+            "rows": [
+              {
+                "id": "T-6",
+                "status": "review",
+                "text": "知微提示词调律师T-6P1闲时范围内的待验收任务待验收临近 2026-12-30"
+              },
+              {
+                "id": "T-1",
+                "status": "running",
+                "text": "阿构系统工程师T-1P1闲时运行中的任务（峰值自动暂停）执行中临近 2026-12-31"
+              }
+            ]
+          },
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-2",
+                "status": "ready",
+                "text": "知微提示词调律师T-2P1闲时范围内的就绪任务就绪临近 2027-01-01"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-2",
+        "status": "scheduled",
+        "offpeak": "true",
+        "title": "◆ v2 闲时+开始时间双门",
+        "chip": "计划开始（闲时）",
+        "start": "闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "关闭闲时",
+          "清除开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-3",
+                "status": "ready",
+                "text": "言溪对话设计师T-3P0闲时双门的就绪任务就绪临近 2027-01-03"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-3",
+        "status": "active",
+        "offpeak": "false",
+        "title": "◆ v3 手动自定义开始时间",
+        "chip": "自主进行中",
+        "start": "开始 2026-12-28 09:00",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "清除开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-4",
+                "status": "todo",
+                "text": "阿构系统工程师T-4P2自定义开始时间的手动任务待办临近 2027-01-02"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-4",
+        "status": "disabled",
+        "offpeak": "false",
+        "title": "◆ v4 手动里程碑",
+        "chip": "",
+        "start": "",
+        "actions": [
+          "设置开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-5",
+                "status": "todo",
+                "text": "绘野界面设计师T-5P3无开始时间的手动任务待办临近 2027-01-04"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      }
+    ],
+    "after": [
+      {
+        "section": "M-1",
+        "status": "disabled",
+        "offpeak": "false",
+        "title": "◆ v1 闲时纯勾选",
+        "chip": "",
+        "start": "",
+        "actions": [
+          "设置开始"
+        ],
+        "groups": [
+          {
+            "key": "active",
+            "label": "进行中",
+            "count": 2,
+            "rows": [
+              {
+                "id": "T-6",
+                "status": "review",
+                "text": "知微提示词调律师T-6P1闲时范围内的待验收任务待验收临近 2026-12-30"
+              },
+              {
+                "id": "T-1",
+                "status": "running",
+                "text": "阿构系统工程师T-1P1闲时运行中的任务（峰值自动暂停）执行中临近 2026-12-31"
+              }
+            ]
+          },
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-2",
+                "status": "ready",
+                "text": "知微提示词调律师T-2P1闲时范围内的就绪任务就绪临近 2027-01-01"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-2",
+        "status": "scheduled",
+        "offpeak": "true",
+        "title": "◆ v2 闲时+开始时间双门",
+        "chip": "计划开始（闲时）",
+        "start": "闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "关闭闲时",
+          "清除开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-3",
+                "status": "ready",
+                "text": "言溪对话设计师T-3P0闲时双门的就绪任务就绪临近 2027-01-03"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-3",
+        "status": "active",
+        "offpeak": "false",
+        "title": "◆ v3 手动自定义开始时间",
+        "chip": "自主进行中",
+        "start": "开始 2026-12-28 09:00",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "清除开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-4",
+                "status": "todo",
+                "text": "阿构系统工程师T-4P2自定义开始时间的手动任务待办临近 2027-01-02"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-4",
+        "status": "disabled",
+        "offpeak": "false",
+        "title": "◆ v4 手动里程碑",
+        "chip": "",
+        "start": "",
+        "actions": [
+          "设置开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-5",
+                "status": "todo",
+                "text": "绘野界面设计师T-5P3无开始时间的手动任务待办临近 2027-01-04"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      }
+    ],
+    "headers": [
+      {
+        "section": "M-1",
+        "status": "disabled",
+        "offpeak": "false",
+        "title": "◆ v1 闲时纯勾选",
+        "chip": "",
+        "start": "",
+        "actions": [
+          "设置开始"
+        ],
+        "groups": [
+          {
+            "key": "active",
+            "label": "进行中",
+            "count": 2,
+            "rows": [
+              {
+                "id": "T-6",
+                "status": "review",
+                "text": "知微提示词调律师T-6P1闲时范围内的待验收任务待验收临近 2026-12-30"
+              },
+              {
+                "id": "T-1",
+                "status": "running",
+                "text": "阿构系统工程师T-1P1闲时运行中的任务（峰值自动暂停）执行中临近 2026-12-31"
+              }
+            ]
+          },
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-2",
+                "status": "ready",
+                "text": "知微提示词调律师T-2P1闲时范围内的就绪任务就绪临近 2027-01-01"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-2",
+        "status": "scheduled",
+        "offpeak": "true",
+        "title": "◆ v2 闲时+开始时间双门",
+        "chip": "计划开始（闲时）",
+        "start": "闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "关闭闲时",
+          "清除开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-3",
+                "status": "ready",
+                "text": "言溪对话设计师T-3P0闲时双门的就绪任务就绪临近 2027-01-03"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-3",
+        "status": "active",
+        "offpeak": "false",
+        "title": "◆ v3 手动自定义开始时间",
+        "chip": "自主进行中",
+        "start": "开始 2026-12-28 09:00",
+        "actions": [
+          "编辑开始",
+          "停止自主",
+          "清除开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-4",
+                "status": "todo",
+                "text": "阿构系统工程师T-4P2自定义开始时间的手动任务待办临近 2027-01-02"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      },
+      {
+        "section": "M-4",
+        "status": "disabled",
+        "offpeak": "false",
+        "title": "◆ v4 手动里程碑",
+        "chip": "",
+        "start": "",
+        "actions": [
+          "设置开始"
+        ],
+        "groups": [
+          {
+            "key": "todo",
+            "label": "待办",
+            "count": 1,
+            "rows": [
+              {
+                "id": "T-5",
+                "status": "todo",
+                "text": "绘野界面设计师T-5P3无开始时间的手动任务待办临近 2027-01-04"
+              }
+            ]
+          }
+        ],
+        "rowOverflow": 0,
+        "sectionOverflow": false
+      }
+    ],
+    "afterBoard": {
+      "cards": {
+        "T-3": {
+          "status": "ready",
+          "text": "言溪对话设计师P0T-3闲时双门的就绪任务截止 2027-01-03◆ v2 闲时+开始时间双门计划开始（闲时）暂不可派发：等待里程碑「v2 闲时+开始时间双门」开始时间到达后再派发",
+          "autonomyTag": "计划开始（闲时）",
+          "warnings": [
+            "暂不可派发：等待里程碑「v2 闲时+开始时间双门」开始时间到达后再派发"
+          ],
+          "tags": [
+            "◆ v2 闲时+开始时间双门",
+            "计划开始（闲时）"
+          ]
+        },
+        "T-2": {
+          "status": "ready",
+          "text": "知微提示词调律师P1T-2闲时范围内的就绪任务截止 2027-01-01◆ v1 闲时纯勾选",
+          "autonomyTag": "",
+          "warnings": [],
+          "tags": [
+            "◆ v1 闲时纯勾选"
+          ]
+        },
+        "T-4": {
+          "status": "todo",
+          "text": "阿构系统工程师P2T-4自定义开始时间的手动任务截止 2027-01-02◆ v3 手动自定义开始时间自主中自动 1",
+          "autonomyTag": "自主中",
+          "warnings": [],
+          "tags": [
+            "◆ v3 手动自定义开始时间",
+            "自主中",
+            "自动 1"
+          ]
+        },
+        "T-5": {
+          "status": "todo",
+          "text": "绘野界面设计师P3T-5无开始时间的手动任务截止 2027-01-04◆ v4 手动里程碑",
+          "autonomyTag": "",
+          "warnings": [],
+          "tags": [
+            "◆ v4 手动里程碑"
+          ]
+        },
+        "T-1": {
+          "status": "running",
+          "text": "阿构系统工程师P1T-1闲时运行中的任务（峰值自动暂停）截止 2026-12-31◆ v1 闲时纯勾选自动 2",
+          "autonomyTag": "",
+          "warnings": [],
+          "tags": [
+            "◆ v1 闲时纯勾选",
+            "自动 2"
+          ]
+        },
+        "T-6": {
+          "status": "review",
+          "text": "知微提示词调律师P1T-6闲时范围内的待验收任务截止 2026-12-30◆ v1 闲时纯勾选待验收：等待用户验收",
+          "autonomyTag": "",
+          "warnings": [
+            "待验收：等待用户验收"
+          ],
+          "tags": [
+            "◆ v1 闲时纯勾选"
+          ]
+        }
+      },
+      "panelText": "自主里程碑1 个自主进行中计划开始 1到点且未停止（或闲时窗口内）时，系统自动确认分工/开工/验收、自动回答并放行审批与重叠提示。自动操作记录 4 展开 闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前闲时闲时结束 12-29 10:17（闲时说明以 BX-1 T-3 契约为准；官方时段调整后随宿主配置更新）计划开始（闲时）◆ v2 闲时+开始时间双门闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30到开始时间 2027-01-01 10:30 且处于闲时后才自动开始；闲时 北京时间（UTC+8）00:30–08:30；当前闲时编辑闲时停止自主关闭闲时清除开始自主进行中◆ v3 手动自定义开始时间开始 2026-12-28 09:00已到开始时间且未停止：自动确认分工/开工/验收、自动回答、自动放行审批与重叠提示编辑开始停止自主清除开始",
+      "windowLine": "闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前闲时闲时结束 12-29 10:17（闲时说明以 BX-1 T-3 契约为准；官方时段调整后随宿主配置更新）",
+      "phase": "off_peak",
+      "msRows": [
+        {
+          "text": "计划开始（闲时）◆ v2 闲时+开始时间双门闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30到开始时间 2027-01-01 10:30 且处于闲时后才自动开始；闲时 北京时间（UTC+8）00:30–08:30；当前闲时编辑闲时停止自主关闭闲时清除开始",
+          "offpeak": "true",
+          "chip": "计划开始（闲时）",
+          "actions": [
+            "编辑闲时",
+            "停止自主",
+            "关闭闲时",
+            "清除开始"
+          ]
+        },
+        {
+          "text": "自主进行中◆ v3 手动自定义开始时间开始 2026-12-28 09:00已到开始时间且未停止：自动确认分工/开工/验收、自动回答、自动放行审批与重叠提示编辑开始停止自主清除开始",
+          "offpeak": "false",
+          "chip": "自主进行中",
+          "actions": [
+            "编辑开始",
+            "停止自主",
+            "清除开始"
+          ]
+        }
+      ],
+      "stats": [
+        "进度0/6",
+        "待验收1",
+        "阻塞0",
+        "自动验收关"
+      ],
+      "planNote": ""
+    },
+    "audit": "自主里程碑1 个自主进行中计划开始 1到点且未停止（或闲时窗口内）时，系统自动确认分工/开工/验收、自动回答并放行审批与重叠提示。自动操作记录 4 展开 闲时（DeepSeek 半价时段）北京时间（UTC+8）00:30–08:30当前闲时闲时结束 12-29 10:17（闲时说明以 BX-1 T-3 契约为准；官方时段调整后随宿主配置更新）计划开始（闲时）◆ v2 闲时+开始时间双门闲时 北京时间（UTC+8）00:30–08:30 · 开始 2027-01-01 10:30到开始时间 2027-01-01 10:30 且处于闲时后才自动开始；闲时 北京时间（UTC+8）00:30–08:30；当前闲时编辑闲时停止自主关闭闲时清除开始自主进行中◆ v3 手动自定义开始时间开始 2026-12-28 09:00已到开始时间且未停止：自动确认分工/开工/验收、自动回答、自动放行审批与重叠提示编辑开始停止自主清除开始"
+  }
+}

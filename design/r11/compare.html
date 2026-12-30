@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>R-11 方案对比 · 暖石墨工作室 vs 编辑部墨水</title>
+  <style>
+    :root {
+      --bg: #050608; --panel: #101216; --panel-2: #15191f; --line: rgba(255,255,255,.10); --line-2: rgba(255,255,255,.18);
+      --text: #f4f1eb; --text-2: #b7b3a9; --text-3: #7f7b72; --accent: #ff6b3d; --accent-ink: #170c07;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      --serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", SimSun, Georgia, serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font); font-size: 13px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+    body { padding: 28px 32px 40px; }
+    a { color: inherit; }
+    .wrap { max-width: 1480px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+    .head { display: flex; align-items: flex-end; gap: 16px; flex-wrap: wrap; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+    .kicker { font-size: 10.5px; letter-spacing: .06em; color: var(--text-3); text-transform: uppercase; }
+    h1 { margin: 3px 0 4px; font-size: 26px; font-weight: 600; letter-spacing: -.03em; line-height: 1.2; }
+    .sub { color: var(--text-2); font-size: 12px; max-width: 760px; }
+    .head-actions { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line-2); border-radius: 8px; padding: 7px 12px; background: transparent; color: var(--text); text-decoration: none; font-size: 12px; cursor: pointer; white-space: nowrap; transition: all .12s ease; }
+    .btn:hover { background: #1c222b; }
+    .btn.accent { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+    .btn.inverse { background: var(--text); color: #17130f; border-color: var(--text); font-weight: 600; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+    .card.b { background: #111815; border-color: rgba(243,238,226,.14); }
+    .card-head { display: flex; align-items: flex-start; gap: 10px; }
+    .badge { display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--line-2); border-radius: 999px; padding: 2px 8px; font-size: 10.5px; color: var(--text-2); white-space: nowrap; }
+    .badge.accent { color: var(--accent); border-color: rgba(255,107,61,.45); background: rgba(255,107,61,.07); }
+    .card-title { font-size: 21px; font-weight: 600; letter-spacing: -.025em; line-height: 1.25; }
+    .card.b .card-title { font-family: var(--serif); letter-spacing: -.01em; color: #f3eee2; }
+    .card-sub { color: var(--text-2); font-size: 11.5px; line-height: 1.6; }
+    .tags { display: flex; flex-wrap: wrap; gap: 5px; }
+    .tag { font-size: 10.5px; border: 1px solid var(--line); border-radius: 5px; padding: 1px 7px; color: var(--text-2); background: rgba(255,255,255,.03); }
+    .swatches { display: flex; flex-wrap: wrap; gap: 8px; }
+    .swatch { display: flex; flex-direction: column; gap: 3px; font-size: 9.5px; color: var(--text-3); align-items: flex-start; }
+    .swatch i { width: 34px; height: 20px; border-radius: 6px; border: 1px solid rgba(255,255,255,.14); display: block; }
+    .shot-wrap { border: 1px solid var(--line); border-radius: 11px; overflow: hidden; background: #0a0b0e; }
+    .shot-wrap img { display: block; width: 100%; height: auto; }
+    .shot-caption { font-size: 10px; color: var(--text-3); padding: 6px 8px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 8px; }
+    .two-shots { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .two-shots .shot-wrap img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
+    .list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 5px; font-size: 11.5px; color: var(--text-2); }
+    .list li { display: flex; gap: 6px; align-items: flex-start; }
+    .list li::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); margin-top: 6px; flex: none; }
+    .card.b .list li::before { background: #c8421b; }
+    .identities { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+    .id { display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 10px; padding: 8px; background: var(--panel-2); min-width: 0; }
+    .id .dot { width: 28px; height: 28px; border-radius: 9px; flex: none; display: grid; place-items: center; font-weight: 700; font-size: 12px; border: 1px solid currentColor; background: rgba(255,255,255,.04); }
+    .id .who { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+    .id .who b { font-size: 12px; font-weight: 600; }
+    .id .who span { font-size: 10px; color: var(--text-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .section-title { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; margin: 2px 0 0; }
+    .section-title .hint { font-weight: 400; color: var(--text-3); font-size: 11px; margin-left: auto; }
+    .decision { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 9px; }
+    .decision h2 { margin: 0; font-size: 14px; font-weight: 600; letter-spacing: -.01em; }
+    .decision ol { margin: 0; padding-left: 19px; color: var(--text-2); font-size: 11.5px; line-height: 1.7; }
+    .decision .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
+    .foot { color: var(--text-3); font-size: 10.5px; line-height: 1.6; }
+    @media (max-width: 980px) { .grid { grid-template-columns: 1fr; } .identities { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="kicker">R-11 · T-34 · 设计评审对比</div>
+        <h1>两套团队化方案，等你拍板</h1>
+        <div class="sub">同一信息架构与全部现有功能入口，只改变氛围、头像与内容表面。打开交互预览可切换界面 / 整体方向 / 头像风格并点击体验 R-5 提醒、R-6 自动审批开关、R-7 方案层级与 R-10 占位。</div>
+      </div>
+      <div class="head-actions">
+        <a class="btn inverse" href="index.html?style=a&screen=board" target="_blank" rel="noopener">打开 A 交互预览 ↗</a>
+        <a class="btn" href="index.html?style=b&screen=board" target="_blank" rel="noopener">打开 B 交互预览 ↗</a>
+        <a class="btn" href="README.md">预览说明</a>
+      </div>
+    </div>
+
+    <div class="grid">
+      <section class="card">
+        <div class="card-head">
+          <div style="flex:1;min-width:0">
+            <div class="badge accent">主推 · 方案 A</div>
+            <div class="card-title">暖石墨工作室 <span style="font-weight:400;font-size:13px;color:var(--text-3);letter-spacing:0">Warm Graphite Studio</span></div>
+            <div class="card-sub">软黑暖石墨底 + 暖象牙文字 + 唯一动作强调色朱砂橙；工牌肖像头像。温和、克制、演示与长期使用都稳，适合作为默认生产基线。</div>
+          </div>
+        </div>
+        <div class="tags"><span class="tag">温暖亲和 × 精密密度</span><span class="tag">软黑 #0B0C10</span><span class="tag">朱砂橙 #FF6B3D</span><span class="tag">工牌肖像（工牌头像）</span><span class="tag">系统无衬线 + 等宽编号</span></div>
+        <div class="swatches">
+          <span class="swatch"><i style="background:#0b0c10"></i>canvas</span>
+          <span class="swatch"><i style="background:#12141a"></i>surface-1</span>
+          <span class="swatch"><i style="background:#181b22"></i>surface-2</span>
+          <span class="swatch"><i style="background:#20242d"></i>surface-3</span>
+          <span class="swatch"><i style="background:#f4f1eb"></i>text</span>
+          <span class="swatch"><i style="background:#ff6b3d"></i>accent</span>
+          <span class="swatch"><i style="background:#3dbb7d"></i>success</span>
+          <span class="swatch"><i style="background:#e5b45b"></i>warn</span>
+          <span class="swatch"><i style="background:#e5484d"></i>danger</span>
+        </div>
+        <div class="two-shots">
+          <div class="shot-wrap"><a href="index.html?style=a&screen=board" target="_blank" rel="noopener"><img src="screenshots/a-board.png" alt="方案 A 任务板预览" /></a><div class="shot-caption"><span>任务板 · 名册 · R-5 提醒 · dock</span><span>a-board.png</span></div></div>
+          <div class="shot-wrap"><a href="index.html?style=a&screen=roster" target="_blank" rel="noopener"><img src="screenshots/a-roster.png" alt="方案 A 团队名册预览" /></a><div class="shot-caption"><span>团队名册 · 工牌肖像</span><span>a-roster.png</span></div></div>
+        </div>
+        <ul class="list">
+          <li>身份与状态：工牌肖像 + 身份色细条 / 状态环；软黑表面不透明，DSH 壁纸不再透进内容。</li>
+          <li>对话/方案：深色不透明卡，朱砂橙只用于「确认 / 去确认 / 通过验收 / 允许重叠 / 焦点」。</li>
+          <li>头像 A 视觉：几何半身像 + 角色徽章（罗盘/积木/星芒/气泡/笔尖）+ 首字。</li>
+        </ul>
+      </section>
+
+      <section class="card b">
+        <div class="card-head">
+          <div style="flex:1;min-width:0">
+            <div class="badge">差异化 · 方案 B</div>
+            <div class="card-title">编辑部墨水 <span style="font-weight:400;font-size:13px;font-family:var(--font);color:#8e8a7d;letter-spacing:0">Editorial Ink</span></div>
+            <div class="card-sub">深墨底 + 象牙纸面内容卡 + 衬线展示标题；角色印章头像。更有工作室/编辑部的「人写的痕迹」，功能架构不变。</div>
+          </div>
+        </div>
+        <div class="tags"><span class="tag">编辑部 / 工作室气质</span><span class="tag">深墨 #0B0F0E</span><span class="tag">纸面 #F3EEE2</span><span class="tag">角色印章</span><span class="tag">衬线展示 + 无衬线正文</span></div>
+        <div class="swatches">
+          <span class="swatch"><i style="background:#0b0f0e"></i>canvas</span>
+          <span class="swatch"><i style="background:#101614"></i>ink-1</span>
+          <span class="swatch"><i style="background:#141d1a"></i>ink-2</span>
+          <span class="swatch"><i style="background:#f3eee2"></i>paper</span>
+          <span class="swatch"><i style="background:#171512"></i>paper text</span>
+          <span class="swatch"><i style="background:#c8421b"></i>rust</span>
+          <span class="swatch"><i style="background:#ff6b3d"></i>accent</span>
+          <span class="swatch"><i style="background:#e5b45b"></i>warn</span>
+          <span class="swatch"><i style="background:#e5484d"></i>danger</span>
+        </div>
+        <div class="two-shots">
+          <div class="shot-wrap"><a href="index.html?style=b&screen=board" target="_blank" rel="noopener"><img src="screenshots/b-board.png" alt="方案 B 任务板预览" /></a><div class="shot-caption"><span>任务板 · 纸面 dock · R-5 提醒</span><span>b-board.png</span></div></div>
+          <div class="shot-wrap"><a href="index.html?style=b&screen=roster" target="_blank" rel="noopener"><img src="screenshots/b-roster.png" alt="方案 B 团队名册预览" /></a><div class="shot-caption"><span>团队名册 · 角色印章</span><span>b-roster.png</span></div></div>
+        </div>
+        <ul class="list">
+          <li>纸面只承载对话与方案内容卡（不整页变白）；任务板 / 名册 / 设置仍是深墨，避免暗壳里出现「突兀白块」。</li>
+          <li>展示标题用系统衬线（Songti/Noto Serif 回退），正文仍无衬线；负字距与灰度层级保持一致。</li>
+          <li>头像 B 视觉：套色印章 + 角色符号/首字（罗盘/积木/星芒/气泡/笔尖）；需与称号同时出现。</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="section-title">五个身份 · 两套方案共用 <span class="hint">颜色只出现在头像 / 名牌 / 2px 身份条；动作强调色始终是朱砂橙</span></div>
+    <div class="identities">
+      <div class="id"><span class="dot" style="color:#cbb38b">衡</span><span class="who"><b>阿衡 · 团队管家</b><span>香槟金 #CBB38B</span></span></div>
+      <div class="id"><span class="dot" style="color:#4fb3a5">构</span><span class="who"><b>阿构 · 系统工程师</b><span>松石青 #4FB3A5</span></span></div>
+      <div class="id"><span class="dot" style="color:#e18d8d">微</span><span class="who"><b>知微 · 提示词调律师</b><span>珊瑚 #E18D8D</span></span></div>
+      <div class="id"><span class="dot" style="color:#7f9cf5">溪</span><span class="who"><b>言溪 · 对话设计师</b><span>长春花蓝 #7F9CF5</span></span></div>
+      <div class="id"><span class="dot" style="color:#a78bfa">野</span><span class="who"><b>绘野 · 界面设计师</b><span>紫藤 #A78BFA</span></span></div>
+    </div>
+
+    <div class="decision">
+      <h2>请拍板（评审后再进入生产实施；本次不改任何生产代码）</h2>
+      <ol>
+        <li><b>整体方向</b>：A 暖石墨工作室（主推） / B 编辑部墨水 / A 的结构 + B 的纸面与头像细节。</li>
+        <li><b>头像风格</b>：A 工牌肖像 / B 角色印章（也可两者都保留，未来在成员设置切换）。</li>
+        <li><b>默认身份</b>：是否采用 阿衡 / 阿构 / 知微 / 言溪 / 绘野 与当前角色称号、颜色。</li>
+        <li><b>后续范围</b>：v1 身份自动派生还是后续支持可编辑昵称/头像；生产前端改造另立任务（不与 R-10 BX-1 改动冲突）。</li>
+      </ol>
+      <div class="links">
+        <a class="btn accent" href="index.html?style=a&chrome=0&screen=plan" target="_blank" rel="noopener">看方案确认卡（A）</a>
+        <a class="btn" href="index.html?style=b&chrome=0&screen=plan" target="_blank" rel="noopener">看方案确认卡（B）</a>
+        <a class="btn" href="index.html?style=a&chrome=0&screen=settings" target="_blank" rel="noopener">看工程设置 · 自动审批（A）</a>
+        <a class="btn" href="index.html?style=a&chrome=0&screen=chat" target="_blank" rel="noopener">看管家对话（A）</a>
+      </div>
+    </div>
+    <div class="foot">R-11 · T-34 高保真静态预览 / 设计稿对比 · 设计依据 docs/团队化工作台UI重设计方案-T33.md · 纯静态 mock，不接后端、不改 DSH 原生页面与生产代码 · 详细截图与映射见 design/r11/README.md</div>
+  </div>
+</body>
+</html>

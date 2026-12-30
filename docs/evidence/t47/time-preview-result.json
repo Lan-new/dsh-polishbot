@@ -1,0 +1,3509 @@
+{
+  "time-default-1440": {
+    "scenario": "default",
+    "width": 1410,
+    "height": 858,
+    "snap": {
+      "width": 1410,
+      "height": 858,
+      "scenario": "default",
+      "sections": [
+        {
+          "key": "M-A",
+          "title": "◆ v0.5 身份与里程碑视图",
+          "total": "9",
+          "summary": "进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "active",
+              "milestone": "M-A",
+              "label": "进行中",
+              "count": 2,
+              "expanded": "true",
+              "hint": "执行中 + 待验收",
+              "rows": [
+                {
+                  "id": "T-103",
+                  "status": "running",
+                  "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29"
+                },
+                {
+                  "id": "T-104",
+                  "status": "review",
+                  "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03"
+                }
+              ]
+            },
+            {
+              "key": "todo",
+              "milestone": "M-A",
+              "label": "待办",
+              "count": 2,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-102",
+                  "status": "ready",
+                  "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26"
+                },
+                {
+                  "id": "T-101",
+                  "status": "todo",
+                  "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31"
+                }
+              ]
+            },
+            {
+              "key": "attention",
+              "milestone": "M-A",
+              "label": "需处理",
+              "count": 2,
+              "expanded": "true",
+              "hint": "阻塞 + 失败",
+              "rows": [
+                {
+                  "id": "T-106",
+                  "status": "failed",
+                  "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30"
+                },
+                {
+                  "id": "T-105",
+                  "status": "blocked",
+                  "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "M-A",
+              "label": "已完成",
+              "count": 2,
+              "expanded": "false",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": []
+            },
+            {
+              "key": "cancelled",
+              "milestone": "M-A",
+              "label": "已取消",
+              "count": 1,
+              "expanded": "false",
+              "hint": "已取消（不计入已完成）",
+              "rows": []
+            }
+          ],
+          "rowCount": 6
+        },
+        {
+          "key": "M-B",
+          "title": "◆ v0.6 交付与收尾",
+          "total": "3",
+          "summary": "待办 1 · 已完成 1 · 已取消 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "M-B",
+              "label": "待办",
+              "count": 1,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-110",
+                  "status": "ready",
+                  "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "M-B",
+              "label": "已完成",
+              "count": 1,
+              "expanded": "false",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": []
+            },
+            {
+              "key": "cancelled",
+              "milestone": "M-B",
+              "label": "已取消",
+              "count": 1,
+              "expanded": "false",
+              "hint": "已取消（不计入已完成）",
+              "rows": []
+            }
+          ],
+          "rowCount": 1
+        },
+        {
+          "key": "__unassigned__",
+          "title": "未归属里程碑",
+          "total": "2",
+          "summary": "待办 1 · 已完成 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "__unassigned__",
+              "label": "待办",
+              "count": 1,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-113",
+                  "status": "todo",
+                  "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "__unassigned__",
+              "label": "已完成",
+              "count": 1,
+              "expanded": "false",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": []
+            }
+          ],
+          "rowCount": 1
+        }
+      ],
+      "sectionTitles": [
+        "◆ v0.5 身份与里程碑视图",
+        "◆ v0.6 交付与收尾",
+        "未归属里程碑"
+      ],
+      "sectionKeys": [
+        "M-A",
+        "M-B",
+        "__unassigned__"
+      ],
+      "groupLabels": [
+        "进行中",
+        "待办",
+        "需处理",
+        "已完成",
+        "已取消",
+        "待办",
+        "已完成",
+        "已取消",
+        "待办",
+        "已完成"
+      ],
+      "rowCount": 8,
+      "rows": [
+        {
+          "id": "T-103",
+          "status": "running",
+          "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29",
+          "hasIdentity": true,
+          "title": "执行中的工作包（1 天内到期）",
+          "due": "临近 2026-12-29",
+          "done": ""
+        },
+        {
+          "id": "T-104",
+          "status": "review",
+          "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03",
+          "hasIdentity": true,
+          "title": "待验收：review 归入进行中",
+          "due": "临近 2027-01-03",
+          "done": ""
+        },
+        {
+          "id": "T-102",
+          "status": "ready",
+          "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26",
+          "hasIdentity": true,
+          "title": "已就绪但已逾期的任务",
+          "due": "逾期 2026-12-26",
+          "done": ""
+        },
+        {
+          "id": "T-101",
+          "status": "todo",
+          "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31",
+          "hasIdentity": true,
+          "title": "超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "due": "临近 2026-12-31",
+          "done": ""
+        },
+        {
+          "id": "T-106",
+          "status": "failed",
+          "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30",
+          "hasIdentity": true,
+          "title": "失败待重试的任务",
+          "due": "临近 2026-12-30",
+          "done": ""
+        },
+        {
+          "id": "T-105",
+          "status": "blocked",
+          "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止",
+          "hasIdentity": true,
+          "title": "阻塞且无截止日期的任务",
+          "due": "无截止",
+          "done": ""
+        },
+        {
+          "id": "T-110",
+          "status": "ready",
+          "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07",
+          "hasIdentity": true,
+          "title": "里程碑 B 的就绪任务",
+          "due": "截止 2027-01-07",
+          "done": ""
+        },
+        {
+          "id": "T-113",
+          "status": "todo",
+          "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27",
+          "hasIdentity": true,
+          "title": "未归属里程碑：逾期待办",
+          "due": "逾期 2026-12-27",
+          "done": ""
+        }
+      ],
+      "doneRows": [],
+      "cancelledRows": [],
+      "doneRowCount": 0,
+      "cancelledRowCount": 0,
+      "rowIdentities": 8,
+      "rowOverflow": [],
+      "sectionOverflow": [],
+      "viewOverflow": 0,
+      "docScrollWidth": 1410,
+      "docClientWidth": 1410,
+      "toolbar": {
+        "text": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠",
+        "expand": true,
+        "collapse": true,
+        "overdueChip": "已逾期 2",
+        "soonChip": "7 天内到期 4",
+        "clearChip": "",
+        "overduePressed": "false"
+      },
+      "timeText": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠◆ v0.5 身份与里程碑视图截止 2027-01-039进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1设置开始进行中2执行中 + 待验收 知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29 言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03待办2待办 + 已就绪 阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26 绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31需处理2阻塞 + 失败 知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30 阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止已完成2验收通过 · 显示完成时间已取消1已取消（不计入已完成）◆ v0.6 交付与收尾截止 2027-01-113待办 1 · 已完成 1 · 已取消 1设置开始待办1待办 + 已就绪 知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07已完成1验收通过 · 显示完成时间已取消1已取消（不计入已完成）未归属里程碑未设置里程碑的任务归入此处2待办 1 · 已完成 1待办1待办 + 已就绪 言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27已完成1验收通过 · 显示完成时间"
+    }
+  },
+  "time-expanded-1440": {
+    "scenario": "expanded",
+    "width": 1410,
+    "height": 858,
+    "snap": {
+      "width": 1410,
+      "height": 858,
+      "scenario": "expanded",
+      "sections": [
+        {
+          "key": "M-A",
+          "title": "◆ v0.5 身份与里程碑视图",
+          "total": "9",
+          "summary": "进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "active",
+              "milestone": "M-A",
+              "label": "进行中",
+              "count": 2,
+              "expanded": "true",
+              "hint": "执行中 + 待验收",
+              "rows": [
+                {
+                  "id": "T-103",
+                  "status": "running",
+                  "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29"
+                },
+                {
+                  "id": "T-104",
+                  "status": "review",
+                  "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03"
+                }
+              ]
+            },
+            {
+              "key": "todo",
+              "milestone": "M-A",
+              "label": "待办",
+              "count": 2,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-102",
+                  "status": "ready",
+                  "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26"
+                },
+                {
+                  "id": "T-101",
+                  "status": "todo",
+                  "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31"
+                }
+              ]
+            },
+            {
+              "key": "attention",
+              "milestone": "M-A",
+              "label": "需处理",
+              "count": 2,
+              "expanded": "true",
+              "hint": "阻塞 + 失败",
+              "rows": [
+                {
+                  "id": "T-106",
+                  "status": "failed",
+                  "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30"
+                },
+                {
+                  "id": "T-105",
+                  "status": "blocked",
+                  "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "M-A",
+              "label": "已完成",
+              "count": 2,
+              "expanded": "true",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": [
+                {
+                  "id": "T-108",
+                  "status": "done",
+                  "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:24"
+                },
+                {
+                  "id": "T-107",
+                  "status": "done",
+                  "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:24"
+                }
+              ]
+            },
+            {
+              "key": "cancelled",
+              "milestone": "M-A",
+              "label": "已取消",
+              "count": 1,
+              "expanded": "true",
+              "hint": "已取消（不计入已完成）",
+              "rows": [
+                {
+                  "id": "T-109",
+                  "status": "cancelled",
+                  "text": "言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27"
+                }
+              ]
+            }
+          ],
+          "rowCount": 9
+        },
+        {
+          "key": "M-B",
+          "title": "◆ v0.6 交付与收尾",
+          "total": "3",
+          "summary": "待办 1 · 已完成 1 · 已取消 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "M-B",
+              "label": "待办",
+              "count": 1,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-110",
+                  "status": "ready",
+                  "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "M-B",
+              "label": "已完成",
+              "count": 1,
+              "expanded": "true",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": [
+                {
+                  "id": "T-111",
+                  "status": "done",
+                  "text": "绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:24"
+                }
+              ]
+            },
+            {
+              "key": "cancelled",
+              "milestone": "M-B",
+              "label": "已取消",
+              "count": 1,
+              "expanded": "true",
+              "hint": "已取消（不计入已完成）",
+              "rows": [
+                {
+                  "id": "T-112",
+                  "status": "cancelled",
+                  "text": "阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止"
+                }
+              ]
+            }
+          ],
+          "rowCount": 3
+        },
+        {
+          "key": "__unassigned__",
+          "title": "未归属里程碑",
+          "total": "2",
+          "summary": "待办 1 · 已完成 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "__unassigned__",
+              "label": "待办",
+              "count": 1,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-113",
+                  "status": "todo",
+                  "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "__unassigned__",
+              "label": "已完成",
+              "count": 1,
+              "expanded": "true",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": [
+                {
+                  "id": "T-114",
+                  "status": "done",
+                  "text": "绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:24"
+                }
+              ]
+            }
+          ],
+          "rowCount": 2
+        }
+      ],
+      "sectionTitles": [
+        "◆ v0.5 身份与里程碑视图",
+        "◆ v0.6 交付与收尾",
+        "未归属里程碑"
+      ],
+      "sectionKeys": [
+        "M-A",
+        "M-B",
+        "__unassigned__"
+      ],
+      "groupLabels": [
+        "进行中",
+        "待办",
+        "需处理",
+        "已完成",
+        "已取消",
+        "待办",
+        "已完成",
+        "已取消",
+        "待办",
+        "已完成"
+      ],
+      "rowCount": 14,
+      "rows": [
+        {
+          "id": "T-103",
+          "status": "running",
+          "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29",
+          "hasIdentity": true,
+          "title": "执行中的工作包（1 天内到期）",
+          "due": "临近 2026-12-29",
+          "done": ""
+        },
+        {
+          "id": "T-104",
+          "status": "review",
+          "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03",
+          "hasIdentity": true,
+          "title": "待验收：review 归入进行中",
+          "due": "临近 2027-01-03",
+          "done": ""
+        },
+        {
+          "id": "T-102",
+          "status": "ready",
+          "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26",
+          "hasIdentity": true,
+          "title": "已就绪但已逾期的任务",
+          "due": "逾期 2026-12-26",
+          "done": ""
+        },
+        {
+          "id": "T-101",
+          "status": "todo",
+          "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31",
+          "hasIdentity": true,
+          "title": "超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "due": "临近 2026-12-31",
+          "done": ""
+        },
+        {
+          "id": "T-106",
+          "status": "failed",
+          "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30",
+          "hasIdentity": true,
+          "title": "失败待重试的任务",
+          "due": "临近 2026-12-30",
+          "done": ""
+        },
+        {
+          "id": "T-105",
+          "status": "blocked",
+          "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止",
+          "hasIdentity": true,
+          "title": "阻塞且无截止日期的任务",
+          "due": "无截止",
+          "done": ""
+        },
+        {
+          "id": "T-108",
+          "status": "done",
+          "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:24",
+          "hasIdentity": true,
+          "title": "已完成：最近完成的任务",
+          "due": "无截止",
+          "done": "完成 12-27 12:24"
+        },
+        {
+          "id": "T-107",
+          "status": "done",
+          "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:24",
+          "hasIdentity": true,
+          "title": "已完成：较早完成的任务",
+          "due": "截止 2026-12-23",
+          "done": "完成 12-24 12:24"
+        },
+        {
+          "id": "T-109",
+          "status": "cancelled",
+          "text": "言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27",
+          "hasIdentity": true,
+          "title": "已取消：不得混入已完成",
+          "due": "截止 2026-12-27",
+          "done": ""
+        },
+        {
+          "id": "T-110",
+          "status": "ready",
+          "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07",
+          "hasIdentity": true,
+          "title": "里程碑 B 的就绪任务",
+          "due": "截止 2027-01-07",
+          "done": ""
+        },
+        {
+          "id": "T-111",
+          "status": "done",
+          "text": "绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:24",
+          "hasIdentity": true,
+          "title": "里程碑 B 的已完成任务",
+          "due": "无截止",
+          "done": "完成 12-26 12:24"
+        },
+        {
+          "id": "T-112",
+          "status": "cancelled",
+          "text": "阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止",
+          "hasIdentity": true,
+          "title": "里程碑 B 的已取消任务",
+          "due": "无截止",
+          "done": ""
+        },
+        {
+          "id": "T-113",
+          "status": "todo",
+          "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27",
+          "hasIdentity": true,
+          "title": "未归属里程碑：逾期待办",
+          "due": "逾期 2026-12-27",
+          "done": ""
+        },
+        {
+          "id": "T-114",
+          "status": "done",
+          "text": "绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:24",
+          "hasIdentity": true,
+          "title": "未归属里程碑：已完成",
+          "due": "无截止",
+          "done": "完成 12-27 12:24"
+        }
+      ],
+      "doneRows": [
+        {
+          "id": "T-108",
+          "status": "done",
+          "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:24",
+          "hasIdentity": true,
+          "title": "已完成：最近完成的任务",
+          "due": "无截止",
+          "done": "完成 12-27 12:24"
+        },
+        {
+          "id": "T-107",
+          "status": "done",
+          "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:24",
+          "hasIdentity": true,
+          "title": "已完成：较早完成的任务",
+          "due": "截止 2026-12-23",
+          "done": "完成 12-24 12:24"
+        },
+        {
+          "id": "T-111",
+          "status": "done",
+          "text": "绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:24",
+          "hasIdentity": true,
+          "title": "里程碑 B 的已完成任务",
+          "due": "无截止",
+          "done": "完成 12-26 12:24"
+        },
+        {
+          "id": "T-114",
+          "status": "done",
+          "text": "绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:24",
+          "hasIdentity": true,
+          "title": "未归属里程碑：已完成",
+          "due": "无截止",
+          "done": "完成 12-27 12:24"
+        }
+      ],
+      "cancelledRows": [
+        {
+          "id": "T-109",
+          "status": "cancelled",
+          "text": "言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27",
+          "hasIdentity": true,
+          "title": "已取消：不得混入已完成",
+          "due": "截止 2026-12-27",
+          "done": ""
+        },
+        {
+          "id": "T-112",
+          "status": "cancelled",
+          "text": "阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止",
+          "hasIdentity": true,
+          "title": "里程碑 B 的已取消任务",
+          "due": "无截止",
+          "done": ""
+        }
+      ],
+      "doneRowCount": 4,
+      "cancelledRowCount": 2,
+      "rowIdentities": 14,
+      "rowOverflow": [],
+      "sectionOverflow": [],
+      "viewOverflow": 0,
+      "docScrollWidth": 1410,
+      "docClientWidth": 1410,
+      "toolbar": {
+        "text": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠",
+        "expand": true,
+        "collapse": true,
+        "overdueChip": "已逾期 2",
+        "soonChip": "7 天内到期 4",
+        "clearChip": "",
+        "overduePressed": "false"
+      },
+      "timeText": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠◆ v0.5 身份与里程碑视图截止 2027-01-039进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1设置开始进行中2执行中 + 待验收 知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29 言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03待办2待办 + 已就绪 阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26 绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31需处理2阻塞 + 失败 知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30 阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止已完成2验收通过 · 显示完成时间 阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:24 绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:24已取消1已取消（不计入已完成） 言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27◆ v0.6 交付与收尾截止 2027-01-113待办 1 · 已完成 1 · 已取消 1设置开始待办1待办 + 已就绪 知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07已完成1验收通过 · 显示完成时间 绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:24已取消1已取消（不计入已完成） 阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止未归属里程碑未设置里程碑的任务归入此处2待办 1 · 已完成 1待办1待办 + 已就绪 言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27已完成1验收通过 · 显示完成时间 绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:24"
+    }
+  },
+  "time-collapsed-1440": {
+    "scenario": "collapsed",
+    "width": 1410,
+    "height": 858,
+    "snap": {
+      "width": 1410,
+      "height": 858,
+      "scenario": "collapsed",
+      "sections": [
+        {
+          "key": "M-A",
+          "title": "◆ v0.5 身份与里程碑视图",
+          "total": "9",
+          "summary": "进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "active",
+              "milestone": "M-A",
+              "label": "进行中",
+              "count": 2,
+              "expanded": "false",
+              "hint": "执行中 + 待验收",
+              "rows": []
+            },
+            {
+              "key": "todo",
+              "milestone": "M-A",
+              "label": "待办",
+              "count": 2,
+              "expanded": "false",
+              "hint": "待办 + 已就绪",
+              "rows": []
+            },
+            {
+              "key": "attention",
+              "milestone": "M-A",
+              "label": "需处理",
+              "count": 2,
+              "expanded": "false",
+              "hint": "阻塞 + 失败",
+              "rows": []
+            },
+            {
+              "key": "done",
+              "milestone": "M-A",
+              "label": "已完成",
+              "count": 2,
+              "expanded": "false",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": []
+            },
+            {
+              "key": "cancelled",
+              "milestone": "M-A",
+              "label": "已取消",
+              "count": 1,
+              "expanded": "false",
+              "hint": "已取消（不计入已完成）",
+              "rows": []
+            }
+          ],
+          "rowCount": 0
+        },
+        {
+          "key": "M-B",
+          "title": "◆ v0.6 交付与收尾",
+          "total": "3",
+          "summary": "待办 1 · 已完成 1 · 已取消 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "M-B",
+              "label": "待办",
+              "count": 1,
+              "expanded": "false",
+              "hint": "待办 + 已就绪",
+              "rows": []
+            },
+            {
+              "key": "done",
+              "milestone": "M-B",
+              "label": "已完成",
+              "count": 1,
+              "expanded": "false",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": []
+            },
+            {
+              "key": "cancelled",
+              "milestone": "M-B",
+              "label": "已取消",
+              "count": 1,
+              "expanded": "false",
+              "hint": "已取消（不计入已完成）",
+              "rows": []
+            }
+          ],
+          "rowCount": 0
+        },
+        {
+          "key": "__unassigned__",
+          "title": "未归属里程碑",
+          "total": "2",
+          "summary": "待办 1 · 已完成 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "__unassigned__",
+              "label": "待办",
+              "count": 1,
+              "expanded": "false",
+              "hint": "待办 + 已就绪",
+              "rows": []
+            },
+            {
+              "key": "done",
+              "milestone": "__unassigned__",
+              "label": "已完成",
+              "count": 1,
+              "expanded": "false",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": []
+            }
+          ],
+          "rowCount": 0
+        }
+      ],
+      "sectionTitles": [
+        "◆ v0.5 身份与里程碑视图",
+        "◆ v0.6 交付与收尾",
+        "未归属里程碑"
+      ],
+      "sectionKeys": [
+        "M-A",
+        "M-B",
+        "__unassigned__"
+      ],
+      "groupLabels": [
+        "进行中",
+        "待办",
+        "需处理",
+        "已完成",
+        "已取消",
+        "待办",
+        "已完成",
+        "已取消",
+        "待办",
+        "已完成"
+      ],
+      "rowCount": 0,
+      "rows": [],
+      "doneRows": [],
+      "cancelledRows": [],
+      "doneRowCount": 0,
+      "cancelledRowCount": 0,
+      "rowIdentities": 0,
+      "rowOverflow": [],
+      "sectionOverflow": [],
+      "viewOverflow": 0,
+      "docScrollWidth": 1410,
+      "docClientWidth": 1410,
+      "toolbar": {
+        "text": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠",
+        "expand": true,
+        "collapse": true,
+        "overdueChip": "已逾期 2",
+        "soonChip": "7 天内到期 4",
+        "clearChip": "",
+        "overduePressed": "false"
+      },
+      "timeText": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠◆ v0.5 身份与里程碑视图截止 2027-01-039进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1设置开始进行中2执行中 + 待验收待办2待办 + 已就绪需处理2阻塞 + 失败已完成2验收通过 · 显示完成时间已取消1已取消（不计入已完成）◆ v0.6 交付与收尾截止 2027-01-113待办 1 · 已完成 1 · 已取消 1设置开始待办1待办 + 已就绪已完成1验收通过 · 显示完成时间已取消1已取消（不计入已完成）未归属里程碑未设置里程碑的任务归入此处2待办 1 · 已完成 1待办1待办 + 已就绪已完成1验收通过 · 显示完成时间"
+    }
+  },
+  "time-done-expanded-1440": {
+    "scenario": "done",
+    "width": 1410,
+    "height": 858,
+    "snap": {
+      "width": 1410,
+      "height": 858,
+      "scenario": "done",
+      "sections": [
+        {
+          "key": "M-A",
+          "title": "◆ v0.5 身份与里程碑视图",
+          "total": "9",
+          "summary": "进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "active",
+              "milestone": "M-A",
+              "label": "进行中",
+              "count": 2,
+              "expanded": "true",
+              "hint": "执行中 + 待验收",
+              "rows": [
+                {
+                  "id": "T-103",
+                  "status": "running",
+                  "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29"
+                },
+                {
+                  "id": "T-104",
+                  "status": "review",
+                  "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03"
+                }
+              ]
+            },
+            {
+              "key": "todo",
+              "milestone": "M-A",
+              "label": "待办",
+              "count": 2,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-102",
+                  "status": "ready",
+                  "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26"
+                },
+                {
+                  "id": "T-101",
+                  "status": "todo",
+                  "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31"
+                }
+              ]
+            },
+            {
+              "key": "attention",
+              "milestone": "M-A",
+              "label": "需处理",
+              "count": 2,
+              "expanded": "true",
+              "hint": "阻塞 + 失败",
+              "rows": [
+                {
+                  "id": "T-106",
+                  "status": "failed",
+                  "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30"
+                },
+                {
+                  "id": "T-105",
+                  "status": "blocked",
+                  "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "M-A",
+              "label": "已完成",
+              "count": 2,
+              "expanded": "true",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": [
+                {
+                  "id": "T-108",
+                  "status": "done",
+                  "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:24"
+                },
+                {
+                  "id": "T-107",
+                  "status": "done",
+                  "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:24"
+                }
+              ]
+            },
+            {
+              "key": "cancelled",
+              "milestone": "M-A",
+              "label": "已取消",
+              "count": 1,
+              "expanded": "false",
+              "hint": "已取消（不计入已完成）",
+              "rows": []
+            }
+          ],
+          "rowCount": 8
+        },
+        {
+          "key": "M-B",
+          "title": "◆ v0.6 交付与收尾",
+          "total": "3",
+          "summary": "待办 1 · 已完成 1 · 已取消 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "M-B",
+              "label": "待办",
+              "count": 1,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-110",
+                  "status": "ready",
+                  "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "M-B",
+              "label": "已完成",
+              "count": 1,
+              "expanded": "false",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": []
+            },
+            {
+              "key": "cancelled",
+              "milestone": "M-B",
+              "label": "已取消",
+              "count": 1,
+              "expanded": "false",
+              "hint": "已取消（不计入已完成）",
+              "rows": []
+            }
+          ],
+          "rowCount": 1
+        },
+        {
+          "key": "__unassigned__",
+          "title": "未归属里程碑",
+          "total": "2",
+          "summary": "待办 1 · 已完成 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "__unassigned__",
+              "label": "待办",
+              "count": 1,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-113",
+                  "status": "todo",
+                  "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "__unassigned__",
+              "label": "已完成",
+              "count": 1,
+              "expanded": "false",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": []
+            }
+          ],
+          "rowCount": 1
+        }
+      ],
+      "sectionTitles": [
+        "◆ v0.5 身份与里程碑视图",
+        "◆ v0.6 交付与收尾",
+        "未归属里程碑"
+      ],
+      "sectionKeys": [
+        "M-A",
+        "M-B",
+        "__unassigned__"
+      ],
+      "groupLabels": [
+        "进行中",
+        "待办",
+        "需处理",
+        "已完成",
+        "已取消",
+        "待办",
+        "已完成",
+        "已取消",
+        "待办",
+        "已完成"
+      ],
+      "rowCount": 10,
+      "rows": [
+        {
+          "id": "T-103",
+          "status": "running",
+          "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29",
+          "hasIdentity": true,
+          "title": "执行中的工作包（1 天内到期）",
+          "due": "临近 2026-12-29",
+          "done": ""
+        },
+        {
+          "id": "T-104",
+          "status": "review",
+          "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03",
+          "hasIdentity": true,
+          "title": "待验收：review 归入进行中",
+          "due": "临近 2027-01-03",
+          "done": ""
+        },
+        {
+          "id": "T-102",
+          "status": "ready",
+          "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26",
+          "hasIdentity": true,
+          "title": "已就绪但已逾期的任务",
+          "due": "逾期 2026-12-26",
+          "done": ""
+        },
+        {
+          "id": "T-101",
+          "status": "todo",
+          "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31",
+          "hasIdentity": true,
+          "title": "超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "due": "临近 2026-12-31",
+          "done": ""
+        },
+        {
+          "id": "T-106",
+          "status": "failed",
+          "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30",
+          "hasIdentity": true,
+          "title": "失败待重试的任务",
+          "due": "临近 2026-12-30",
+          "done": ""
+        },
+        {
+          "id": "T-105",
+          "status": "blocked",
+          "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止",
+          "hasIdentity": true,
+          "title": "阻塞且无截止日期的任务",
+          "due": "无截止",
+          "done": ""
+        },
+        {
+          "id": "T-108",
+          "status": "done",
+          "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:24",
+          "hasIdentity": true,
+          "title": "已完成：最近完成的任务",
+          "due": "无截止",
+          "done": "完成 12-27 12:24"
+        },
+        {
+          "id": "T-107",
+          "status": "done",
+          "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:24",
+          "hasIdentity": true,
+          "title": "已完成：较早完成的任务",
+          "due": "截止 2026-12-23",
+          "done": "完成 12-24 12:24"
+        },
+        {
+          "id": "T-110",
+          "status": "ready",
+          "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07",
+          "hasIdentity": true,
+          "title": "里程碑 B 的就绪任务",
+          "due": "截止 2027-01-07",
+          "done": ""
+        },
+        {
+          "id": "T-113",
+          "status": "todo",
+          "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27",
+          "hasIdentity": true,
+          "title": "未归属里程碑：逾期待办",
+          "due": "逾期 2026-12-27",
+          "done": ""
+        }
+      ],
+      "doneRows": [
+        {
+          "id": "T-108",
+          "status": "done",
+          "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:24",
+          "hasIdentity": true,
+          "title": "已完成：最近完成的任务",
+          "due": "无截止",
+          "done": "完成 12-27 12:24"
+        },
+        {
+          "id": "T-107",
+          "status": "done",
+          "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:24",
+          "hasIdentity": true,
+          "title": "已完成：较早完成的任务",
+          "due": "截止 2026-12-23",
+          "done": "完成 12-24 12:24"
+        }
+      ],
+      "cancelledRows": [],
+      "doneRowCount": 2,
+      "cancelledRowCount": 0,
+      "rowIdentities": 10,
+      "rowOverflow": [],
+      "sectionOverflow": [],
+      "viewOverflow": 0,
+      "docScrollWidth": 1410,
+      "docClientWidth": 1410,
+      "toolbar": {
+        "text": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠",
+        "expand": true,
+        "collapse": true,
+        "overdueChip": "已逾期 2",
+        "soonChip": "7 天内到期 4",
+        "clearChip": "",
+        "overduePressed": "false"
+      },
+      "timeText": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠◆ v0.5 身份与里程碑视图截止 2027-01-039进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1设置开始进行中2执行中 + 待验收 知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29 言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03待办2待办 + 已就绪 阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26 绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31需处理2阻塞 + 失败 知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30 阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止已完成2验收通过 · 显示完成时间 阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:24 绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:24已取消1已取消（不计入已完成）◆ v0.6 交付与收尾截止 2027-01-113待办 1 · 已完成 1 · 已取消 1设置开始待办1待办 + 已就绪 知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07已完成1验收通过 · 显示完成时间已取消1已取消（不计入已完成）未归属里程碑未设置里程碑的任务归入此处2待办 1 · 已完成 1待办1待办 + 已就绪 言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27已完成1验收通过 · 显示完成时间"
+    }
+  },
+  "time-overdue-filter-1440": {
+    "scenario": "filter",
+    "width": 1410,
+    "height": 858,
+    "overdueSnap": {
+      "width": 1410,
+      "height": 858,
+      "scenario": "filter",
+      "sections": [
+        {
+          "key": "M-A",
+          "title": "◆ v0.5 身份与里程碑视图",
+          "total": "1",
+          "summary": "待办 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "M-A",
+              "label": "待办",
+              "count": 1,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-102",
+                  "status": "ready",
+                  "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26"
+                }
+              ]
+            }
+          ],
+          "rowCount": 1
+        },
+        {
+          "key": "__unassigned__",
+          "title": "未归属里程碑",
+          "total": "1",
+          "summary": "待办 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "__unassigned__",
+              "label": "待办",
+              "count": 1,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-113",
+                  "status": "todo",
+                  "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27"
+                }
+              ]
+            }
+          ],
+          "rowCount": 1
+        }
+      ],
+      "sectionTitles": [
+        "◆ v0.5 身份与里程碑视图",
+        "未归属里程碑"
+      ],
+      "sectionKeys": [
+        "M-A",
+        "__unassigned__"
+      ],
+      "groupLabels": [
+        "待办",
+        "待办"
+      ],
+      "rowCount": 2,
+      "rows": [
+        {
+          "id": "T-102",
+          "status": "ready",
+          "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26",
+          "hasIdentity": true,
+          "title": "已就绪但已逾期的任务",
+          "due": "逾期 2026-12-26",
+          "done": ""
+        },
+        {
+          "id": "T-113",
+          "status": "todo",
+          "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27",
+          "hasIdentity": true,
+          "title": "未归属里程碑：逾期待办",
+          "due": "逾期 2026-12-27",
+          "done": ""
+        }
+      ],
+      "doneRows": [],
+      "cancelledRows": [],
+      "doneRowCount": 0,
+      "cancelledRowCount": 0,
+      "rowIdentities": 2,
+      "rowOverflow": [],
+      "sectionOverflow": [],
+      "viewOverflow": 0,
+      "docScrollWidth": 1410,
+      "docClientWidth": 1410,
+      "toolbar": {
+        "text": "◆ 按里程碑分组 2每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。2 项任务近期待截止已逾期 27 天内到期 0全部截止全部展开全部折叠",
+        "expand": true,
+        "collapse": true,
+        "overdueChip": "已逾期 2",
+        "soonChip": "7 天内到期 0",
+        "clearChip": "全部截止",
+        "overduePressed": "true"
+      },
+      "timeText": "◆ 按里程碑分组 2每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。2 项任务近期待截止已逾期 27 天内到期 0全部截止全部展开全部折叠◆ v0.5 身份与里程碑视图截止 2027-01-031待办 1设置开始待办1待办 + 已就绪 阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26未归属里程碑未设置里程碑的任务归入此处1待办 1待办1待办 + 已就绪 言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27"
+    },
+    "afterClearSnap": {
+      "width": 1410,
+      "height": 858,
+      "scenario": "filter",
+      "sections": [
+        {
+          "key": "M-A",
+          "title": "◆ v0.5 身份与里程碑视图",
+          "total": "9",
+          "summary": "进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "active",
+              "milestone": "M-A",
+              "label": "进行中",
+              "count": 2,
+              "expanded": "true",
+              "hint": "执行中 + 待验收",
+              "rows": [
+                {
+                  "id": "T-103",
+                  "status": "running",
+                  "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29"
+                },
+                {
+                  "id": "T-104",
+                  "status": "review",
+                  "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03"
+                }
+              ]
+            },
+            {
+              "key": "todo",
+              "milestone": "M-A",
+              "label": "待办",
+              "count": 2,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-102",
+                  "status": "ready",
+                  "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26"
+                },
+                {
+                  "id": "T-101",
+                  "status": "todo",
+                  "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31"
+                }
+              ]
+            },
+            {
+              "key": "attention",
+              "milestone": "M-A",
+              "label": "需处理",
+              "count": 2,
+              "expanded": "true",
+              "hint": "阻塞 + 失败",
+              "rows": [
+                {
+                  "id": "T-106",
+                  "status": "failed",
+                  "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30"
+                },
+                {
+                  "id": "T-105",
+                  "status": "blocked",
+                  "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "M-A",
+              "label": "已完成",
+              "count": 2,
+              "expanded": "false",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": []
+            },
+            {
+              "key": "cancelled",
+              "milestone": "M-A",
+              "label": "已取消",
+              "count": 1,
+              "expanded": "false",
+              "hint": "已取消（不计入已完成）",
+              "rows": []
+            }
+          ],
+          "rowCount": 6
+        },
+        {
+          "key": "M-B",
+          "title": "◆ v0.6 交付与收尾",
+          "total": "3",
+          "summary": "待办 1 · 已完成 1 · 已取消 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "M-B",
+              "label": "待办",
+              "count": 1,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-110",
+                  "status": "ready",
+                  "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "M-B",
+              "label": "已完成",
+              "count": 1,
+              "expanded": "false",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": []
+            },
+            {
+              "key": "cancelled",
+              "milestone": "M-B",
+              "label": "已取消",
+              "count": 1,
+              "expanded": "false",
+              "hint": "已取消（不计入已完成）",
+              "rows": []
+            }
+          ],
+          "rowCount": 1
+        },
+        {
+          "key": "__unassigned__",
+          "title": "未归属里程碑",
+          "total": "2",
+          "summary": "待办 1 · 已完成 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "__unassigned__",
+              "label": "待办",
+              "count": 1,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-113",
+                  "status": "todo",
+                  "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "__unassigned__",
+              "label": "已完成",
+              "count": 1,
+              "expanded": "false",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": []
+            }
+          ],
+          "rowCount": 1
+        }
+      ],
+      "sectionTitles": [
+        "◆ v0.5 身份与里程碑视图",
+        "◆ v0.6 交付与收尾",
+        "未归属里程碑"
+      ],
+      "sectionKeys": [
+        "M-A",
+        "M-B",
+        "__unassigned__"
+      ],
+      "groupLabels": [
+        "进行中",
+        "待办",
+        "需处理",
+        "已完成",
+        "已取消",
+        "待办",
+        "已完成",
+        "已取消",
+        "待办",
+        "已完成"
+      ],
+      "rowCount": 8,
+      "rows": [
+        {
+          "id": "T-103",
+          "status": "running",
+          "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29",
+          "hasIdentity": true,
+          "title": "执行中的工作包（1 天内到期）",
+          "due": "临近 2026-12-29",
+          "done": ""
+        },
+        {
+          "id": "T-104",
+          "status": "review",
+          "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03",
+          "hasIdentity": true,
+          "title": "待验收：review 归入进行中",
+          "due": "临近 2027-01-03",
+          "done": ""
+        },
+        {
+          "id": "T-102",
+          "status": "ready",
+          "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26",
+          "hasIdentity": true,
+          "title": "已就绪但已逾期的任务",
+          "due": "逾期 2026-12-26",
+          "done": ""
+        },
+        {
+          "id": "T-101",
+          "status": "todo",
+          "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31",
+          "hasIdentity": true,
+          "title": "超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "due": "临近 2026-12-31",
+          "done": ""
+        },
+        {
+          "id": "T-106",
+          "status": "failed",
+          "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30",
+          "hasIdentity": true,
+          "title": "失败待重试的任务",
+          "due": "临近 2026-12-30",
+          "done": ""
+        },
+        {
+          "id": "T-105",
+          "status": "blocked",
+          "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止",
+          "hasIdentity": true,
+          "title": "阻塞且无截止日期的任务",
+          "due": "无截止",
+          "done": ""
+        },
+        {
+          "id": "T-110",
+          "status": "ready",
+          "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07",
+          "hasIdentity": true,
+          "title": "里程碑 B 的就绪任务",
+          "due": "截止 2027-01-07",
+          "done": ""
+        },
+        {
+          "id": "T-113",
+          "status": "todo",
+          "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27",
+          "hasIdentity": true,
+          "title": "未归属里程碑：逾期待办",
+          "due": "逾期 2026-12-27",
+          "done": ""
+        }
+      ],
+      "doneRows": [],
+      "cancelledRows": [],
+      "doneRowCount": 0,
+      "cancelledRowCount": 0,
+      "rowIdentities": 8,
+      "rowOverflow": [],
+      "sectionOverflow": [],
+      "viewOverflow": 0,
+      "docScrollWidth": 1410,
+      "docClientWidth": 1410,
+      "toolbar": {
+        "text": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠",
+        "expand": true,
+        "collapse": true,
+        "overdueChip": "已逾期 2",
+        "soonChip": "7 天内到期 4",
+        "clearChip": "",
+        "overduePressed": "false"
+      },
+      "timeText": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠◆ v0.5 身份与里程碑视图截止 2027-01-039进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1设置开始进行中2执行中 + 待验收 知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29 言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03待办2待办 + 已就绪 阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26 绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31需处理2阻塞 + 失败 知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30 阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止已完成2验收通过 · 显示完成时间已取消1已取消（不计入已完成）◆ v0.6 交付与收尾截止 2027-01-113待办 1 · 已完成 1 · 已取消 1设置开始待办1待办 + 已就绪 知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07已完成1验收通过 · 显示完成时间已取消1已取消（不计入已完成）未归属里程碑未设置里程碑的任务归入此处2待办 1 · 已完成 1待办1待办 + 已就绪 言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27已完成1验收通过 · 显示完成时间"
+    }
+  },
+  "time-expanded-1024": {
+    "scenario": "narrow",
+    "width": 994,
+    "height": 758,
+    "snap": {
+      "width": 994,
+      "height": 758,
+      "scenario": "narrow",
+      "sections": [
+        {
+          "key": "M-A",
+          "title": "◆ v0.5 身份与里程碑视图",
+          "total": "9",
+          "summary": "进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "active",
+              "milestone": "M-A",
+              "label": "进行中",
+              "count": 2,
+              "expanded": "true",
+              "hint": "执行中 + 待验收",
+              "rows": [
+                {
+                  "id": "T-103",
+                  "status": "running",
+                  "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29"
+                },
+                {
+                  "id": "T-104",
+                  "status": "review",
+                  "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03"
+                }
+              ]
+            },
+            {
+              "key": "todo",
+              "milestone": "M-A",
+              "label": "待办",
+              "count": 2,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-102",
+                  "status": "ready",
+                  "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26"
+                },
+                {
+                  "id": "T-101",
+                  "status": "todo",
+                  "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31"
+                }
+              ]
+            },
+            {
+              "key": "attention",
+              "milestone": "M-A",
+              "label": "需处理",
+              "count": 2,
+              "expanded": "true",
+              "hint": "阻塞 + 失败",
+              "rows": [
+                {
+                  "id": "T-106",
+                  "status": "failed",
+                  "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30"
+                },
+                {
+                  "id": "T-105",
+                  "status": "blocked",
+                  "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "M-A",
+              "label": "已完成",
+              "count": 2,
+              "expanded": "true",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": [
+                {
+                  "id": "T-108",
+                  "status": "done",
+                  "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:24"
+                },
+                {
+                  "id": "T-107",
+                  "status": "done",
+                  "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:24"
+                }
+              ]
+            },
+            {
+              "key": "cancelled",
+              "milestone": "M-A",
+              "label": "已取消",
+              "count": 1,
+              "expanded": "true",
+              "hint": "已取消（不计入已完成）",
+              "rows": [
+                {
+                  "id": "T-109",
+                  "status": "cancelled",
+                  "text": "言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27"
+                }
+              ]
+            }
+          ],
+          "rowCount": 9
+        },
+        {
+          "key": "M-B",
+          "title": "◆ v0.6 交付与收尾",
+          "total": "3",
+          "summary": "待办 1 · 已完成 1 · 已取消 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "M-B",
+              "label": "待办",
+              "count": 1,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-110",
+                  "status": "ready",
+                  "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "M-B",
+              "label": "已完成",
+              "count": 1,
+              "expanded": "true",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": [
+                {
+                  "id": "T-111",
+                  "status": "done",
+                  "text": "绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:24"
+                }
+              ]
+            },
+            {
+              "key": "cancelled",
+              "milestone": "M-B",
+              "label": "已取消",
+              "count": 1,
+              "expanded": "true",
+              "hint": "已取消（不计入已完成）",
+              "rows": [
+                {
+                  "id": "T-112",
+                  "status": "cancelled",
+                  "text": "阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止"
+                }
+              ]
+            }
+          ],
+          "rowCount": 3
+        },
+        {
+          "key": "__unassigned__",
+          "title": "未归属里程碑",
+          "total": "2",
+          "summary": "待办 1 · 已完成 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "__unassigned__",
+              "label": "待办",
+              "count": 1,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-113",
+                  "status": "todo",
+                  "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "__unassigned__",
+              "label": "已完成",
+              "count": 1,
+              "expanded": "true",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": [
+                {
+                  "id": "T-114",
+                  "status": "done",
+                  "text": "绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:24"
+                }
+              ]
+            }
+          ],
+          "rowCount": 2
+        }
+      ],
+      "sectionTitles": [
+        "◆ v0.5 身份与里程碑视图",
+        "◆ v0.6 交付与收尾",
+        "未归属里程碑"
+      ],
+      "sectionKeys": [
+        "M-A",
+        "M-B",
+        "__unassigned__"
+      ],
+      "groupLabels": [
+        "进行中",
+        "待办",
+        "需处理",
+        "已完成",
+        "已取消",
+        "待办",
+        "已完成",
+        "已取消",
+        "待办",
+        "已完成"
+      ],
+      "rowCount": 14,
+      "rows": [
+        {
+          "id": "T-103",
+          "status": "running",
+          "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29",
+          "hasIdentity": true,
+          "title": "执行中的工作包（1 天内到期）",
+          "due": "临近 2026-12-29",
+          "done": ""
+        },
+        {
+          "id": "T-104",
+          "status": "review",
+          "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03",
+          "hasIdentity": true,
+          "title": "待验收：review 归入进行中",
+          "due": "临近 2027-01-03",
+          "done": ""
+        },
+        {
+          "id": "T-102",
+          "status": "ready",
+          "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26",
+          "hasIdentity": true,
+          "title": "已就绪但已逾期的任务",
+          "due": "逾期 2026-12-26",
+          "done": ""
+        },
+        {
+          "id": "T-101",
+          "status": "todo",
+          "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31",
+          "hasIdentity": true,
+          "title": "超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "due": "临近 2026-12-31",
+          "done": ""
+        },
+        {
+          "id": "T-106",
+          "status": "failed",
+          "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30",
+          "hasIdentity": true,
+          "title": "失败待重试的任务",
+          "due": "临近 2026-12-30",
+          "done": ""
+        },
+        {
+          "id": "T-105",
+          "status": "blocked",
+          "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止",
+          "hasIdentity": true,
+          "title": "阻塞且无截止日期的任务",
+          "due": "无截止",
+          "done": ""
+        },
+        {
+          "id": "T-108",
+          "status": "done",
+          "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:24",
+          "hasIdentity": true,
+          "title": "已完成：最近完成的任务",
+          "due": "无截止",
+          "done": "完成 12-27 12:24"
+        },
+        {
+          "id": "T-107",
+          "status": "done",
+          "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:24",
+          "hasIdentity": true,
+          "title": "已完成：较早完成的任务",
+          "due": "截止 2026-12-23",
+          "done": "完成 12-24 12:24"
+        },
+        {
+          "id": "T-109",
+          "status": "cancelled",
+          "text": "言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27",
+          "hasIdentity": true,
+          "title": "已取消：不得混入已完成",
+          "due": "截止 2026-12-27",
+          "done": ""
+        },
+        {
+          "id": "T-110",
+          "status": "ready",
+          "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07",
+          "hasIdentity": true,
+          "title": "里程碑 B 的就绪任务",
+          "due": "截止 2027-01-07",
+          "done": ""
+        },
+        {
+          "id": "T-111",
+          "status": "done",
+          "text": "绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:24",
+          "hasIdentity": true,
+          "title": "里程碑 B 的已完成任务",
+          "due": "无截止",
+          "done": "完成 12-26 12:24"
+        },
+        {
+          "id": "T-112",
+          "status": "cancelled",
+          "text": "阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止",
+          "hasIdentity": true,
+          "title": "里程碑 B 的已取消任务",
+          "due": "无截止",
+          "done": ""
+        },
+        {
+          "id": "T-113",
+          "status": "todo",
+          "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27",
+          "hasIdentity": true,
+          "title": "未归属里程碑：逾期待办",
+          "due": "逾期 2026-12-27",
+          "done": ""
+        },
+        {
+          "id": "T-114",
+          "status": "done",
+          "text": "绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:24",
+          "hasIdentity": true,
+          "title": "未归属里程碑：已完成",
+          "due": "无截止",
+          "done": "完成 12-27 12:24"
+        }
+      ],
+      "doneRows": [
+        {
+          "id": "T-108",
+          "status": "done",
+          "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:24",
+          "hasIdentity": true,
+          "title": "已完成：最近完成的任务",
+          "due": "无截止",
+          "done": "完成 12-27 12:24"
+        },
+        {
+          "id": "T-107",
+          "status": "done",
+          "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:24",
+          "hasIdentity": true,
+          "title": "已完成：较早完成的任务",
+          "due": "截止 2026-12-23",
+          "done": "完成 12-24 12:24"
+        },
+        {
+          "id": "T-111",
+          "status": "done",
+          "text": "绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:24",
+          "hasIdentity": true,
+          "title": "里程碑 B 的已完成任务",
+          "due": "无截止",
+          "done": "完成 12-26 12:24"
+        },
+        {
+          "id": "T-114",
+          "status": "done",
+          "text": "绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:24",
+          "hasIdentity": true,
+          "title": "未归属里程碑：已完成",
+          "due": "无截止",
+          "done": "完成 12-27 12:24"
+        }
+      ],
+      "cancelledRows": [
+        {
+          "id": "T-109",
+          "status": "cancelled",
+          "text": "言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27",
+          "hasIdentity": true,
+          "title": "已取消：不得混入已完成",
+          "due": "截止 2026-12-27",
+          "done": ""
+        },
+        {
+          "id": "T-112",
+          "status": "cancelled",
+          "text": "阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止",
+          "hasIdentity": true,
+          "title": "里程碑 B 的已取消任务",
+          "due": "无截止",
+          "done": ""
+        }
+      ],
+      "doneRowCount": 4,
+      "cancelledRowCount": 2,
+      "rowIdentities": 14,
+      "rowOverflow": [],
+      "sectionOverflow": [],
+      "viewOverflow": 0,
+      "docScrollWidth": 994,
+      "docClientWidth": 994,
+      "toolbar": {
+        "text": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠",
+        "expand": true,
+        "collapse": true,
+        "overdueChip": "已逾期 2",
+        "soonChip": "7 天内到期 4",
+        "clearChip": "",
+        "overduePressed": "false"
+      },
+      "timeText": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠◆ v0.5 身份与里程碑视图截止 2027-01-039进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1设置开始进行中2执行中 + 待验收 知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29 言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03待办2待办 + 已就绪 阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26 绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31需处理2阻塞 + 失败 知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30 阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止已完成2验收通过 · 显示完成时间 阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:24 绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:24已取消1已取消（不计入已完成） 言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27◆ v0.6 交付与收尾截止 2027-01-113待办 1 · 已完成 1 · 已取消 1设置开始待办1待办 + 已就绪 知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07已完成1验收通过 · 显示完成时间 绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:24已取消1已取消（不计入已完成） 阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止未归属里程碑未设置里程碑的任务归入此处2待办 1 · 已完成 1待办1待办 + 已就绪 言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27已完成1验收通过 · 显示完成时间 绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:24"
+    }
+  },
+  "time-expanded-760": {
+    "scenario": "narrow",
+    "width": 730,
+    "height": 758,
+    "snap": {
+      "width": 730,
+      "height": 758,
+      "scenario": "narrow",
+      "sections": [
+        {
+          "key": "M-A",
+          "title": "◆ v0.5 身份与里程碑视图",
+          "total": "9",
+          "summary": "进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "active",
+              "milestone": "M-A",
+              "label": "进行中",
+              "count": 2,
+              "expanded": "true",
+              "hint": "执行中 + 待验收",
+              "rows": [
+                {
+                  "id": "T-103",
+                  "status": "running",
+                  "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29"
+                },
+                {
+                  "id": "T-104",
+                  "status": "review",
+                  "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03"
+                }
+              ]
+            },
+            {
+              "key": "todo",
+              "milestone": "M-A",
+              "label": "待办",
+              "count": 2,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-102",
+                  "status": "ready",
+                  "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26"
+                },
+                {
+                  "id": "T-101",
+                  "status": "todo",
+                  "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31"
+                }
+              ]
+            },
+            {
+              "key": "attention",
+              "milestone": "M-A",
+              "label": "需处理",
+              "count": 2,
+              "expanded": "true",
+              "hint": "阻塞 + 失败",
+              "rows": [
+                {
+                  "id": "T-106",
+                  "status": "failed",
+                  "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30"
+                },
+                {
+                  "id": "T-105",
+                  "status": "blocked",
+                  "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "M-A",
+              "label": "已完成",
+              "count": 2,
+              "expanded": "true",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": [
+                {
+                  "id": "T-108",
+                  "status": "done",
+                  "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:25"
+                },
+                {
+                  "id": "T-107",
+                  "status": "done",
+                  "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:25"
+                }
+              ]
+            },
+            {
+              "key": "cancelled",
+              "milestone": "M-A",
+              "label": "已取消",
+              "count": 1,
+              "expanded": "true",
+              "hint": "已取消（不计入已完成）",
+              "rows": [
+                {
+                  "id": "T-109",
+                  "status": "cancelled",
+                  "text": "言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27"
+                }
+              ]
+            }
+          ],
+          "rowCount": 9
+        },
+        {
+          "key": "M-B",
+          "title": "◆ v0.6 交付与收尾",
+          "total": "3",
+          "summary": "待办 1 · 已完成 1 · 已取消 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "M-B",
+              "label": "待办",
+              "count": 1,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-110",
+                  "status": "ready",
+                  "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "M-B",
+              "label": "已完成",
+              "count": 1,
+              "expanded": "true",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": [
+                {
+                  "id": "T-111",
+                  "status": "done",
+                  "text": "绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:25"
+                }
+              ]
+            },
+            {
+              "key": "cancelled",
+              "milestone": "M-B",
+              "label": "已取消",
+              "count": 1,
+              "expanded": "true",
+              "hint": "已取消（不计入已完成）",
+              "rows": [
+                {
+                  "id": "T-112",
+                  "status": "cancelled",
+                  "text": "阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止"
+                }
+              ]
+            }
+          ],
+          "rowCount": 3
+        },
+        {
+          "key": "__unassigned__",
+          "title": "未归属里程碑",
+          "total": "2",
+          "summary": "待办 1 · 已完成 1",
+          "expanded": "true",
+          "groups": [
+            {
+              "key": "todo",
+              "milestone": "__unassigned__",
+              "label": "待办",
+              "count": 1,
+              "expanded": "true",
+              "hint": "待办 + 已就绪",
+              "rows": [
+                {
+                  "id": "T-113",
+                  "status": "todo",
+                  "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27"
+                }
+              ]
+            },
+            {
+              "key": "done",
+              "milestone": "__unassigned__",
+              "label": "已完成",
+              "count": 1,
+              "expanded": "true",
+              "hint": "验收通过 · 显示完成时间",
+              "rows": [
+                {
+                  "id": "T-114",
+                  "status": "done",
+                  "text": "绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:25"
+                }
+              ]
+            }
+          ],
+          "rowCount": 2
+        }
+      ],
+      "sectionTitles": [
+        "◆ v0.5 身份与里程碑视图",
+        "◆ v0.6 交付与收尾",
+        "未归属里程碑"
+      ],
+      "sectionKeys": [
+        "M-A",
+        "M-B",
+        "__unassigned__"
+      ],
+      "groupLabels": [
+        "进行中",
+        "待办",
+        "需处理",
+        "已完成",
+        "已取消",
+        "待办",
+        "已完成",
+        "已取消",
+        "待办",
+        "已完成"
+      ],
+      "rowCount": 14,
+      "rows": [
+        {
+          "id": "T-103",
+          "status": "running",
+          "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29",
+          "hasIdentity": true,
+          "title": "执行中的工作包（1 天内到期）",
+          "due": "临近 2026-12-29",
+          "done": ""
+        },
+        {
+          "id": "T-104",
+          "status": "review",
+          "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03",
+          "hasIdentity": true,
+          "title": "待验收：review 归入进行中",
+          "due": "临近 2027-01-03",
+          "done": ""
+        },
+        {
+          "id": "T-102",
+          "status": "ready",
+          "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26",
+          "hasIdentity": true,
+          "title": "已就绪但已逾期的任务",
+          "due": "逾期 2026-12-26",
+          "done": ""
+        },
+        {
+          "id": "T-101",
+          "status": "todo",
+          "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31",
+          "hasIdentity": true,
+          "title": "超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "due": "临近 2026-12-31",
+          "done": ""
+        },
+        {
+          "id": "T-106",
+          "status": "failed",
+          "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30",
+          "hasIdentity": true,
+          "title": "失败待重试的任务",
+          "due": "临近 2026-12-30",
+          "done": ""
+        },
+        {
+          "id": "T-105",
+          "status": "blocked",
+          "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止",
+          "hasIdentity": true,
+          "title": "阻塞且无截止日期的任务",
+          "due": "无截止",
+          "done": ""
+        },
+        {
+          "id": "T-108",
+          "status": "done",
+          "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:25",
+          "hasIdentity": true,
+          "title": "已完成：最近完成的任务",
+          "due": "无截止",
+          "done": "完成 12-27 12:25"
+        },
+        {
+          "id": "T-107",
+          "status": "done",
+          "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:25",
+          "hasIdentity": true,
+          "title": "已完成：较早完成的任务",
+          "due": "截止 2026-12-23",
+          "done": "完成 12-24 12:25"
+        },
+        {
+          "id": "T-109",
+          "status": "cancelled",
+          "text": "言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27",
+          "hasIdentity": true,
+          "title": "已取消：不得混入已完成",
+          "due": "截止 2026-12-27",
+          "done": ""
+        },
+        {
+          "id": "T-110",
+          "status": "ready",
+          "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07",
+          "hasIdentity": true,
+          "title": "里程碑 B 的就绪任务",
+          "due": "截止 2027-01-07",
+          "done": ""
+        },
+        {
+          "id": "T-111",
+          "status": "done",
+          "text": "绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:25",
+          "hasIdentity": true,
+          "title": "里程碑 B 的已完成任务",
+          "due": "无截止",
+          "done": "完成 12-26 12:25"
+        },
+        {
+          "id": "T-112",
+          "status": "cancelled",
+          "text": "阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止",
+          "hasIdentity": true,
+          "title": "里程碑 B 的已取消任务",
+          "due": "无截止",
+          "done": ""
+        },
+        {
+          "id": "T-113",
+          "status": "todo",
+          "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27",
+          "hasIdentity": true,
+          "title": "未归属里程碑：逾期待办",
+          "due": "逾期 2026-12-27",
+          "done": ""
+        },
+        {
+          "id": "T-114",
+          "status": "done",
+          "text": "绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:25",
+          "hasIdentity": true,
+          "title": "未归属里程碑：已完成",
+          "due": "无截止",
+          "done": "完成 12-27 12:25"
+        }
+      ],
+      "doneRows": [
+        {
+          "id": "T-108",
+          "status": "done",
+          "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:25",
+          "hasIdentity": true,
+          "title": "已完成：最近完成的任务",
+          "due": "无截止",
+          "done": "完成 12-27 12:25"
+        },
+        {
+          "id": "T-107",
+          "status": "done",
+          "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:25",
+          "hasIdentity": true,
+          "title": "已完成：较早完成的任务",
+          "due": "截止 2026-12-23",
+          "done": "完成 12-24 12:25"
+        },
+        {
+          "id": "T-111",
+          "status": "done",
+          "text": "绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:25",
+          "hasIdentity": true,
+          "title": "里程碑 B 的已完成任务",
+          "due": "无截止",
+          "done": "完成 12-26 12:25"
+        },
+        {
+          "id": "T-114",
+          "status": "done",
+          "text": "绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:25",
+          "hasIdentity": true,
+          "title": "未归属里程碑：已完成",
+          "due": "无截止",
+          "done": "完成 12-27 12:25"
+        }
+      ],
+      "cancelledRows": [
+        {
+          "id": "T-109",
+          "status": "cancelled",
+          "text": "言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27",
+          "hasIdentity": true,
+          "title": "已取消：不得混入已完成",
+          "due": "截止 2026-12-27",
+          "done": ""
+        },
+        {
+          "id": "T-112",
+          "status": "cancelled",
+          "text": "阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止",
+          "hasIdentity": true,
+          "title": "里程碑 B 的已取消任务",
+          "due": "无截止",
+          "done": ""
+        }
+      ],
+      "doneRowCount": 4,
+      "cancelledRowCount": 2,
+      "rowIdentities": 14,
+      "rowOverflow": [],
+      "sectionOverflow": [],
+      "viewOverflow": 0,
+      "docScrollWidth": 730,
+      "docClientWidth": 730,
+      "toolbar": {
+        "text": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠",
+        "expand": true,
+        "collapse": true,
+        "overdueChip": "已逾期 2",
+        "soonChip": "7 天内到期 4",
+        "clearChip": "",
+        "overduePressed": "false"
+      },
+      "timeText": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠◆ v0.5 身份与里程碑视图截止 2027-01-039进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1设置开始进行中2执行中 + 待验收 知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29 言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03待办2待办 + 已就绪 阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26 绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31需处理2阻塞 + 失败 知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30 阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止已完成2验收通过 · 显示完成时间 阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:25 绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:25已取消1已取消（不计入已完成） 言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27◆ v0.6 交付与收尾截止 2027-01-113待办 1 · 已完成 1 · 已取消 1设置开始待办1待办 + 已就绪 知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07已完成1验收通过 · 显示完成时间 绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:25已取消1已取消（不计入已完成） 阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止未归属里程碑未设置里程碑的任务归入此处2待办 1 · 已完成 1待办1待办 + 已就绪 言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27已完成1验收通过 · 显示完成时间 绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:25"
+    }
+  },
+  "time-interactions-1440": {
+    "scenario": "interactions",
+    "width": 1410,
+    "height": 858,
+    "interactions": {
+      "defaultExpandedDone": "false",
+      "doneExpanded": {
+        "width": 1410,
+        "height": 858,
+        "scenario": "interactions",
+        "sections": [
+          {
+            "key": "M-A",
+            "title": "◆ v0.5 身份与里程碑视图",
+            "total": "9",
+            "summary": "进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1",
+            "expanded": "true",
+            "groups": [
+              {
+                "key": "active",
+                "milestone": "M-A",
+                "label": "进行中",
+                "count": 2,
+                "expanded": "true",
+                "hint": "执行中 + 待验收",
+                "rows": [
+                  {
+                    "id": "T-103",
+                    "status": "running",
+                    "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29"
+                  },
+                  {
+                    "id": "T-104",
+                    "status": "review",
+                    "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03"
+                  }
+                ]
+              },
+              {
+                "key": "todo",
+                "milestone": "M-A",
+                "label": "待办",
+                "count": 2,
+                "expanded": "true",
+                "hint": "待办 + 已就绪",
+                "rows": [
+                  {
+                    "id": "T-102",
+                    "status": "ready",
+                    "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26"
+                  },
+                  {
+                    "id": "T-101",
+                    "status": "todo",
+                    "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31"
+                  }
+                ]
+              },
+              {
+                "key": "attention",
+                "milestone": "M-A",
+                "label": "需处理",
+                "count": 2,
+                "expanded": "true",
+                "hint": "阻塞 + 失败",
+                "rows": [
+                  {
+                    "id": "T-106",
+                    "status": "failed",
+                    "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30"
+                  },
+                  {
+                    "id": "T-105",
+                    "status": "blocked",
+                    "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止"
+                  }
+                ]
+              },
+              {
+                "key": "done",
+                "milestone": "M-A",
+                "label": "已完成",
+                "count": 2,
+                "expanded": "true",
+                "hint": "验收通过 · 显示完成时间",
+                "rows": [
+                  {
+                    "id": "T-108",
+                    "status": "done",
+                    "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:25"
+                  },
+                  {
+                    "id": "T-107",
+                    "status": "done",
+                    "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:25"
+                  }
+                ]
+              },
+              {
+                "key": "cancelled",
+                "milestone": "M-A",
+                "label": "已取消",
+                "count": 1,
+                "expanded": "false",
+                "hint": "已取消（不计入已完成）",
+                "rows": []
+              }
+            ],
+            "rowCount": 8
+          },
+          {
+            "key": "M-B",
+            "title": "◆ v0.6 交付与收尾",
+            "total": "3",
+            "summary": "待办 1 · 已完成 1 · 已取消 1",
+            "expanded": "true",
+            "groups": [
+              {
+                "key": "todo",
+                "milestone": "M-B",
+                "label": "待办",
+                "count": 1,
+                "expanded": "true",
+                "hint": "待办 + 已就绪",
+                "rows": [
+                  {
+                    "id": "T-110",
+                    "status": "ready",
+                    "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07"
+                  }
+                ]
+              },
+              {
+                "key": "done",
+                "milestone": "M-B",
+                "label": "已完成",
+                "count": 1,
+                "expanded": "false",
+                "hint": "验收通过 · 显示完成时间",
+                "rows": []
+              },
+              {
+                "key": "cancelled",
+                "milestone": "M-B",
+                "label": "已取消",
+                "count": 1,
+                "expanded": "false",
+                "hint": "已取消（不计入已完成）",
+                "rows": []
+              }
+            ],
+            "rowCount": 1
+          },
+          {
+            "key": "__unassigned__",
+            "title": "未归属里程碑",
+            "total": "2",
+            "summary": "待办 1 · 已完成 1",
+            "expanded": "true",
+            "groups": [
+              {
+                "key": "todo",
+                "milestone": "__unassigned__",
+                "label": "待办",
+                "count": 1,
+                "expanded": "true",
+                "hint": "待办 + 已就绪",
+                "rows": [
+                  {
+                    "id": "T-113",
+                    "status": "todo",
+                    "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27"
+                  }
+                ]
+              },
+              {
+                "key": "done",
+                "milestone": "__unassigned__",
+                "label": "已完成",
+                "count": 1,
+                "expanded": "false",
+                "hint": "验收通过 · 显示完成时间",
+                "rows": []
+              }
+            ],
+            "rowCount": 1
+          }
+        ],
+        "sectionTitles": [
+          "◆ v0.5 身份与里程碑视图",
+          "◆ v0.6 交付与收尾",
+          "未归属里程碑"
+        ],
+        "sectionKeys": [
+          "M-A",
+          "M-B",
+          "__unassigned__"
+        ],
+        "groupLabels": [
+          "进行中",
+          "待办",
+          "需处理",
+          "已完成",
+          "已取消",
+          "待办",
+          "已完成",
+          "已取消",
+          "待办",
+          "已完成"
+        ],
+        "rowCount": 10,
+        "rows": [
+          {
+            "id": "T-103",
+            "status": "running",
+            "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29",
+            "hasIdentity": true,
+            "title": "执行中的工作包（1 天内到期）",
+            "due": "临近 2026-12-29",
+            "done": ""
+          },
+          {
+            "id": "T-104",
+            "status": "review",
+            "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03",
+            "hasIdentity": true,
+            "title": "待验收：review 归入进行中",
+            "due": "临近 2027-01-03",
+            "done": ""
+          },
+          {
+            "id": "T-102",
+            "status": "ready",
+            "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26",
+            "hasIdentity": true,
+            "title": "已就绪但已逾期的任务",
+            "due": "逾期 2026-12-26",
+            "done": ""
+          },
+          {
+            "id": "T-101",
+            "status": "todo",
+            "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31",
+            "hasIdentity": true,
+            "title": "超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "due": "临近 2026-12-31",
+            "done": ""
+          },
+          {
+            "id": "T-106",
+            "status": "failed",
+            "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30",
+            "hasIdentity": true,
+            "title": "失败待重试的任务",
+            "due": "临近 2026-12-30",
+            "done": ""
+          },
+          {
+            "id": "T-105",
+            "status": "blocked",
+            "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止",
+            "hasIdentity": true,
+            "title": "阻塞且无截止日期的任务",
+            "due": "无截止",
+            "done": ""
+          },
+          {
+            "id": "T-108",
+            "status": "done",
+            "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:25",
+            "hasIdentity": true,
+            "title": "已完成：最近完成的任务",
+            "due": "无截止",
+            "done": "完成 12-27 12:25"
+          },
+          {
+            "id": "T-107",
+            "status": "done",
+            "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:25",
+            "hasIdentity": true,
+            "title": "已完成：较早完成的任务",
+            "due": "截止 2026-12-23",
+            "done": "完成 12-24 12:25"
+          },
+          {
+            "id": "T-110",
+            "status": "ready",
+            "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07",
+            "hasIdentity": true,
+            "title": "里程碑 B 的就绪任务",
+            "due": "截止 2027-01-07",
+            "done": ""
+          },
+          {
+            "id": "T-113",
+            "status": "todo",
+            "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27",
+            "hasIdentity": true,
+            "title": "未归属里程碑：逾期待办",
+            "due": "逾期 2026-12-27",
+            "done": ""
+          }
+        ],
+        "doneRows": [
+          {
+            "id": "T-108",
+            "status": "done",
+            "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:25",
+            "hasIdentity": true,
+            "title": "已完成：最近完成的任务",
+            "due": "无截止",
+            "done": "完成 12-27 12:25"
+          },
+          {
+            "id": "T-107",
+            "status": "done",
+            "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:25",
+            "hasIdentity": true,
+            "title": "已完成：较早完成的任务",
+            "due": "截止 2026-12-23",
+            "done": "完成 12-24 12:25"
+          }
+        ],
+        "cancelledRows": [],
+        "doneRowCount": 2,
+        "cancelledRowCount": 0,
+        "rowIdentities": 10,
+        "rowOverflow": [],
+        "sectionOverflow": [],
+        "viewOverflow": 0,
+        "docScrollWidth": 1410,
+        "docClientWidth": 1410,
+        "toolbar": {
+          "text": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠",
+          "expand": true,
+          "collapse": true,
+          "overdueChip": "已逾期 2",
+          "soonChip": "7 天内到期 4",
+          "clearChip": "",
+          "overduePressed": "false"
+        },
+        "timeText": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠◆ v0.5 身份与里程碑视图截止 2027-01-039进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1设置开始进行中2执行中 + 待验收 知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29 言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03待办2待办 + 已就绪 阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26 绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31需处理2阻塞 + 失败 知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30 阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止已完成2验收通过 · 显示完成时间 阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:25 绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:25已取消1已取消（不计入已完成）◆ v0.6 交付与收尾截止 2027-01-113待办 1 · 已完成 1 · 已取消 1设置开始待办1待办 + 已就绪 知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07已完成1验收通过 · 显示完成时间已取消1已取消（不计入已完成）未归属里程碑未设置里程碑的任务归入此处2待办 1 · 已完成 1待办1待办 + 已就绪 言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27已完成1验收通过 · 显示完成时间"
+      },
+      "clickModal": {
+        "open": true,
+        "label": "T-107 · 已完成：较早完成的任务",
+        "text": "T-107 · 已完成：较早完成的任务✕已完成P1 绘野界面设计师自动验收 · 12-24 12:25管家已授权产出摘要与验收协作框尚未回报产出。要求返工任务信息描述已完成验收标准可验证前置依赖（无）后继任务（无）截止 / 里程碑2026-12-23 ｜ ◆ v0.5 身份与里程碑视图标签（无）来源需求手动创建分支 / worktree（尚未创建）PR（无）时间创建 12-16 12:25 ｜ 更新 12-24 12:25 ｜ 完成 12-24 12:25队列位置—打开协作框会话打开管家会话产物（0）暂无产物。协作框回报时可在 artifacts 中附上文件路径或链接。事件时间线（0）编辑任务关闭"
+      },
+      "enterModal": {
+        "open": true,
+        "label": "T-101 · 超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "focused": ""
+      },
+      "spaceModal": {
+        "open": true,
+        "label": "T-104 · 待验收：review 归入进行中"
+      },
+      "milestoneCollapsed": {
+        "expanded": "false",
+        "groupsInMA": 0,
+        "groupsInMB": 3,
+        "rows": 2
+      },
+      "milestoneReopened": {
+        "expanded": "true",
+        "groupsInMA": 5
+      },
+      "allCollapsed": {
+        "width": 1410,
+        "height": 858,
+        "scenario": "interactions",
+        "sections": [
+          {
+            "key": "M-A",
+            "title": "◆ v0.5 身份与里程碑视图",
+            "total": "9",
+            "summary": "进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1",
+            "expanded": "true",
+            "groups": [
+              {
+                "key": "active",
+                "milestone": "M-A",
+                "label": "进行中",
+                "count": 2,
+                "expanded": "false",
+                "hint": "执行中 + 待验收",
+                "rows": []
+              },
+              {
+                "key": "todo",
+                "milestone": "M-A",
+                "label": "待办",
+                "count": 2,
+                "expanded": "false",
+                "hint": "待办 + 已就绪",
+                "rows": []
+              },
+              {
+                "key": "attention",
+                "milestone": "M-A",
+                "label": "需处理",
+                "count": 2,
+                "expanded": "false",
+                "hint": "阻塞 + 失败",
+                "rows": []
+              },
+              {
+                "key": "done",
+                "milestone": "M-A",
+                "label": "已完成",
+                "count": 2,
+                "expanded": "false",
+                "hint": "验收通过 · 显示完成时间",
+                "rows": []
+              },
+              {
+                "key": "cancelled",
+                "milestone": "M-A",
+                "label": "已取消",
+                "count": 1,
+                "expanded": "false",
+                "hint": "已取消（不计入已完成）",
+                "rows": []
+              }
+            ],
+            "rowCount": 0
+          },
+          {
+            "key": "M-B",
+            "title": "◆ v0.6 交付与收尾",
+            "total": "3",
+            "summary": "待办 1 · 已完成 1 · 已取消 1",
+            "expanded": "true",
+            "groups": [
+              {
+                "key": "todo",
+                "milestone": "M-B",
+                "label": "待办",
+                "count": 1,
+                "expanded": "false",
+                "hint": "待办 + 已就绪",
+                "rows": []
+              },
+              {
+                "key": "done",
+                "milestone": "M-B",
+                "label": "已完成",
+                "count": 1,
+                "expanded": "false",
+                "hint": "验收通过 · 显示完成时间",
+                "rows": []
+              },
+              {
+                "key": "cancelled",
+                "milestone": "M-B",
+                "label": "已取消",
+                "count": 1,
+                "expanded": "false",
+                "hint": "已取消（不计入已完成）",
+                "rows": []
+              }
+            ],
+            "rowCount": 0
+          },
+          {
+            "key": "__unassigned__",
+            "title": "未归属里程碑",
+            "total": "2",
+            "summary": "待办 1 · 已完成 1",
+            "expanded": "true",
+            "groups": [
+              {
+                "key": "todo",
+                "milestone": "__unassigned__",
+                "label": "待办",
+                "count": 1,
+                "expanded": "false",
+                "hint": "待办 + 已就绪",
+                "rows": []
+              },
+              {
+                "key": "done",
+                "milestone": "__unassigned__",
+                "label": "已完成",
+                "count": 1,
+                "expanded": "false",
+                "hint": "验收通过 · 显示完成时间",
+                "rows": []
+              }
+            ],
+            "rowCount": 0
+          }
+        ],
+        "sectionTitles": [
+          "◆ v0.5 身份与里程碑视图",
+          "◆ v0.6 交付与收尾",
+          "未归属里程碑"
+        ],
+        "sectionKeys": [
+          "M-A",
+          "M-B",
+          "__unassigned__"
+        ],
+        "groupLabels": [
+          "进行中",
+          "待办",
+          "需处理",
+          "已完成",
+          "已取消",
+          "待办",
+          "已完成",
+          "已取消",
+          "待办",
+          "已完成"
+        ],
+        "rowCount": 0,
+        "rows": [],
+        "doneRows": [],
+        "cancelledRows": [],
+        "doneRowCount": 0,
+        "cancelledRowCount": 0,
+        "rowIdentities": 0,
+        "rowOverflow": [],
+        "sectionOverflow": [],
+        "viewOverflow": 0,
+        "docScrollWidth": 1410,
+        "docClientWidth": 1410,
+        "toolbar": {
+          "text": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠",
+          "expand": true,
+          "collapse": true,
+          "overdueChip": "已逾期 2",
+          "soonChip": "7 天内到期 4",
+          "clearChip": "",
+          "overduePressed": "false"
+        },
+        "timeText": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠◆ v0.5 身份与里程碑视图截止 2027-01-039进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1设置开始进行中2执行中 + 待验收待办2待办 + 已就绪需处理2阻塞 + 失败已完成2验收通过 · 显示完成时间已取消1已取消（不计入已完成）◆ v0.6 交付与收尾截止 2027-01-113待办 1 · 已完成 1 · 已取消 1设置开始待办1待办 + 已就绪已完成1验收通过 · 显示完成时间已取消1已取消（不计入已完成）未归属里程碑未设置里程碑的任务归入此处2待办 1 · 已完成 1待办1待办 + 已就绪已完成1验收通过 · 显示完成时间"
+      },
+      "allExpanded": {
+        "width": 1410,
+        "height": 858,
+        "scenario": "interactions",
+        "sections": [
+          {
+            "key": "M-A",
+            "title": "◆ v0.5 身份与里程碑视图",
+            "total": "9",
+            "summary": "进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1",
+            "expanded": "true",
+            "groups": [
+              {
+                "key": "active",
+                "milestone": "M-A",
+                "label": "进行中",
+                "count": 2,
+                "expanded": "true",
+                "hint": "执行中 + 待验收",
+                "rows": [
+                  {
+                    "id": "T-103",
+                    "status": "running",
+                    "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29"
+                  },
+                  {
+                    "id": "T-104",
+                    "status": "review",
+                    "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03"
+                  }
+                ]
+              },
+              {
+                "key": "todo",
+                "milestone": "M-A",
+                "label": "待办",
+                "count": 2,
+                "expanded": "true",
+                "hint": "待办 + 已就绪",
+                "rows": [
+                  {
+                    "id": "T-102",
+                    "status": "ready",
+                    "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26"
+                  },
+                  {
+                    "id": "T-101",
+                    "status": "todo",
+                    "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31"
+                  }
+                ]
+              },
+              {
+                "key": "attention",
+                "milestone": "M-A",
+                "label": "需处理",
+                "count": 2,
+                "expanded": "true",
+                "hint": "阻塞 + 失败",
+                "rows": [
+                  {
+                    "id": "T-106",
+                    "status": "failed",
+                    "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30"
+                  },
+                  {
+                    "id": "T-105",
+                    "status": "blocked",
+                    "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止"
+                  }
+                ]
+              },
+              {
+                "key": "done",
+                "milestone": "M-A",
+                "label": "已完成",
+                "count": 2,
+                "expanded": "true",
+                "hint": "验收通过 · 显示完成时间",
+                "rows": [
+                  {
+                    "id": "T-108",
+                    "status": "done",
+                    "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:25"
+                  },
+                  {
+                    "id": "T-107",
+                    "status": "done",
+                    "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:25"
+                  }
+                ]
+              },
+              {
+                "key": "cancelled",
+                "milestone": "M-A",
+                "label": "已取消",
+                "count": 1,
+                "expanded": "true",
+                "hint": "已取消（不计入已完成）",
+                "rows": [
+                  {
+                    "id": "T-109",
+                    "status": "cancelled",
+                    "text": "言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27"
+                  }
+                ]
+              }
+            ],
+            "rowCount": 9
+          },
+          {
+            "key": "M-B",
+            "title": "◆ v0.6 交付与收尾",
+            "total": "3",
+            "summary": "待办 1 · 已完成 1 · 已取消 1",
+            "expanded": "true",
+            "groups": [
+              {
+                "key": "todo",
+                "milestone": "M-B",
+                "label": "待办",
+                "count": 1,
+                "expanded": "true",
+                "hint": "待办 + 已就绪",
+                "rows": [
+                  {
+                    "id": "T-110",
+                    "status": "ready",
+                    "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07"
+                  }
+                ]
+              },
+              {
+                "key": "done",
+                "milestone": "M-B",
+                "label": "已完成",
+                "count": 1,
+                "expanded": "true",
+                "hint": "验收通过 · 显示完成时间",
+                "rows": [
+                  {
+                    "id": "T-111",
+                    "status": "done",
+                    "text": "绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:25"
+                  }
+                ]
+              },
+              {
+                "key": "cancelled",
+                "milestone": "M-B",
+                "label": "已取消",
+                "count": 1,
+                "expanded": "true",
+                "hint": "已取消（不计入已完成）",
+                "rows": [
+                  {
+                    "id": "T-112",
+                    "status": "cancelled",
+                    "text": "阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止"
+                  }
+                ]
+              }
+            ],
+            "rowCount": 3
+          },
+          {
+            "key": "__unassigned__",
+            "title": "未归属里程碑",
+            "total": "2",
+            "summary": "待办 1 · 已完成 1",
+            "expanded": "true",
+            "groups": [
+              {
+                "key": "todo",
+                "milestone": "__unassigned__",
+                "label": "待办",
+                "count": 1,
+                "expanded": "true",
+                "hint": "待办 + 已就绪",
+                "rows": [
+                  {
+                    "id": "T-113",
+                    "status": "todo",
+                    "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27"
+                  }
+                ]
+              },
+              {
+                "key": "done",
+                "milestone": "__unassigned__",
+                "label": "已完成",
+                "count": 1,
+                "expanded": "true",
+                "hint": "验收通过 · 显示完成时间",
+                "rows": [
+                  {
+                    "id": "T-114",
+                    "status": "done",
+                    "text": "绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:25"
+                  }
+                ]
+              }
+            ],
+            "rowCount": 2
+          }
+        ],
+        "sectionTitles": [
+          "◆ v0.5 身份与里程碑视图",
+          "◆ v0.6 交付与收尾",
+          "未归属里程碑"
+        ],
+        "sectionKeys": [
+          "M-A",
+          "M-B",
+          "__unassigned__"
+        ],
+        "groupLabels": [
+          "进行中",
+          "待办",
+          "需处理",
+          "已完成",
+          "已取消",
+          "待办",
+          "已完成",
+          "已取消",
+          "待办",
+          "已完成"
+        ],
+        "rowCount": 14,
+        "rows": [
+          {
+            "id": "T-103",
+            "status": "running",
+            "text": "知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29",
+            "hasIdentity": true,
+            "title": "执行中的工作包（1 天内到期）",
+            "due": "临近 2026-12-29",
+            "done": ""
+          },
+          {
+            "id": "T-104",
+            "status": "review",
+            "text": "言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03",
+            "hasIdentity": true,
+            "title": "待验收：review 归入进行中",
+            "due": "临近 2027-01-03",
+            "done": ""
+          },
+          {
+            "id": "T-102",
+            "status": "ready",
+            "text": "阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26",
+            "hasIdentity": true,
+            "title": "已就绪但已逾期的任务",
+            "due": "逾期 2026-12-26",
+            "done": ""
+          },
+          {
+            "id": "T-101",
+            "status": "todo",
+            "text": "绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31",
+            "hasIdentity": true,
+            "title": "超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "due": "临近 2026-12-31",
+            "done": ""
+          },
+          {
+            "id": "T-106",
+            "status": "failed",
+            "text": "知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30",
+            "hasIdentity": true,
+            "title": "失败待重试的任务",
+            "due": "临近 2026-12-30",
+            "done": ""
+          },
+          {
+            "id": "T-105",
+            "status": "blocked",
+            "text": "阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止",
+            "hasIdentity": true,
+            "title": "阻塞且无截止日期的任务",
+            "due": "无截止",
+            "done": ""
+          },
+          {
+            "id": "T-108",
+            "status": "done",
+            "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:25",
+            "hasIdentity": true,
+            "title": "已完成：最近完成的任务",
+            "due": "无截止",
+            "done": "完成 12-27 12:25"
+          },
+          {
+            "id": "T-107",
+            "status": "done",
+            "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:25",
+            "hasIdentity": true,
+            "title": "已完成：较早完成的任务",
+            "due": "截止 2026-12-23",
+            "done": "完成 12-24 12:25"
+          },
+          {
+            "id": "T-109",
+            "status": "cancelled",
+            "text": "言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27",
+            "hasIdentity": true,
+            "title": "已取消：不得混入已完成",
+            "due": "截止 2026-12-27",
+            "done": ""
+          },
+          {
+            "id": "T-110",
+            "status": "ready",
+            "text": "知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07",
+            "hasIdentity": true,
+            "title": "里程碑 B 的就绪任务",
+            "due": "截止 2027-01-07",
+            "done": ""
+          },
+          {
+            "id": "T-111",
+            "status": "done",
+            "text": "绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:25",
+            "hasIdentity": true,
+            "title": "里程碑 B 的已完成任务",
+            "due": "无截止",
+            "done": "完成 12-26 12:25"
+          },
+          {
+            "id": "T-112",
+            "status": "cancelled",
+            "text": "阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止",
+            "hasIdentity": true,
+            "title": "里程碑 B 的已取消任务",
+            "due": "无截止",
+            "done": ""
+          },
+          {
+            "id": "T-113",
+            "status": "todo",
+            "text": "言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27",
+            "hasIdentity": true,
+            "title": "未归属里程碑：逾期待办",
+            "due": "逾期 2026-12-27",
+            "done": ""
+          },
+          {
+            "id": "T-114",
+            "status": "done",
+            "text": "绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:25",
+            "hasIdentity": true,
+            "title": "未归属里程碑：已完成",
+            "due": "无截止",
+            "done": "完成 12-27 12:25"
+          }
+        ],
+        "doneRows": [
+          {
+            "id": "T-108",
+            "status": "done",
+            "text": "阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:25",
+            "hasIdentity": true,
+            "title": "已完成：最近完成的任务",
+            "due": "无截止",
+            "done": "完成 12-27 12:25"
+          },
+          {
+            "id": "T-107",
+            "status": "done",
+            "text": "绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:25",
+            "hasIdentity": true,
+            "title": "已完成：较早完成的任务",
+            "due": "截止 2026-12-23",
+            "done": "完成 12-24 12:25"
+          },
+          {
+            "id": "T-111",
+            "status": "done",
+            "text": "绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:25",
+            "hasIdentity": true,
+            "title": "里程碑 B 的已完成任务",
+            "due": "无截止",
+            "done": "完成 12-26 12:25"
+          },
+          {
+            "id": "T-114",
+            "status": "done",
+            "text": "绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:25",
+            "hasIdentity": true,
+            "title": "未归属里程碑：已完成",
+            "due": "无截止",
+            "done": "完成 12-27 12:25"
+          }
+        ],
+        "cancelledRows": [
+          {
+            "id": "T-109",
+            "status": "cancelled",
+            "text": "言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27",
+            "hasIdentity": true,
+            "title": "已取消：不得混入已完成",
+            "due": "截止 2026-12-27",
+            "done": ""
+          },
+          {
+            "id": "T-112",
+            "status": "cancelled",
+            "text": "阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止",
+            "hasIdentity": true,
+            "title": "里程碑 B 的已取消任务",
+            "due": "无截止",
+            "done": ""
+          }
+        ],
+        "doneRowCount": 4,
+        "cancelledRowCount": 2,
+        "rowIdentities": 14,
+        "rowOverflow": [],
+        "sectionOverflow": [],
+        "viewOverflow": 0,
+        "docScrollWidth": 1410,
+        "docClientWidth": 1410,
+        "toolbar": {
+          "text": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠",
+          "expand": true,
+          "collapse": true,
+          "overdueChip": "已逾期 2",
+          "soonChip": "7 天内到期 4",
+          "clearChip": "",
+          "overduePressed": "false"
+        },
+        "timeText": "◆ 按里程碑分组 3每组状态可折叠；已完成默认收起并显示数量，展开可见完成时间。14 项任务近期待截止已逾期 27 天内到期 4全部展开全部折叠◆ v0.5 身份与里程碑视图截止 2027-01-039进行中 2 · 待办 2 · 需处理 2 · 已完成 2 · 已取消 1设置开始进行中2执行中 + 待验收 知微提示词调律师T-103P1执行中的工作包（1 天内到期）执行中临近 2026-12-29 言溪对话设计师T-104P2待验收：review 归入进行中待验收临近 2027-01-03待办2待办 + 已就绪 阿构系统工程师T-102P0已就绪但已逾期的任务就绪逾期 2026-12-26 绘野界面设计师T-101P1超长标题任务：在任务 worktree 中完成核心计算、边界输入校验、错误提示、日志记录与单元测试覆盖并且不产生任何横向溢出 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa待办临近 2026-12-31需处理2阻塞 + 失败 知微提示词调律师T-106P1失败待重试的任务失败临近 2026-12-30 阿构系统工程师T-105P1阻塞且无截止日期的任务阻塞无截止已完成2验收通过 · 显示完成时间 阿构系统工程师T-108P2已完成：最近完成的任务已完成无截止完成 12-27 12:25 绘野界面设计师T-107P1已完成：较早完成的任务已完成截止 2026-12-23完成 12-24 12:25已取消1已取消（不计入已完成） 言溪对话设计师T-109P2已取消：不得混入已完成已取消截止 2026-12-27◆ v0.6 交付与收尾截止 2027-01-113待办 1 · 已完成 1 · 已取消 1设置开始待办1待办 + 已就绪 知微提示词调律师T-110P1里程碑 B 的就绪任务就绪截止 2027-01-07已完成1验收通过 · 显示完成时间 绘野界面设计师T-111P2里程碑 B 的已完成任务已完成无截止完成 12-26 12:25已取消1已取消（不计入已完成） 阿构系统工程师T-112P3里程碑 B 的已取消任务已取消无截止未归属里程碑未设置里程碑的任务归入此处2待办 1 · 已完成 1待办1待办 + 已就绪 言溪对话设计师T-113P1未归属里程碑：逾期待办待办逾期 2026-12-27已完成1验收通过 · 显示完成时间 绘野界面设计师T-114P2未归属里程碑：已完成已完成无截止完成 12-27 12:25"
+      }
+    }
+  }
+}

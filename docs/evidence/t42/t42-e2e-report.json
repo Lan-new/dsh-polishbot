@@ -1,0 +1,51 @@
+{
+  "generatedAt": "2026-12-26T07:06:59.013Z",
+  "task": "T-42",
+  "isolated": {
+    "tempRootInOsTmp": true,
+    "stateUnderTemp": true,
+    "vcsEnabled": false,
+    "tempRoot": "C:\\Users\\ADMIN~1\\AppData\\Local\\Temp\\cw-test-TEUwj1"
+  },
+  "checks": [
+    {
+      "name": "固定规则已改为分工/编排工作包口径，R-10 任务板/账本/引用/重叠规则保留",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "proposePlan 支持最小工作包：非必要字段省略时用默认值（priority=P1、tags/deadline/milestone 空、依赖按序号）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "派发提示为工作包口径：目标/范围/约束/验收口径/touches/依赖与上下文/一次回报；旧步骤化标题已替换",
+      "ok": true,
+      "detail": "chars=851"
+    },
+    {
+      "name": "每个工作包一次完成回报（重复被忽略）；验收后账本写回 accept 来源/决策并同步 Markdown",
+      "ok": true,
+      "detail": "task=T-1"
+    },
+    {
+      "name": "接续工作包派发提示含前置结果/同需求其他工作包/touches 账本摘要与重复冲突指引",
+      "ok": true,
+      "detail": "task=T-2 chars=1104"
+    },
+    {
+      "name": "三个工作包全部完成验收并各自写回账本（accept 来源 + 顶层决策）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "看板默认精简（<全量一半）、taskId/full 按需取回；R-10 账本/对齐/重叠校验能力保留",
+      "ok": true,
+      "detail": "compactChars=2436 fullChars=5668 singleChars=462"
+    }
+  ],
+  "cleanup": {
+    "removed": true
+  },
+  "ok": true
+}

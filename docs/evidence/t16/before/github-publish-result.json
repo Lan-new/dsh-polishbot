@@ -1,0 +1,69 @@
+{
+  "baseline-settings-1440": {
+    "scenario": "before",
+    "mode": "before",
+    "fixture": "main",
+    "width": 1410,
+    "height": 758,
+    "settings": {
+      "present": false,
+      "githubTab": false,
+      "sectionCount": 7,
+      "settingsText": "工程设置 · 运行规则 · 自动审批开关（R-6）PROJECT SETTINGS工程设置当前分区：运行规则 · 点击左侧切换全部设置入口团队与身份由协作框身份解析 · 自定义在「协作框」页编辑阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5知微 提示词调"
+    },
+    "task": {
+      "opened": false
+    },
+    "layout": {
+      "docOverflow": false,
+      "bodyOverflow": false,
+      "modal": null,
+      "modalBodyScrollable": null,
+      "ghSection": null,
+      "settingsSection": null,
+      "preview": null,
+      "files": null,
+      "subs": [],
+      "subsOverflow": 0,
+      "panels": 0,
+      "table": null
+    }
+  },
+  "baseline-task-1440": {
+    "scenario": "before",
+    "mode": "before",
+    "fixture": "main",
+    "width": 1410,
+    "height": 758,
+    "settings": {
+      "present": false,
+      "githubTab": false,
+      "sectionCount": 7,
+      "settingsText": "工程设置 · 运行规则 · 自动审批开关（R-6）PROJECT SETTINGS工程设置当前分区：运行规则 · 点击左侧切换全部设置入口团队与身份由协作框身份解析 · 自定义在「协作框」页编辑阿衡 团队管家管家身份固定（阿衡 · 团队管家）；协作框的头像与职位可在「协作框」页的「编辑分工」中自定义。#CBB38B阿构 系统工程师BX-1 · DSH多工程AI协作工作台#4FB3A5知微 提示词调"
+    },
+    "task": {
+      "modal": true,
+      "present": false,
+      "openButtons": 0,
+      "text": "已完成P1知微提示词调律师管家已授权产出摘要与验收回报结果done · 12-29 12:47摘要GitHub 提交界面实现完成：设置绑定、只读连接检测、预览确认、发布单状态与重试取消。变更文件client/github-ui.jsclient/main.jsxclient/styles.js测试结果254/254 通过要求返工任务信息描述GitHub 提交界面验收任务（模拟）验收标准验收通过影响范围client/main.jsx前置依赖（无）后继任务（无）截止 / 里程碑2027-01-02标签#github来源"
+    },
+    "layout": {
+      "docOverflow": false,
+      "bodyOverflow": false,
+      "modal": {
+        "scrollW": 718,
+        "clientW": 718,
+        "overflow": false
+      },
+      "modalBodyScrollable": true,
+      "ghSection": null,
+      "settingsSection": null,
+      "preview": null,
+      "files": null,
+      "subs": [],
+      "subsOverflow": 0,
+      "panels": 0,
+      "table": null
+    }
+  }
+}

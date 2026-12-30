@@ -1,0 +1,32 @@
+{
+  "capturedAt": "2026-12-30T05:23:47.431Z",
+  "runtimeCheckout": "D:/dsh-0.4.0-rc.1",
+  "command": "DSH_CHECKOUT=D:/dsh-0.4.0-rc.1 node scripts/build-client.mjs",
+  "builtBytes": 1567911,
+  "builtSha256": "ffe1ac49e5896589a9d2e850840d8003d7df32a95ec450dc7008976eb8b25510",
+  "committedHead": "2d9bf22e92867c20d81e1e3002724f24b87e7bec",
+  "committedClientSha256": "ffe1ac49e5896589a9d2e850840d8003d7df32a95ec450dc7008976eb8b25510",
+  "identicalToCommitted": true,
+  "buildScriptExternal": [
+    "react",
+    "react-dom"
+  ],
+  "dshPlatformModulesIncludeReactDom": true,
+  "markers": {
+    "data-overlap-fullscreen": true,
+    "data-overlap-reader": true,
+    "data-overlap-reader-item": true,
+    "data-overlap-reader-all": true,
+    "data-overlap-bottom-bar": true,
+    "data-overlap-reader-close": true,
+    "data-overlap-reader-input": true,
+    "overlapItemDetail": true,
+    "chat-markdown": true,
+    "createPortal": true,
+    "react-dom": true,
+    "githubConnection": true,
+    "offPeakWindowDisplay": true,
+    "rememberChatScroll": true,
+    "compactTaskAutoLabel": true
+  }
+}

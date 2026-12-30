@@ -1,0 +1,81 @@
+{
+  "sessionId": "session-5936e46d-d1d7-4588-ae3f-0dc9ea04cb11",
+  "eventTypes": {
+    "session": 1,
+    "permission/preset": 1,
+    "sandbox/mode": 1,
+    "approval/policy": 1,
+    "agent/inbox/spliced": 14,
+    "turn/start": 7,
+    "step/start": 14,
+    "system/message": 1,
+    "user/message": 10,
+    "request/header": 1,
+    "request/context": 1,
+    "session/title": 2,
+    "session/title-llm-request": 1,
+    "session-log-deepseek/delivery-accepted": 15,
+    "assistant/message": 14,
+    "tool/call": 7,
+    "tool/result": 7,
+    "step/end": 14,
+    "turn/end": 7,
+    "approval/asked": 1,
+    "approval/decided": 1,
+    "job/registered": 1,
+    "job/settled": 1
+  },
+  "toolCalls": [
+    {
+      "name": "collab_report_task",
+      "callId": "call_00_BaKQhB94OdPQEY5oGiVx5641",
+      "argsPreview": "{\"taskId\": \"T-1\", \"attempt\": 1, \"outcome\": \"done\", \"summary\": \"历史完成（host/shared.js）\", \"changedFiles\": [\"host/shared.js\"], \"decisions\": [\"R19历史\"]}"
+    },
+    {
+      "name": "collab_report_task",
+      "callId": "call_00_bH3rntNvki80arRTRwzU3251",
+      "argsPreview": "{\"taskId\": \"T-2\", \"attempt\": 1, \"outcome\": \"done\", \"summary\": \"真实自主完成（时间门后自动派发）\", \"changedFiles\": [\"host/gate.js\"], \"decisions\": [\"R19真实E2E时间门\"]}"
+    },
+    {
+      "name": "pwsh",
+      "callId": "call_00_fSIl5bOzyvp5Bq1vO6Op9856",
+      "argsPreview": "{\"description\": \"Write temp file for R19 approval check\", \"command\": \"Set-Content -Path 'C:\\\\Users\\\\ADMIN~1\\\\AppData\\\\Local\\\\Temp\\\\r19-approval-1798433253238.txt' -Value 'r19-approval-ok' -Encoding UTF8\", \"sandbox_permissions\": \"danger-full"
+    },
+    {
+      "name": "collab_report_task",
+      "callId": "call_00_NRNiDfyxLmhO78sK4Skx5157",
+      "argsPreview": "{\"taskId\": \"T-3\", \"attempt\": 1, \"outcome\": \"done\", \"summary\": \"真实自主完成（含审批放行）\", \"changedFiles\": [\"host/shared.js\"], \"decisions\": [\"R19真实E2E审批放行\"]}"
+    },
+    {
+      "name": "collab_report_task",
+      "callId": "call_00_T2EUo0mfUljeMTwObcJ30069",
+      "argsPreview": "{\"taskId\": \"T-4\", \"attempt\": 1, \"outcome\": \"needs_input\", \"summary\": \"R19真实E2E需要确认参数\", \"question\": \"R19真实E2E：请确认是否继续（将由自主模式自动裁决）\"}"
+    },
+    {
+      "name": "collab_report_task",
+      "callId": "call_00_rHCNU0DUH31V3R3tjwDb6313",
+      "argsPreview": "{\"taskId\": \"T-4\", \"attempt\": 2, \"outcome\": \"done\", \"summary\": \"真实自主完成（needs_input自动回复）\", \"changedFiles\": [\"host/answer.js\"], \"decisions\": [\"R19真实E2E自动回复\"]}"
+    },
+    {
+      "name": "collab_report_task",
+      "callId": "call_00_ET_MELXcBO8ksQxhMZHQj025928",
+      "argsPreview": "{\"taskId\": \"T-5\", \"attempt\": 1, \"outcome\": \"done\", \"summary\": \"清空开始时间后完成\", \"changedFiles\": [\"host/cleared.js\"], \"decisions\": [\"R19清空后\"]}"
+    }
+  ],
+  "approvals": {
+    "asked": [
+      {
+        "id": "1df3fd17-de13-4004-b8a9-d8814bf2e565",
+        "toolName": "pwsh",
+        "callId": "call_00_fSIl5bOzyvp5Bq1vO6Op9856",
+        "reason": "escalate sandbox to danger-full-access: R19 自主审批放行真实验证：写入工程外临时文件"
+      }
+    ],
+    "decided": [
+      {
+        "id": "1df3fd17-de13-4004-b8a9-d8814bf2e565",
+        "outcome": "allowed-once"
+      }
+    ]
+  }
+}

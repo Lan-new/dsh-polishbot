@@ -1,0 +1,236 @@
+{
+  "generatedAt": "2026-12-26T04:20:54.446Z",
+  "note": "component-level preview (real PlanEditor + real CSS + React 18 + headless Edge), NOT the running DSH workbench",
+  "overlap": {
+    "before": {
+      "present": true,
+      "text": "⚠ 影响范围重叠（1 项）#pt-1「任务甲」（BX-1「工程实现协作框」）与 #pt-2「任务乙」（BX-2「文档与验收材料整理协作框」）均影响 host/shared.js，存在任务/协作框影响范围重叠允许重叠（我已确认这些任务/协作框影响同一文件/模块）⚠ 可能重复，先看账本（1 项）可能重复，先看账本：#pt-1「任务甲」影响 host/history.js，与历史已合入任务 T-2「历史已合入任务」（BX-1「工程实现协作框」）的改动文件 host/history.js 重叠已核实非重复，继续确认",
+      "titles": [
+        "⚠ 影响范围重叠（1 项）",
+        "⚠ 可能重复，先看账本（1 项）"
+      ],
+      "checkLabels": [
+        "允许重叠（我已确认这些任务/协作框影响同一文件/模块）",
+        "已核实非重复，继续确认"
+      ],
+      "disabled": true
+    },
+    "after": {
+      "disabled": false
+    },
+    "calls": [
+      {
+        "action": "checkPlanOverlap",
+        "payload": {
+          "planId": "PL-11",
+          "tasks": [
+            {
+              "key": "pt-1",
+              "title": "任务甲",
+              "description": "改共享模块",
+              "acceptanceCriteria": [
+                "a1"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P1",
+              "tags": [],
+              "touches": [
+                "host/shared.js",
+                "host/history.js"
+              ],
+              "deadline": null,
+              "milestone": null
+            },
+            {
+              "key": "pt-2",
+              "title": "任务乙",
+              "description": "也改共享模块",
+              "acceptanceCriteria": [
+                "a2"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P1",
+              "tags": [],
+              "touches": [
+                "host/shared.js"
+              ],
+              "deadline": null,
+              "milestone": null
+            }
+          ]
+        },
+        "label": "校验重叠"
+      },
+      {
+        "action": "confirmPlan",
+        "payload": {
+          "planId": "PL-11",
+          "tasks": [
+            {
+              "key": "pt-1",
+              "title": "任务甲",
+              "description": "改共享模块",
+              "acceptanceCriteria": [
+                "a1"
+              ],
+              "boxId": "BX-1",
+              "dependsOn": [],
+              "priority": "P1",
+              "tags": [],
+              "touches": [
+                "host/shared.js",
+                "host/history.js"
+              ],
+              "deadline": null,
+              "milestone": null
+            },
+            {
+              "key": "pt-2",
+              "title": "任务乙",
+              "description": "也改共享模块",
+              "acceptanceCriteria": [
+                "a2"
+              ],
+              "boxId": "BX-2",
+              "dependsOn": [],
+              "priority": "P1",
+              "tags": [],
+              "touches": [
+                "host/shared.js"
+              ],
+              "deadline": null,
+              "milestone": null
+            }
+          ],
+          "allowOverlap": true,
+          "allowDuplicate": true
+        },
+        "label": "确认并开始"
+      }
+    ],
+    "toasts": [
+      {
+        "message": "已确认拆解：任务入板并开始自动派发",
+        "kind": "ok"
+      }
+    ]
+  },
+  "overviewTouches": [
+    {
+      "top": 272,
+      "bottom": 473,
+      "left": 23,
+      "right": 381,
+      "seq": "#pt-1",
+      "title": "实现计算器核心模块与单元测试",
+      "titleAttr": "实现计算器核心模块与单元测试",
+      "titleLines": 1,
+      "descText": "在任务 worktree 的 src/calculator.js 中以 CommonJS 导出 add 与 multiply 两个函数；在 test/calculator.test.js 中补充边界用例（0、负数、小数、超大数）并确保 node --test 全部通过。这里特意写一段很长的描述用于验证三级信息默认两行限行、可点击展开与收起的效果。",
+      "descOpen": false,
+      "criteriaText": "▸验收标准 · 4 条展开",
+      "criteriaItems": 0,
+      "l2": [
+        {
+          "text": "P0",
+          "title": "优先级 P0",
+          "cls": "cw-plan-l2-tag cw-prio P0"
+        },
+        {
+          "text": "协作框：工程实现协作框",
+          "title": "协作框 BX-1 · 工程实现协作框",
+          "cls": "cw-plan-l2-tag"
+        },
+        {
+          "text": "无依赖",
+          "title": "",
+          "cls": "cw-plan-l2-tag muted"
+        },
+        {
+          "text": "◆ v0.1",
+          "title": "里程碑 v0.1",
+          "cls": "cw-plan-l2-tag"
+        },
+        {
+          "text": "截止 2026-12-28",
+          "title": "截止日 2026-12-28",
+          "cls": "cw-plan-l2-tag"
+        },
+        {
+          "text": "#代码",
+          "title": "",
+          "cls": "cw-plan-l2-tag"
+        },
+        {
+          "text": "#测试",
+          "title": "",
+          "cls": "cw-plan-l2-tag"
+        },
+        {
+          "text": "src/calculator.js",
+          "title": "影响范围 src/calculator.js",
+          "cls": "cw-plan-l2-tag cw-touch"
+        },
+        {
+          "text": "test/calculator.test.js",
+          "title": "影响范围 test/calculator.test.js",
+          "cls": "cw-plan-l2-tag cw-touch"
+        }
+      ],
+      "touches": [
+        "src/calculator.js",
+        "test/calculator.test.js"
+      ],
+      "touchRows": 1
+    },
+    {
+      "top": 480,
+      "bottom": 699,
+      "left": 23,
+      "right": 381,
+      "seq": "#pt-2",
+      "title": "补充 README 使用说明与示例",
+      "titleAttr": "补充 README 使用说明与示例",
+      "titleLines": 1,
+      "descText": "在任务 worktree 的 README.md 中补充计算器模块的使用说明，包含 add 与 multiply 的引入方式、参数与返回值说明，并给出至少一个可运行的示例。",
+      "descOpen": false,
+      "criteriaText": "▸验收标准 · 2 条展开",
+      "criteriaItems": 0,
+      "l2": [
+        {
+          "text": "P1",
+          "title": "优先级 P1",
+          "cls": "cw-plan-l2-tag cw-prio P1"
+        },
+        {
+          "text": "协作框：文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+          "title": "协作框 BX-2 · 文档与验收材料整理协作框（名称较长用于验证标签换行与省略）",
+          "cls": "cw-plan-l2-tag"
+        },
+        {
+          "text": "依赖 #pt-1 实现计算器核心模块与单元测试",
+          "title": "依赖 #pt-1 实现计算器核心模块与单元测试",
+          "cls": "cw-plan-l2-tag"
+        },
+        {
+          "text": "◆ v0.1",
+          "title": "里程碑 v0.1",
+          "cls": "cw-plan-l2-tag"
+        },
+        {
+          "text": "截止 2026-12-30",
+          "title": "截止日 2026-12-30",
+          "cls": "cw-plan-l2-tag"
+        },
+        {
+          "text": "#文档",
+          "title": "",
+          "cls": "cw-plan-l2-tag"
+        }
+      ],
+      "touches": [],
+      "touchRows": 0
+    }
+  ]
+}

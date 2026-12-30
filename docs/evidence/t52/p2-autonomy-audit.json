@@ -1,0 +1,58 @@
+[
+  {
+    "id": "AU-1",
+    "at": "2026-12-28T04:49:36.392Z",
+    "auto": true,
+    "autonomous": true,
+    "action": "task_dispatched",
+    "milestoneId": "M-1",
+    "milestoneName": "R19-M-Fail",
+    "startAt": "2026-12-28T12:47",
+    "milestones": [
+      {
+        "id": "M-1",
+        "name": "R19-M-Fail",
+        "startAt": "2026-12-28T12:47"
+      }
+    ],
+    "taskId": "T-1",
+    "taskTitle": "R19 校验失败工作包",
+    "planId": null,
+    "questionId": null,
+    "approval": null,
+    "basis": "task=T-1 属于里程碑「R19-M-Fail」，开始时间 2026-12-28T12:47 已到；依赖满足且协作框可用，自动派发",
+    "detail": {
+      "boxId": "BX-1",
+      "attempt": 1,
+      "retry": false,
+      "reworkRound": 0
+    }
+  },
+  {
+    "id": "AU-2",
+    "at": "2026-12-28T04:49:38.353Z",
+    "auto": true,
+    "autonomous": true,
+    "action": "task_accept_failed",
+    "milestoneId": "M-1",
+    "milestoneName": "R19-M-Fail",
+    "startAt": "2026-12-28T12:47",
+    "milestones": [
+      {
+        "id": "M-1",
+        "name": "R19-M-Fail",
+        "startAt": "2026-12-28T12:47"
+      }
+    ],
+    "taskId": "T-1",
+    "taskTitle": "R19 校验失败工作包",
+    "planId": null,
+    "questionId": null,
+    "approval": null,
+    "basis": "task=T-1 属于里程碑「R19-M-Fail」，开始时间 2026-12-28T12:47 已到；自动验收; 自动验收校验失败",
+    "detail": {
+      "reason": "verify_failed",
+      "output": "Command failed: C:\\WINDOWS\\system32\\cmd.exe /d /s /c exit 1\n"
+    }
+  }
+]
